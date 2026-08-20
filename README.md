@@ -1,4 +1,4 @@
-# Process Safety Management (PSM) Knowledge Graph & RAG Architecture
+# Process Safety Management (PSM) Knowledge Graph
 
 **Live Cloud Demo:** [https://psm-knowlege-graph-db.streamlit.app/](https://psm-knowlege-graph-db.streamlit.app/) 
 *(Note: Due to cloud container constraints, the Local AI Copilot tab requires running the repository locally with Ollama).*
