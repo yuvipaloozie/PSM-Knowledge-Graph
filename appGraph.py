@@ -40,7 +40,7 @@ st.markdown("""
 </style>
 """, unsafe_allow_html=True)
 
-st.title("PSM PSM Graph DB")
+st.title("PSM Graph DB")
 
 # --- 2. DATA LOADING & CACHING ---
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
