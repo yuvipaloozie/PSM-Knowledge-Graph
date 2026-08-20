@@ -15,8 +15,8 @@ It ingests highly unstructured engineering documentation (Process Hazard Analyse
 
 ![Risk Analytics Dashboard](assets/screenshot_1.png)
 
-## Dataset Metrics (Sanitized Demonstration Corpus)
-The synthetic demonstration datasets provided in this repository have been fully processed by the pipeline, yielding the following deterministic engineering metrics:
+## Dataset Metrics
+The synthetic demonstration datasets provided in this repository have been fully processed by the pipeline, yielding the following performance metrics:
 
 ### Topological Process Graph (`PSM_Master_Inputs.graphml`)
 - **Total Topological Entities (Nodes):** 3,584
