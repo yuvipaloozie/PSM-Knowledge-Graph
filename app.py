@@ -19,7 +19,7 @@ st.markdown("""
     </style>
 """, unsafe_allow_html=True)
 
-st.title("PSM PSM Reconciliation Dashboard")
+st.title("PSM Reconciliation Dashboard")
 
 # --- Database Connection ---
 DB_PATH = os.path.join(os.path.dirname(__file__), "PSM_Master_Inputs.db")
