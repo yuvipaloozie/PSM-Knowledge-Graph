@@ -1,11 +1,13 @@
 # Process Safety Management (PSM) Knowledge Graph
 
-![NLP](https://img.shields.io/badge/NLP-203858?style=flat-square)
-![Sentence Transformers](https://img.shields.io/badge/Sentence%20Transformers-203858?style=flat-square)
-![TF-IDF](https://img.shields.io/badge/TF--IDF-203858?style=flat-square)
-![NetworkX](https://img.shields.io/badge/NetworkX-203858?style=flat-square)
-![GraphRAG](https://img.shields.io/badge/GraphRAG-203858?style=flat-square)
-![Ollama](https://img.shields.io/badge/Ollama-203858?style=flat-square)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![pandas](https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![Sentence Transformers](https://img.shields.io/badge/Sentence%20Transformers-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
+![NetworkX](https://img.shields.io/badge/NetworkX-2C6E8F?style=for-the-badge)
+![Ollama](https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white)
+![Llama 3.2](https://img.shields.io/badge/Llama%203.2-0866FF?style=for-the-badge&logo=meta&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
 
 **Live Cloud Demo:** [https://psm-knowlege-graph-db.streamlit.app/](https://psm-knowlege-graph-db.streamlit.app/) 
 *(Note: Due to cloud container constraints, the Local AI Copilot tab requires running the repository locally with Ollama).*
