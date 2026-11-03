@@ -41,17 +41,17 @@ The bundled synthetic demonstration datasets produce the following graph counts 
 ### 1. Data Ingestion & NLP Extraction Pipeline (`pipeline/`)
 The Python pipeline uses Pandas and NLP libraries to turn engineering text into relational tables:
 - **`pha_study_flattener.py`:** Extracts core process node specifications using compiled Regular Expressions (Regex) over tabular subsets.
-- **`hazop_flattener.py`:** Parses unstructured HAZOP matrices. Employs `rapidfuzz` (Fuzzy String Matching) via Levenshtein distance metrics to map human-written causal text to definitive equipment tags.
-- **`sif_parser.py` & `alarms_parser.py`:** Utilizes `sentence-transformers` (`all-MiniLM-L6-v2`) to generate dense vector embeddings of safety text. It applies cosine similarity thresholds to isolate definitive Safety Instrumented Functions (SIFs) and process alarms from generic instrumentation.
+- **`hazop_flattener.py`:** Parses unstructured HAZOP matrices. Uses `rapidfuzz` (Fuzzy String Matching) to match human-written causal text with equipment tags using string-similarity scores.
+- **`sif_parser.py` & `alarms_parser.py`:** Uses `sentence-transformers` (`all-MiniLM-L6-v2`) to embed safety text. Cosine-similarity thresholds identify candidate Safety Instrumented Functions (SIFs) and process alarms for review.
 - **`gap_analyzer.py`:** Computes cross-document integrity. Uses TF-IDF and cosine similarity to compare cause and consequence text. Separate loop, intent and severity rules flag mismatches between PHA requirements and alarm-register configuration.
 
 ### 2. Graph Construction & RDB Output
 - **Relational Backend:** `rdb_builder.py` persists normalized data into a lightweight `SQLite` database (`PSM_Master_Inputs.db`).
-- **Knowledge Graph Backend:** `graphdb_builder.py` utilizes `NetworkX` to construct a directed multigraph (`PSM_Master_Inputs.graphml`). Assets (Valves, Transmitters) and abstract concepts (Deviations, Causes, Safeguards) are mapped as nodes, with causal propagations represented as directed edges conforming to a strict Bowtie methodology constraint.
+- **Knowledge Graph Backend:** `graphdb_builder.py` uses `NetworkX` to construct a directed multigraph (`PSM_Master_Inputs.graphml`). Assets (Valves, Transmitters) and abstract concepts (Deviations, Causes, Safeguards) are mapped as nodes, with causal propagations represented as directed edges conforming to a strict Bowtie methodology constraint.
 
 ### 3. Frontend Visualization & GraphRAG Copilot
 The presentation layer is deployed via `Streamlit`, interfacing directly with the `.db` and `.graphml` local instances:
-- **Topological Traversal:** Implements `PyVis` for interactive force-directed graph rendering. Exposes shortest-path routing algorithms (`nx.all_shortest_paths`) to trace unmitigated failure propagations downstream or backtrack causal chains upstream.
+- **Topological Traversal:** Implements `PyVis` for interactive force-directed graph rendering. Exposes shortest-path routing algorithms (`nx.all_shortest_paths`) to explore downstream and upstream connections recorded in the graph.
 - **GraphRAG Subsystem:** Integrates a local Large Language Model via `Ollama` (`llama3.2`). User queries trigger deterministic subgraph extraction based on entity mentions (Regex/Fuzzy matches). The retrieved subgraph is supplied as context for the answer. Retrieval limits the context available to the model; it does not guarantee a correct response.
 
 ## Deployment & Execution
