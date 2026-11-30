@@ -1,5 +1,14 @@
 # PSM Knowledge Graph
 
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![pandas](https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![Sentence Transformers](https://img.shields.io/badge/Sentence%20Transformers-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
+![NetworkX](https://img.shields.io/badge/NetworkX-2C6E8F?style=for-the-badge)
+![Ollama](https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white)
+![Llama 3.2](https://img.shields.io/badge/Llama%203.2-0866FF?style=for-the-badge&logo=meta&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
+![Dash](https://img.shields.io/badge/Dash-245FA6?style=for-the-badge&logo=plotly&logoColor=white)
+
 A process-safety workbench for connecting HAZOP scenarios, equipment, safeguards and alarm-register records.
 
 I built this to make safety studies easier to revisit. A HAZOP table can contain useful relationships, but following a safeguard reference into an alarm register, comparing definitions and finding related scenarios takes work. This project brings those records into a shared graph and keeps the supporting text available for inspection.
