@@ -4,13 +4,15 @@ import numpy as np
 import re
 from sklearn.feature_extraction.text import TfidfVectorizer
 from sklearn.metrics.pairwise import cosine_similarity
+import json
+from pipeline.identities import prepare_register
 
 class GapAnalyzer:
     def __init__(self, pha_file, ar_file, output_csv):
         self.pha_file = pha_file
         self.ar_file = ar_file
         self.output_csv = output_csv
-        
+
         self.SYSTEM_AND_STATE_BLOCKS = {'IOP', 'IOPALM', 'MC', 'RST', 'SO', 'VLV', 'OVR', 'VEL', 'CL', 'CALC', 'ESTP'}
         self.FUNCTIONAL_INTENT_MAP = {
             'HI': {'allowed': {'HI', 'H', 'ALM', 'SWAH', 'HA', 'STAH', 'HTRP', 'HIHI', 'HH', 'HHALM', 'TRP', 'TRIP'}, 'forbidden': self.SYSTEM_AND_STATE_BLOCKS.union({'L', 'LO', 'LL', 'LOLO', 'LTRP', 'SWAL', 'STAL'})},
@@ -123,7 +125,7 @@ class GapAnalyzer:
                 break
 
         if pd.isna(row.get('AR_Reference')) or row.get('AR_Reference') == 'N/A': return "N/A (No AR Match)"
-        if pha_s == 0: return f"Aligned (PHA S is Missing/Blank)"
+        if pha_s == 0: return "NOT ASSESSED: PHA severity missing"
         if ar_s_num == 0: return f"UNRATIONALIZED: PHA S={pha_s} vs AR Sev=Missing"
 
         if pha_s >= 4 and ar_s_num <= 3: return f"CRITICAL MISMATCH: PHA S={pha_s} vs AR Sev={ar_sev_raw}"
@@ -131,70 +133,43 @@ class GapAnalyzer:
         return "Aligned"
 
     def run(self):
-        print("Starting Gap Analysis Engine...")
-        df_pha = pd.read_csv(self.pha_file)
-        df_ar = pd.read_csv(self.ar_file, dtype={'LOOP': str})
-
-        ar_lookup = {}
-        ar_by_loop = {}
-
-        for _, row in df_ar.iterrows():
-            raw_tag_str = str(row.get('Signal/Instrument Tag', '')).upper().strip()
-            match = re.search(r'^(.*?)([\.\-_])([A-Z]+)$', raw_tag_str)
-            inline_suffix = ""
-
-            if match:
-                potential_base, potential_suffix = match.group(1), match.group(3)
-                if len(potential_suffix) == 1 and potential_suffix not in ['H', 'L']:
-                    base_tag_str = raw_tag_str
-                else:
-                    base_tag_str = potential_base
-                    inline_suffix = potential_suffix
+        print('Starting Gap Analysis Engine...')
+        pha = pd.read_csv(self.pha_file, dtype=str).fillna('')
+        register = prepare_register(pd.read_csv(self.ar_file, dtype=str, low_memory=False).fillna(''))
+        exact = {key: rows for key, rows in register.groupby('Instrument_ID', sort=True)}
+        loops = {key: rows for key, rows in register.groupby('Loop_ID', sort=True)}
+        results = []
+        for _, row in pha.iterrows():
+            tag = self.clean_tag(row['Extracted_Tag_Clean'])
+            prefix, loop = self.get_prefix_and_loop(tag)
+            intent = self.FUNCTIONAL_INTENT_MAP.get(row['Alarm_Type'], {'allowed': {row['Alarm_Type']}})['allowed']
+            candidates = register.iloc[:0]
+            tier = ''
+            if tag in exact:
+                candidates = exact[tag][exact[tag].Alarm_Condition.isin(intent)]
+                tier = 'Exact instrument and compatible intent'
+            if candidates.empty and loop in loops:
+                same_measurement = loops[loop].Instrument_ID.str.startswith(prefix[:1])
+                candidates = loops[loop][same_measurement & loops[loop].Alarm_Condition.isin(intent)]
+                tier = 'Loop-mate and compatible intent'
+            candidates = candidates.sort_values('Alarm_ID')
+            record = row.to_dict()
+            record['Match_Status'] = not candidates.empty
+            record['Candidate_Count'] = len(candidates)
+            record['AR_Alarm_IDs'] = json.dumps(candidates.Alarm_ID.tolist())
+            record['AR_Signal_Tags'] = ' | '.join(sorted(candidates.Instrument_ID.unique()))
+            record['Gap_Category'] = ('MATCH: ' + tier) if not candidates.empty else ('UNRESOLVED: NO TAG' if tag == 'NOTAGFOUND' else 'GAP: NO COMPATIBLE DEFINITION')
+            record['AR_Reference'] = ' | '.join(sorted(candidates['Alarm Tag / Extension'].unique())) if not candidates.empty else 'N/A'
+            for source, target in [('Severity', 'AR_Severity'), ('Assessed Priority', 'AR_Priority'), ('Potential Cause', 'AR_Potential_Cause'), ('Potential Consequence', 'AR_Potential_Consequence')]:
+                record[target] = ' | '.join(sorted(set(candidates[source]) - {''}))
+            if len(candidates) == 1:
+                record['Risk_Integrity_Audit'] = self.audit_risk(record)
             else:
-                base_tag_str = raw_tag_str
-
-            raw_tag = self.clean_tag(base_tag_str)
-
-            type_val = str(row.get('Type', '')).upper().strip()
-            ext_val = str(row.get('Alarm Tag / Extension', '')).upper().strip()
-
-            final_ext = inline_suffix or type_val if (type_val and type_val != 'NAN') else (ext_val.split('.')[-1] if '.' in ext_val else (ext_val.split('-')[-1] if '-' in ext_val else ext_val))
-            if 'IOP' in raw_tag_str or 'IOP' in ext_val: final_ext = 'IOP'
-            if 'DCS' in raw_tag_str or 'DCS' in ext_val: final_ext = 'DCS'
-
-            ext_cleaned = self.clean_tag(final_ext)
-
-            if raw_tag not in ar_lookup: ar_lookup[raw_tag] = set()
-            if ext_cleaned: ar_lookup[raw_tag].add(ext_cleaned)
-
-            loop_num_raw = self.clean_tag(str(row.get('LOOP', '')).strip())
-            loop_num = loop_num_raw if loop_num_raw and loop_num_raw != 'NAN' else self.get_prefix_and_loop(raw_tag)[1]
-
-            if loop_num:
-                if loop_num not in ar_by_loop: ar_by_loop[loop_num] = []
-                if raw_tag not in ar_by_loop[loop_num]: ar_by_loop[loop_num].append(raw_tag)
-
-        ar_metadata_df = df_ar[['Alarm Tag / Extension', 'Severity', 'Assessed Priority', 'Potential Cause', 'Potential Consequence']].copy()
-        ar_metadata_df.columns = ['AR_Ref_Key', 'AR_Severity', 'AR_Priority', 'AR_Potential_Cause', 'AR_Potential_Consequence']
-        ar_metadata_df = ar_metadata_df.drop_duplicates(subset=['AR_Ref_Key'])
-
-        df_gap_results = self.perform_gap_analysis(df_pha, ar_lookup, ar_by_loop)
-
-        df_audit = pd.merge(df_gap_results, ar_metadata_df, left_on='AR_Reference', right_on='AR_Ref_Key', how='left')
-        df_audit = df_audit.drop(columns=['AR_Ref_Key'])
-
-        df_audit['Risk_Integrity_Audit'] = df_audit.apply(self.audit_risk, axis=1)
-
-        mask = df_audit['Match_Status'] == True
-        df_audit.loc[mask, 'Cause_Similarity_Score'] = df_audit.loc[mask].apply(
-            lambda x: self.get_max_tfidf_similarity(x['AR_Potential_Cause'], x['Cause_Text']), axis=1
-        )
-        df_audit.loc[mask, 'Conseq_Similarity_Score'] = df_audit.loc[mask].apply(
-            lambda x: self.get_max_tfidf_similarity(x['AR_Potential_Consequence'], x['Consequence_Text']), axis=1
-        )
-
-        df_audit['Strong_Text_Match'] = (df_audit.get('Cause_Similarity_Score', 0) > 0.40) | \
-                                        (df_audit.get('Conseq_Similarity_Score', 0) > 0.40)
-
-        df_audit.to_csv(self.output_csv, index=False)
-        print(f"[OK] AR Gap Analysis Complete. Report saved to: {self.output_csv}")
+                record['Risk_Integrity_Audit'] = 'NOT ASSESSED: multiple candidate definitions' if len(candidates) else 'N/A (No AR Match)'
+            record['Cause_Similarity_Score'] = self.get_max_tfidf_similarity(record['AR_Potential_Cause'], record.get('Cause_Text', '')) if len(candidates) else 0.0
+            record['Conseq_Similarity_Score'] = self.get_max_tfidf_similarity(record['AR_Potential_Consequence'], record.get('Consequence_Text', '')) if len(candidates) else 0.0
+            record['Strong_Text_Match'] = max(record['Cause_Similarity_Score'], record['Conseq_Similarity_Score']) > 0.4
+            results.append(record)
+        pd.DataFrame(results).to_csv(self.output_csv, index=False)
+        matched = sum(record['Match_Status'] for record in results)
+        print(f'[OK] Gap report: {len(results)} candidates checked, {matched} with compatible definitions.')

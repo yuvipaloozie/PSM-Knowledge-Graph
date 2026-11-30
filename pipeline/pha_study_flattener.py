@@ -10,7 +10,7 @@ class PhaStudyFlattener:
     def clean_text(self, text):
         if pd.isna(text): return ""
         text = str(text).strip()
-        text = re.sub(r'(?<!\n)\n(?!\n)', ' ', text)
+        text = re.sub(r'\s+', ' ', text)
         return text
 
     def extract_equipment_specs(self, design_text, equip_tag):
@@ -33,7 +33,7 @@ class PhaStudyFlattener:
 
     def run(self):
         print("Starting PSM PHA Study Flatten...")
-        
+
         if not os.path.exists(self.input_csv):
             raise FileNotFoundError(f"File not found: {self.input_csv}")
 
@@ -43,6 +43,7 @@ class PhaStudyFlattener:
         current_node = None
         current_design = None
         current_drawing = None
+        catalog = []
 
         for idx, row in df_raw.iterrows():
             node_val = str(row[0]).strip() if pd.notna(row[0]) else ""
@@ -51,12 +52,21 @@ class PhaStudyFlattener:
             tag_val = str(row[16]).strip() if pd.notna(row[16]) else ""
             desc_val = str(row[17]).strip() if pd.notna(row[17]) else ""
 
-            if re.match(r'^\d+\.\s*Node', node_val):
+            header = re.match(r'(?i)^(\d+)\.\s*Node\s*\d+[\s:-]*(.*)', node_val, re.DOTALL)
+            global_header = re.match(r'(?i)^(\d+)\.\s*(Global)\b(.*)', node_val, re.DOTALL)
+            if header or global_header:
+                match = header or global_header
+                scope_id = 'Node ' + match.group(1)
+                catalog.append({'Node_ID': scope_id, 'Node_Text': self.clean_text(node_val),
+                                'Scope_Kind': 'Process' if header else 'Global'})
+            if header:
+                # Section ordinals are the declared identity; display labels are not keys.
+                node_val = f'{header.group(1)}. Node {header.group(1)}: {header.group(2)}'
                 current_node = self.clean_text(node_val)
-                current_design = design_val 
-
-                if drawing_val:
-                    current_drawing = self.clean_text(drawing_val)
+                current_design = design_val
+                current_drawing = self.clean_text(drawing_val)
+            elif global_header:
+                current_node = None
 
             if drawing_val and not drawing_val.startswith('Drawings'):
                 current_drawing = self.clean_text(drawing_val)
@@ -86,4 +96,6 @@ class PhaStudyFlattener:
             df_parsed = df_parsed[cols]
 
         df_parsed.to_csv(self.output_csv, index=False)
+        catalog_path = os.path.join(os.path.dirname(self.output_csv), 'PSM_Process_Nodes.csv')
+        pd.DataFrame(catalog).drop_duplicates('Node_ID').to_csv(catalog_path, index=False)
         print(f"Data Engineering complete. Extracted {df_parsed.shape[0]} equipment relationships. Exported to: {self.output_csv}")

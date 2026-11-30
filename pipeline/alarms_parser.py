@@ -2,6 +2,7 @@ import pandas as pd
 import re
 from sentence_transformers import SentenceTransformer, util
 import torch
+from pipeline.identities import TAG_PATTERN, expand_tag
 
 class AlarmsParser:
     def __init__(self, input_csv, output_csv, model_name='all-MiniLM-L6-v2'):
@@ -17,7 +18,7 @@ class AlarmsParser:
             'LOW': 'LO', 'LO': 'LO', 'LAL': 'LO', 'PAL': 'LO',
             'TRIP': 'TRP', 'SHUTDOWN': 'TRP', 'INTERLOCK': 'TRP', 'ESD': 'TRP'
         }
-        self.rx_tag = re.compile(r'\b([A-Z]{2,5})\s*[-_]?\s*(\d{4,5})((?:/\d{2,5})*)\s*([A-Z])?\b', re.IGNORECASE)
+        self.rx_tag = TAG_PATTERN
 
         self.target_phrases = [
             "automatic safety shutdown",
@@ -30,17 +31,11 @@ class AlarmsParser:
     def normalize_tag_strict(self, prefix, loop):
         return f"{prefix.upper()}{loop}"
 
-    def expand_grouped_tags(self, prefix, loop, slash_group, suffix):
+    def expand_grouped_tags(self, prefix, loop, suffix):
         if prefix.upper() in self.ASSET_BLACKLIST:
             return []
 
-        tags = [self.normalize_tag_strict(prefix, loop)]
-        if slash_group:
-            extra_loops = slash_group.strip('/').split('/')
-            for extra in extra_loops:
-                new_loop = loop[:-len(extra)] + extra
-                tags.append(self.normalize_tag_strict(prefix, new_loop))
-        return tags
+        return expand_tag(prefix, loop, suffix)
 
     def determine_centum_type(self, tag, text):
         t, s = tag.upper(), text.upper()
@@ -48,9 +43,9 @@ class AlarmsParser:
         if 'LL' in t: return 'LOLO'
         if 'AH' in t: return 'HI'
         if 'AL' in t: return 'LO'
-        
+
         for key, val in self.MNEMONIC_MAP.items():
-            if key in s: return val
+            if re.search(r'\b' + re.escape(key) + r'\b', s): return val
         return 'ALM'
 
     def run(self):
@@ -59,35 +54,39 @@ class AlarmsParser:
         target_embeddings = model.encode(self.target_phrases, convert_to_tensor=True)
 
         df = pd.read_csv(self.input_csv)
-        
+
         safeguard_col = 'Safeguard_Text' if 'Safeguard_Text' in df.columns else 'Safeguard'
         cause_col = 'Cause_Text' if 'Cause_Text' in df.columns else 'Cause'
         conseq_col = 'Consequence_Text' if 'Consequence_Text' in df.columns else 'Consequence'
 
         aggregation_functions = {
-            'Node_ID': lambda x: ', '.join(x.unique()),
-            cause_col: lambda x: ' | '.join(x.unique().astype(str)),
-            conseq_col: lambda x: ' | '.join(x.unique().astype(str)),
+            'Node_ID': lambda x: ', '.join(sorted(x.dropna().unique())),
+            cause_col: lambda x: ' | '.join(sorted(x.dropna().unique().astype(str))),
+            conseq_col: lambda x: ' | '.join(sorted(x.dropna().unique().astype(str))),
             'S': 'max',
             'L': 'max',
             'R': 'max'
         }
+        for identity in ['Safeguard_ID', 'Consequence_ID']:
+            aggregation_functions[identity] = lambda x: ' | '.join(sorted(x.dropna().unique().astype(str)))
 
         df_unique = df.dropna(subset=[safeguard_col]).groupby(safeguard_col).agg(aggregation_functions).reset_index()
         print(f"Pruned original data down to {len(df_unique)} unique functional safeguards.")
 
         records = []
+        texts = df_unique[safeguard_col].astype(str).tolist()
+        embeddings = model.encode(texts, convert_to_tensor=True, batch_size=64)
+        scores = util.cos_sim(embeddings, target_embeddings).max(dim=1).values.cpu().tolist()
 
-        for _, row in df_unique.iterrows():
+        for position, (_, row) in enumerate(df_unique.iterrows()):
             text = str(row[safeguard_col])
             matches = self.rx_tag.findall(text)
             found_tag_in_row = False
 
-            text_emb = model.encode(text, convert_to_tensor=True)
-            max_score = util.cos_sim(text_emb, target_embeddings).max().item()
+            max_score = scores[position]
 
-            for prefix, loop, slashes, suffix in matches:
-                tags = self.expand_grouped_tags(prefix, loop, slashes, suffix)
+            for prefix, loop, suffix in matches:
+                tags = self.expand_grouped_tags(prefix, loop, suffix)
                 for t in tags:
                     if max_score > 0.35:
                         found_tag_in_row = True
@@ -109,7 +108,7 @@ class AlarmsParser:
                 records.append(rec)
 
         df_output = pd.DataFrame(records)
-        
+
         if not df_output.empty:
             # Rename for GapAnalyzer compatibility
             df_output = df_output.rename(columns={
@@ -117,8 +116,9 @@ class AlarmsParser:
                 cause_col: 'Cause_Text',
                 conseq_col: 'Consequence_Text'
             })
-            
+
             final_cols = [
+                'Safeguard_ID', 'Consequence_ID',
                 'Extracted_Tag_Clean',
                 'Alarm_Type',
                 'Technique',

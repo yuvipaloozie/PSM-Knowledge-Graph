@@ -5,3 +5,10 @@ __pycache__/
 *.pdf
 *.gpickle
 .DS_Store
+.repair-stage*/
+temp_graph.html
+temp_path.html
+.venv-dashboard/
+.taste-skill/
+.impeccable/review/
+.impeccable/questions/

@@ -3,6 +3,7 @@ import numpy as np
 import re
 from sentence_transformers import SentenceTransformer, util
 import torch
+from pipeline.identities import tags_in_text
 
 class SifParser:
     def __init__(self, input_csv, output_csv, model_name='all-MiniLM-L6-v2'):
@@ -39,21 +40,22 @@ class SifParser:
     def run(self):
         print("Starting SIF Parsing Engine...")
         df_pha = pd.read_csv(self.input_csv)
-        
+
         # Backward compatibility for pipeline column names
         safeguard_col = 'Safeguard_Text' if 'Safeguard_Text' in df_pha.columns else 'Safeguard'
         cause_col = 'Cause_Text' if 'Cause_Text' in df_pha.columns else 'Cause'
         conseq_col = 'Consequence_Text' if 'Consequence_Text' in df_pha.columns else 'Consequence'
-        
+
         df_pha = df_pha.dropna(subset=[safeguard_col])
 
         print(f"Loading Semantic Model ({self.model_name}) for Tier 2 NLP...")
         model = SentenceTransformer(self.model_name)
-        
+
         device = "cuda" if torch.cuda.is_available() else "cpu"
         target_embeddings = model.encode(self.target_phrases, convert_to_tensor=True).to(device)
 
         results = []
+        score_cache = {}
 
         for idx, row in df_pha.iterrows():
             raw_safeguards = str(row[safeguard_col]).split('\n')
@@ -76,7 +78,7 @@ class SifParser:
                 if af_tags:
                     extracted_tags.extend(af_tags)
 
-                isa_tags = re.findall(r'\b([A-Z]{2,4}[- ]?\d{3,5}[A-Z]?)\b', sg_upper)
+                isa_tags = [tag for tag in tags_in_text(sg_upper) if re.match(r'^[A-Z]{2,6}\d', tag)]
                 for tag in isa_tags:
                     if tag not in extracted_tags and not any(ign in tag for ign in ['PSV', 'PM', 'TK', 'EX']):
                         extracted_tags.append(tag)
@@ -87,9 +89,10 @@ class SifParser:
                     semantic_score = "N/A"
                     confidence = "High"
                 else:
-                    sg_emb = model.encode(sg_text, convert_to_tensor=True).to(device)
-                    cosine_scores = util.cos_sim(sg_emb, target_embeddings)
-                    max_score = float(torch.max(cosine_scores))
+                    if sg_text not in score_cache:
+                        sg_emb = model.encode(sg_text, convert_to_tensor=True).to(device)
+                        score_cache[sg_text] = float(torch.max(util.cos_sim(sg_emb, target_embeddings)))
+                    max_score = score_cache[sg_text]
 
                     if max_score > 0.35:
                         match_found = True
@@ -99,6 +102,8 @@ class SifParser:
 
                 if match_found:
                     results.append({
+                        'Safeguard_ID': row.get('Safeguard_ID', ''),
+                        'Consequence_ID': row.get('Consequence_ID', ''),
                         'Extracted_Tag_Clean': " | ".join(extracted_tags) if extracted_tags else "General SIF (No Tag)",
                         'Technique': technique,
                         'Confidence': confidence,
@@ -114,12 +119,13 @@ class SifParser:
 
         df_sif = pd.DataFrame(results)
         if not df_sif.empty:
-            df_sif_unique = df_sif.groupby(['Safeguard_Text', 'Extracted_Tag_Clean', 'Technique', 'Node_ID']).agg({
+            df_sif_unique = df_sif.groupby(['Safeguard_ID', 'Safeguard_Text', 'Extracted_Tag_Clean', 'Technique', 'Node_ID']).agg({
+                'Consequence_ID': lambda x: ' | '.join(sorted(set(x.dropna()))),
                 'Confidence': 'first',
                 'Semantic_Score': 'first',
                 'S': 'max',
-                'Cause_Text': lambda x: ' | '.join(set(x)),
-                'Consequence_Text': lambda x: ' | '.join(set(x))
+                'Cause_Text': lambda x: ' | '.join(sorted(set(x.dropna()))),
+                'Consequence_Text': lambda x: ' | '.join(sorted(set(x.dropna())))
             }).reset_index()
 
             print(f"[OK] Successfully extracted {len(df_sif_unique)} unique Instrumented Functions.")

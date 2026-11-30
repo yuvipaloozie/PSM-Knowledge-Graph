@@ -1,0 +1,47 @@
+Node_ID,Node_Text,Scope_Kind
+Node 1,"1. Node 1: Condensate Feed from Condenensate Feed Pumps to Condensate Feed Filter/Coalescer through Preheaters to VOC Stabilizer Column (Pumps PM90000249A/B, Filter FI90000123A/B, Heat Exchanger EX90000123/90000445/90000275/90000409/90000232)",Process
+Node 2,"2. Node 2: VOC Stabilizer Column, VOC Stabilizer Reboiler, Distillation Tower Feed Preheater to Distillation Tower (T90000123, Heat Exchanger EX90000170, 107)",Process
+Node 3,"3. Node 3: VOC Stabilizer Column overhead system: VOC Stabilizer Condenser, Accumulator, Pumps; and Y-Grade to storage (AF90000123, PV90000123, PM90000123A/B)",Process
+Node 4,"4. Node 4: Distillation Tower, Distillation Tower Overheads Pump, Bottoms to Feed Preheater, Bottoms Product to Desalter Wash Water Heater, Bottom Product Cooler and Distillation Tower Bottoms Product to Storage (T90000445, PM90000409A/B, AF90000275, Heat Exchanger EX90000232, Heat Exchanger EX90000200A/B)",Process
+Node 5,"5. Node 5: Distillation Tower Overhead System: Distillation Tower Condenser, Accumulator, Overhead Pumps, Light VOC Product Cooler and Light VOC to Storage (AF90000445, PV90000445, PM90000275, Heat Exchanger EX90000123) to tanks 24/25",Process
+Node 6,"6. Node 6: Heavy VOC Side Draw From T90000445 to Heavy VOC Stripper (T90000275), Stripper Reboiler, and Heavy VOC Stripper Bottoms Pump to Feed Preheater and Product Cooler to Storage; Overhead Vapor Return to T90000445 (T90000275, Heat Exchanger EX90000265, PM90000232A/B, Heat Exchanger EX90000445, AF90000232)",Process
+Node 7,"7. Node 7: Kero Side draw from T90000445 to Kero Stripper (T90000409), Stripper Reboiler, and Stripper Bottoms Pump to Heat Exchanger EX90000275 Feed Preheater and to Kero Product Cooler to Storage; Vapor Return to T90000445 (T90000409, Heat Exchanger EX90000384, PM90000170A/B, Heat Exchanger EX90000275, AF90000409)",Process
+Node 8,"8. Node 8: Diesel Stripper (T90000232, Heat Exchanger EX90000801, AF90000170, PM90001002A/B)",Process
+Node 9,"9. Node 9: From PV90000445 Distillation Tower Accumulator to Recycle Gas Compressor, Recycle Compressor Suction Knockout Drum, Recycle Cooler, Recycle Gas Knockout Drum, Recycle Gas Knockout Pump to Fuel Gas System, (PV90001002, AF90000265, PV90000384, PM90001299, PM90000571)",Process
+Node 10,"10. Node 10: Hot Oil Heater, F90000123; hot oil system: Hot oil Surge Tank, Hot Oil Circulation Pumps, Hot oil heat exchanger (PV90000275, PM90000445), including natural gas and combustion air",Process
+Node 11,"11. Node 11: Butane/Y Grade Storage Sphere, pumps and truck rack",Process
+Node 12,"12. Node 12: Flare, Flare Knockout Drum, Flare Knockout Drum Pump (PV90000695, PM90000891) and Flare, Flow switch FL90000394",Process
+Node 13,"13. Node 13: Aqueous Ammonia Heater System (PV90000170, PM90000981A/B, BM90000232A/B)",Process
+Node 14,14. Node 14: Natural Gas/Fuel Gas Header,Process
+Node 15,15. Node 15: Hydrocarbon Drain,Process
+Node 16,16. Node 16: Wastewater Drain,Process
+Node 17,17. Node 17: Air Compressor System,Process
+Node 18,18. Node 18: Rerun Manifold Header,Process
+Node 19,"19. Node 19: Condensate feed from Condensate feed pumps to Condensate Feed Filter/Coalescer through preheaters to VOC Stabilizer Column (Pumps PM90000249, filter FL90001057, Heat Exchanger EX90001057,202,203, 204, 205)",Process
+Node 20,"20. Node 20: VOC Stabilizer Column, VOC Stabilizer Reboiler, Distillation Tower Feed Preheater to Distillation Tower (T90001057, Heat Exchanger EX90001188, 207A/B)",Process
+Node 21,"21. Node 21: VOC Stabilizer Column overhead system: VOC Stabilizer Condenser, Accumulator, Pumps; and Y-Grade to storage (AF90001057, PV90001057, PM90001057A/B)",Process
+Node 22,"22. Node 22: Distillation Tower, Distillation Tower Bottoms Pump, Bottoms to Feed Preheater, Bottoms Product to Desalter Was Water Heater, Bottom Product Cooler and Distillation Tower Bottoms Product to Storage (T90001054, PM90001339A/B, AF90001297, Heat Exchanger EX90001152, Heat Exchanger EX90000652A/B)",Process
+Node 23,"23. Node 23: Distillation Tower Overhead System: Distillation Tower Condenser, Accumulator, Overhead Pumps, Light VOC Product Cooler and Light VOC to Storage (AF90001054- 1/12, PV90001054, PM90001297, Heat Exchanger EX90001057) to Tanks 24/25",Process
+Node 24,"24. Node 24: Heavy VOC Side Draw From T90001054 to Heavy VOC Stripper (T90001297), Stripper Reboiler, and Heavy VOC Stripper Bottoms Pump to Feed Preheater and Product Cooler to Storage; Overhead Vapor Return to T90001054 (T90001297, Heat Exchanger EX90000542, PM90001152A/B, AF90001152)",Process
+Node 25,"25. Node 25: Kero Side draw from T90001054 to Kero Stripper (T90001339), Stripper Reboiler, and Stripper Bottoms Pump to Heat Exchanger EX90001297 Feed Preheater and to Kero Product Cooler to Storage; Vapor Return to T90001054 (T90001339, Heat Exchanger EX90001133, PM90001188A/B, AF90001339)",Process
+Node 26,"26. Node 26: Diesel Stripper (T90001152, Heat Exchanger EX90000600, AF90001188, PM90000077A/B)",Process
+Node 27,"27. Node 27: From PV90001054 Distillation Tower Accumulator to Recycle Gas Compressor, Recycle Compressor Suction Knockout Drum, Recycle Cooler, Recycle Gas Knockout Drum, Recycle Gas Knockout Pump to Fuel Gas System, (PV90000077, AF90000542, PV90001133, PM90001175, PM90000442) (Recycle Compressor Vendor Package evaluated in NODE 85925)",Process
+Node 28,"28. Node 28: Hot Oil Heater, F90001057; hot oil system: Hot oil Surge Tank, Hot Oil Circulation Pumps, Hot oil heat exchanger (PV90001297, PM90001054), including natural gas and combustion air",Process
+Node 29,29. Node 29: Aqueous Ammonia Heater System,Process
+Node 30,30. Node 30: Natural Gas/Fuel Gas Header,Process
+Node 31,31. Node 31: Hydrocarbon Drain,Process
+Node 32,32. Node 32: Wastewater Drain,Process
+Node 33,33. Node 33: Air Compressor System,Process
+Node 34,34. Node 34: Condensate Feed through Desalter,Process
+Node 35,35. Node 35: Wash Water System,Process
+Node 36,36. Node 36: Waste Water,Process
+Node 37,37. Node 37: Mud Wash,Process
+Node 38,38. Node 38: VOC Rundown/ Recirculation Chiller and Light Virgin VOC Tanks TK90000100- 24/25,Process
+Node 39,39. Node 39: Heavy Virgin VOC Tanks TK90000244-15 and TK90000100-25,Process
+Node 40,40. Node 40: Kero Tanks 100-20/ 100-11/ 150-10 and Recirc Filters/ Pumps,Process
+Node 41,41. Node 41: Diesel Tanks 100-12/ 100-21 and Pumps,Process
+Node 42,42. Node 42: AGO Tanks 100-13/ 120-22/ 120-23 and Pumps,Process
+Node 43,43. Node 43: Feed Tank and Feed Pumps PM90000249A/B/C,Process
+Node 44,44. Node 44: Rerun Tank 100-14 and Rerun Pump P- HX,Process
+Node 45,45. Node 45: Waste Water TK90000372 and Pumps P90000230A/B P90001292 and P90000175,Process
+Node 46,46. Global,Global

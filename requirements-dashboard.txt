@@ -1,0 +1,8 @@
+dash>=3.0,<5
+dash-cytoscape>=1.0.2,<2
+dash-ag-grid>=32,<36
+plotly>=6,<7
+pandas>=2.2,<4
+networkx>=3.4,<4
+requests>=2.32,<3
+waitress>=3,<4

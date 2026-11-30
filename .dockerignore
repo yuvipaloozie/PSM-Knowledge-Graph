@@ -1,0 +1,7 @@
+.git
+.venv*
+__pycache__
+.taste-skill
+*.gpickle
+assets
+tests

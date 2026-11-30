@@ -1,0 +1,218 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-11-30T18:57:28.4749143Z",
+  "title": "Design System: PSM Safety Twin",
+  "extensions": {
+    "colorMeta": {
+      "accent": {
+        "role": "primary",
+        "displayName": "Engineering blue"
+      },
+      "amber": {
+        "role": "secondary",
+        "displayName": "Unresolved finding amber"
+      },
+      "primary-button": {
+        "role": "neutral",
+        "displayName": "Action charcoal"
+      },
+      "ground": {
+        "role": "neutral",
+        "displayName": "Workstation gray"
+      },
+      "surface": {
+        "role": "neutral",
+        "displayName": "Panel white"
+      },
+      "graph-amber": {
+        "role": "secondary",
+        "displayName": "Scenario category amber"
+      },
+      "graph-safeguard": {
+        "role": "tertiary",
+        "displayName": "Safeguard green"
+      }
+    },
+    "typographyMeta": {
+      "headline": {
+        "displayName": "Page title",
+        "purpose": "Compact page headings."
+      },
+      "title": {
+        "displayName": "Panel heading",
+        "purpose": "Section and panel headings."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Default application text."
+      },
+      "data": {
+        "displayName": "Data",
+        "purpose": "Register cells and dense descriptions."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Controls, field labels and captions."
+      },
+      "metric": {
+        "displayName": "Metric",
+        "purpose": "Tabular numeric summary values."
+      }
+    },
+    "shadows": [],
+    "motion": [
+      {
+        "name": "button-background",
+        "value": "background .15s",
+        "purpose": "Shared button hover/active fill changes."
+      },
+      {
+        "name": "reduced-motion",
+        "value": "transition:none!important;scroll-behavior:auto!important",
+        "purpose": "Applied to all elements when prefers-reduced-motion is reduce."
+      },
+      {
+        "name": "graph-layout-animation",
+        "value": "false",
+        "purpose": "Cytoscape layouts and AG Grid row updates do not animate."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "compact-desktop",
+        "value": "1200px"
+      },
+      {
+        "name": "top-navigation",
+        "value": "900px"
+      },
+      {
+        "name": "mobile-targets",
+        "value": "650px"
+      }
+    ],
+    "layout": {
+      "sidebarWidths": {
+        "desktop": "204px",
+        "compactDesktop": "184px",
+        "topNavigation": "100%"
+      },
+      "pageMaxWidth": "1900px",
+      "graphInspectorWidths": {
+        "desktop": "290px",
+        "compactDesktop": "260px",
+        "topNavigation": "100%"
+      },
+      "registerRowHeight": "36px",
+      "registerHeaderHeight": "36px",
+      "desktopControlMinHeight": "32px",
+      "mobileControlMinHeight": "44px",
+      "mobileGraphHeight": "340px"
+    },
+    "focus": {
+      "value": "outline:2px solid var(--accent);outline-offset:3px",
+      "purpose": "Visible keyboard focus on shared interactive elements."
+    },
+    "sourceFiles": [
+      "dashboard/assets/style.css",
+      "dashboard/app.py",
+      "dashboard/services.py"
+    ],
+    "references": [
+      {
+        "name": "IBM visual analysis",
+        "source": "C:/Users/yuvra/.codex/skills/awesome-design-md/references/design-md/ibm/DESIGN.md",
+        "relationship": "Third-party visual inspiration; not an official IBM implementation. No copied assets or trademarks."
+      },
+      {
+        "name": "Achromatic ledger",
+        "seed": 391963962,
+        "relationship": "Design Taste direction adapted to the user's light workstation brief and seven-destination labelled sidebar instead of an icon rail."
+      }
+    ],
+    "graphInteraction": {
+      "nodeShape": "circle",
+      "size": "bounded degree; equal width and height",
+      "dragNodes": true,
+      "panAndZoom": true,
+      "clickNodeAndEdgeInspector": true,
+      "livePhysics": "Optional continuous Cola layout; disabled by default"
+    },
+    "copy": {
+      "headings": "Short nouns; no redundant page subtitles",
+      "guidance": "Interpretation limits in expandable disclosures",
+      "errors": "Visible, concise, actionable"
+    },
+    "graphReadability": {
+      "defaultLayout": "readable",
+      "columnPitch": 152,
+      "rowPitch": 92,
+      "circleMax": 36,
+      "focusDiameter": 42,
+      "labelFont": 16,
+      "drawingLabels": "prefix and identifier on separate lines"
+    }
+  },
+  "components": [
+    {
+      "name": "Primary button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Compact dark primary action, enlarged for narrow screens.",
+      "html": "<button class=\"ds-primary\">Inspect evidence</button>",
+      "css": ".ds-primary{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:32px;padding:6px 12px;border:1px solid #28323b;border-radius:var(--radius);background:#28323b;color:var(--surface);font:500 12px/1.45 var(--font);cursor:pointer;white-space:nowrap;transition:background .15s}.ds-primary:hover{background:#404d57}.ds-primary:active{background:#dce1e5}.ds-primary:focus-visible{outline:2px solid var(--accent);outline-offset:3px}.ds-primary:disabled{background:#ebedef;color:#65717b;cursor:wait}@media(max-width:650px){.ds-primary{min-height:44px;font-size:14px}}@media(prefers-reduced-motion:reduce){.ds-primary{transition:none!important}}"
+    },
+    {
+      "name": "Labelled field",
+      "kind": "input",
+      "refersTo": "input",
+      "description": "Visible label with a compact text input and keyboard focus outline.",
+      "html": "<div class=\"ds-field\"><label for=\"ds-search\">Search records</label><input id=\"ds-search\" placeholder=\"Equipment or identifier\"></div>",
+      "css": ".ds-field{min-width:0;font-family:var(--font)}.ds-field label{display:block;font-size:12px;font-weight:500;color:#414b54;margin-bottom:5px}.ds-field input{display:block;width:100%;min-height:32px;padding:6px 9px;background:var(--surface);border:1px solid var(--control);border-radius:var(--radius);color:var(--text);font:13px/1.45 var(--font);caret-color:var(--accent)}.ds-field input::placeholder{color:#626d76}.ds-field input:focus-visible{outline:2px solid var(--accent);outline-offset:3px}@media(max-width:650px){.ds-field label{font-size:13px}.ds-field input{min-height:44px;font-size:14px}}"
+    },
+    {
+      "name": "Active navigation item",
+      "kind": "nav",
+      "refersTo": "navigation-active",
+      "description": "Selected destination retains a visible label and neutral active fill.",
+      "html": "<a class=\"ds-nav\" href=\"#graph\" aria-current=\"page\"><svg width=\"16\" height=\"16\" viewBox=\"0 0 16 16\" aria-hidden=\"true\"><path d=\"M4 4L12 4L8 12Z\" fill=\"none\" stroke=\"currentColor\"/><circle cx=\"4\" cy=\"4\" r=\"2\" fill=\"currentColor\"/><circle cx=\"12\" cy=\"4\" r=\"2\" fill=\"currentColor\"/><circle cx=\"8\" cy=\"12\" r=\"2\" fill=\"currentColor\"/></svg><span>Graph explorer</span></a>",
+      "css": ".ds-nav{display:flex;align-items:center;gap:10px;min-height:34px;padding:7px 10px;font:600 13px/1.45 var(--font);border-radius:var(--radius);white-space:nowrap;background:var(--active);color:var(--text);text-decoration:none}.ds-nav:hover{background:#e8ebee;text-decoration:none}.ds-nav:focus-visible{outline:2px solid var(--accent);outline-offset:3px}@media(max-width:900px){.ds-nav{min-height:36px}}@media(max-width:650px){.ds-nav{min-height:44px;font-size:14px}}"
+    },
+    {
+      "name": "Warning notice",
+      "kind": "custom",
+      "refersTo": "notice-warning",
+      "description": "Written unresolved-state context on a subdued amber surface.",
+      "html": "<div class=\"ds-warning\" role=\"status\">Candidate matches require evidence review.</div>",
+      "css": ".ds-warning{font:12px/1.5 var(--font);padding:10px 12px;border:1px solid #e4d6b8;background:#fffaf0;color:#785315;border-radius:var(--radius)}@media(max-width:650px){.ds-warning{font-size:13px}}"
+    }
+  ],
+  "narrative": {
+    "northStar": "Engineering analysis workstation",
+    "overview": "The interface supports close examination of registers, graph connections and their source evidence. Compact controls sit above a graph canvas, with a property inspector alongside it. A neutral light shell and restrained typography keep dense records readable.",
+    "keyCharacteristics": [
+      "Labelled navigation and compact, aligned toolbars.",
+      "Flat white work surfaces within a light gray shell.",
+      "Blue for graph/data interaction; amber for unresolved findings.",
+      "Dark primary actions, small corners and tabular numerical values."
+    ],
+    "rules": [
+      {
+        "name": "The Evidence Color Rule",
+        "body": "Use amber text for unresolved register findings. Graph amber also identifies deviation, cause and consequence categories; that categorical use does not itself indicate an unresolved match.",
+        "section": "colors"
+      }
+    ],
+    "dos": [
+      "Do preserve compact controls, labelled navigation and the existing seven routes.",
+      "Do keep graph selection, register selection and keyboard focus distinguishable.",
+      "Do retain source evidence, reduced-motion behavior and mobile target enlargement."
+    ],
+    "donts": [
+      "Don't treat category color or visual proximity as proof of connectivity or causality.",
+      "Don't substitute an icon-only rail for labelled navigation.",
+      "Don't add decorative gradients, floating shadows or large marketing typography.",
+      "Don't describe the reference as official IBM design or copy its identity assets."
+    ]
+  }
+}

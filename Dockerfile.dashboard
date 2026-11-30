@@ -1,0 +1,12 @@
+FROM python:3.12-slim
+WORKDIR /app
+COPY requirements-dashboard-lock.txt ./
+RUN pip install --no-cache-dir -r requirements-dashboard-lock.txt
+COPY dashboard ./dashboard
+COPY run_dashboard.py ./
+COPY PSM_Master_Inputs.db PSM_Master_Inputs.graphml ./
+COPY ["CSV Inputs", "./CSV Inputs/"]
+COPY ["Script Outputs", "./Script Outputs/"]
+ENV HOST=0.0.0.0 PORT=8055
+EXPOSE 8055
+CMD ["python", "run_dashboard.py"]

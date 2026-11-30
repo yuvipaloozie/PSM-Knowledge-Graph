@@ -2,6 +2,7 @@ import pandas as pd
 import re
 import os
 import traceback
+from pipeline.identities import stable_id
 
 class HazopFlattener:
     def __init__(self, input_csv, output_hazop_csv):
@@ -11,7 +12,11 @@ class HazopFlattener:
     def run(self):
         print("Starting PSM HAZOP Flatten...")
         try:
-            df_hazop, df_nodes = self.process_optimized_hazop_parser(self.input_csv)
+            columns = pd.read_csv(self.input_csv, nrows=0).columns
+            if 'Deviation_ID' in columns:
+                df_hazop = self.normalize_identities(pd.read_csv(self.input_csv, dtype=str).fillna(''))
+            else:
+                df_hazop, df_nodes = self.process_optimized_hazop_parser(self.input_csv)
 
             cols = [
                 "Node_ID",
@@ -22,14 +27,16 @@ class HazopFlattener:
                 "CAT", "S", "L", "R",
                 "Recommendation", "Remark"
             ]
+            cols += ['Consequence_Source_ID', 'Safeguard_Source_ID', 'Consistency_Repair']
             df_hazop = df_hazop[cols]
             df_hazop.to_csv(self.output_hazop_csv, index=False)
-            
+
             print(f"\nSuccess!")
             print(f"1. Main Database exported to: {self.output_hazop_csv}")
 
         except Exception as e:
             traceback.print_exc()
+            raise
 
     def process_optimized_hazop_parser(self, file_path):
         print("Executing Optimized DOM-Tree Parser...")
@@ -111,7 +118,7 @@ class HazopFlattener:
                         node_metadata["Drawings"] += row_str + " "
                 continue
 
-            r = {col_map[k]: str(row[k]).replace('\n', ' ').strip() if pd.notnull(row[k]) else "" for k in col_map.keys() if k in row}
+            r = {col_map[k]: re.sub(r'\s+', ' ', str(row[k])).strip() if pd.notnull(row[k]) else "" for k in col_map.keys() if k in row}
             if all(v == "" for v in r.values()): continue
 
             if r.get('DEV'):
@@ -188,10 +195,13 @@ class HazopFlattener:
             extracted = df_hazop[col].str.extract(r'^([\d\.]+)\s*(.*)')
             df_hazop[f'{col}_ID'] = extracted[0].str.rstrip('.').fillna("")
             df_hazop[f'{col}_Text'] = extracted[1].fillna(df_hazop[col]).str.strip()
+            df_hazop[f'{col}_Text'] = df_hazop[f'{col}_Text'].map(lambda value: re.sub(r'\s+', ' ', value).strip())
 
         node_nums = df_hazop['Deviation_ID'].str.extract(r'^(\d+)')[0]
         df_hazop.insert(0, 'Node_ID', "Node " + node_nums.astype(str))
         df_hazop['Node_ID'] = df_hazop['Node_ID'].replace('Node nan', '')
+
+        df_hazop = self.normalize_identities(df_hazop)
 
         df_nodes = pd.DataFrame(extracted_nodes)
         if not df_nodes.empty:
@@ -200,3 +210,35 @@ class HazopFlattener:
             df_nodes = df_nodes.drop_duplicates(subset=['Node_ID'], keep='first')
 
         return df_hazop, df_nodes
+
+    def normalize_identities(self, df_hazop):
+        for col in ['Deviation_Text', 'Cause_Text', 'Consequence_Text', 'Safeguard_Text']:
+            df_hazop[col] = df_hazop[col].map(lambda value: re.sub(r'\s+', ' ', value).strip())
+        # Preserve numbering defects as provenance while giving each record a valid parent key.
+        df_hazop['Consequence_Source_ID'] = df_hazop['Consequence_ID']
+        df_hazop['Safeguard_Source_ID'] = df_hazop['Safeguard_ID']
+        df_hazop['Consistency_Repair'] = ''
+        used = set(df_hazop['Consequence_ID'])
+        corrections = {}
+        for idx, record in df_hazop.iterrows():
+            consequence, cause = record['Consequence_ID'], record['Cause_ID']
+            if consequence and cause and not consequence.startswith(cause + '.'):
+                key = (cause, consequence)
+                if key not in corrections:
+                    serial = 9001
+                    while f'{cause}.{serial}' in used:
+                        serial += 1
+                    corrections[key] = f'{cause}.{serial}'
+                    used.add(corrections[key])
+                df_hazop.at[idx, 'Consequence_ID'] = corrections[key]
+                df_hazop.at[idx, 'Consistency_Repair'] = 'Consequence renumbered under parsed cause; source ID retained'
+
+        variants = df_hazop.groupby('Safeguard_ID')['Safeguard_Text'].nunique()
+        conflicting = set(variants[variants > 1].index) - {''}
+        for idx in df_hazop.index[df_hazop.Safeguard_ID.isin(conflicting)]:
+            source = df_hazop.at[idx, 'Safeguard_ID']
+            text = df_hazop.at[idx, 'Safeguard_Text']
+            df_hazop.at[idx, 'Safeguard_ID'] = source + '_' + stable_id('', text)[:8]
+            df_hazop.at[idx, 'Consistency_Repair'] += '; Safeguard text variant retained separately'
+
+        return df_hazop

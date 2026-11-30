@@ -16,105 +16,104 @@ to Condensate Feed
 Filter/Coalescer through
 Preheaters to VOC
 Stabilizer Column
-(Pumps PM4218188366A/B, Filter
-FI9865688366A/B, Heat Exchanger
-EX9865650518)",,,,,,,,,"Feed FROM9566788366-1/2/3 at ambient
+(Pumps PM90000249A/B, Filter
+FI90000123A/B, Heat Exchanger
+EX90000123/90000445/90000275/90000409/90000232)",,,,,,,,,"Feed FROM9566788366-1/2/3 at ambient
 temperature; Desalter runs ~175-
 180 degF, Desalter pressure ~140
 psig, 1600 GPM maximum rate. Tie-
 in to Desalter between downstream
-of Heat Exchanger EX-87243and
-upstream of Heat Exchanger EX-
-105. Coalescers FL9865688366A/B are
+of Heat Exchanger EX90000409 and
+upstream of Heat Exchanger EX90000232. Coalescers FL90000123A/B are
 currently bypassed.
-PM4218188366A/B/C:
+PM90000249A/B/C:
 - 1472 GPM @ 776' TDH
-FL9865688366A/B (permanently bypassed):
+FL90000123A/B (permanently bypassed):
 - MAWP = 325 psig @ 120 degF
 - Capacity = 1460 GPM
-EX9865688366:
+EX90000123:
 - Shell MAWP = 305 psig @ 450
 degF
 - Tube MAWP = 305 psig @ 450
 degF
 - Duty = 1.34 MMBTU/Hr
-EX5158388366:
+EX90000445:
 - Shell MAWP = 305 psig @ 450
 degF
 - Tube MAWP = 305 psig @ 450
 degF
 - Duty = 13.6 MMBTU/Hr
-EX2650088366:
+EX90000275:
 - Shell MAWP = 305 psig @ 460
 degF
 - Tube MAWP = 305 psig @ 450
 degF
 - Duty = 33.8 MMBTU/Hr
-EX5655988366:
+EX90000409:
 - Shell MAWP = 311 psig @ 650
 degF
 - Tube MAWP = 311 psig @ 650
 degF
 - Duty = 18.9 MMBTU/Hr
-EX8231088366:
+EX90000232:
 - Shell MAWP = 305 psig @ 650
 degF
 - Tube MAWP = 305 psig @ 650
 degF
-- Duty = 29.7 MMBTU/Hr",,,,99-DWG-33118,,,PM4218188366A/B/C,"Condensate Feed
+- Duty = 29.7 MMBTU/Hr",,,,99-DWG-80000002,,,PM90000249A/B/C,"Condensate Feed
 Pumps",,,,,
-,,,,,,,,,,,,,,,,FL9865688366A/B,"Condensate Feed
+,,,,,,,,,,,,,,,,FL90000123A/B,"Condensate Feed
 Filter/Coalescer",,,,,
-,,,,,,,,,,,,,99-DWG-33118Redline,,,PM4218188366A/B/C,"Condensate Feed
+,,,,,,,,,,,,,99-DWG-80000002 Redline,,,PM90000249A/B/C,"Condensate Feed
 Pumps",,,,,
-,,,,,,,,,,,,,,,,FL9865688366A/B,"Condensate Feed
+,,,,,,,,,,,,,,,,FL90000123A/B,"Condensate Feed
 Filter/Coalescer",,,,,
-,,,,,,,,,,,,,99-DWG-66841,,,EX9865688366,"Light VOC to
+,,,,,,,,,,,,,99-DWG-80000003,,,EX90000123,"Light VOC to
 Feed Preheater",,,,,
-,,,,,,,,,,,,,,,,EX5158388366,"Heavy VOC to
+,,,,,,,,,,,,,,,,EX90000445,"Heavy VOC to
 Feed Preheater",,,,,
-,,,,,,,,,,,,,,,,EX2650088366,"Kero to Feed
+,,,,,,,,,,,,,,,,EX90000275,"Kero to Feed
 Preheater",,,,,
-,,,,,,,,,,,,,99-DWG-66841Redline,,,EX9865688366,"Light VOC to
+,,,,,,,,,,,,,99-DWG-80000003 Redline,,,EX90000123,"Light VOC to
 Feed Preheater",,,,,
-,,,,,,,,,,,,,,,,EX5158388366,"Heavy VOC to
+,,,,,,,,,,,,,,,,EX90000445,"Heavy VOC to
 Feed Preheater",,,,,
-,,,,,,,,,,,,,,,,EX2650088366,"Kero to Feed
+,,,,,,,,,,,,,,,,EX90000275,"Kero to Feed
 Preheater",,,,,
-,,,,,,,,,,,,,99-DWG-11256,,,EX5655988366,"Diesel to Feed
+,,,,,,,,,,,,,99-DWG-80000004,,,EX90000409,"Diesel to Feed
 Preheater",,,,,
-,,,,,,,,,,,,,,,,EX8231088366,"Bottoms to Feed
+,,,,,,,,,,,,,,,,EX90000232,"Bottoms to Feed
 Preheater",,,,,
-,,,,,,,,,,,,,99-DWG-26429,,,T2503188366,"VOC Stabilizer
+,,,,,,,,,,,,,99-DWG-80000005,,,T90000123,"VOC Stabilizer
 Column",,,,,
 "2. Node 2: VOC
 Stabilizer Column, VOC
 Stabilizer Reboiler, Distillation
 Tower Feed Preheater to
-Distillation Tower (T2503188366, Heat
-Exchanger EX2683588366, 107)",,,,,,,,,"Bottoms through reboiler, heated
+Distillation Tower (T90000123, Heat
+Exchanger EX90000170, 107)",,,,,,,,,"Bottoms through reboiler, heated
 with heat transfer fluid, heat transfer
 fluid flow controlled by column
 temperature.
 Bottoms feed to Distillation Tower
 heated by heat transfer fluid (Heat
-Exchanger EX3868888366A/B), heat
+Exchanger EX90001002A/B), heat
 transfer fluid flow controlled by
 Distillation Tower feed temperature.
-T2503188366:
+T90000123:
 - Design = 120 psig MAWP @ 375
 degF
-- MDMT = 10 degF @ 120 psig",,,,99-DWG-26429,,,T2503188366,"VOC Stabilizer
+- MDMT = 10 degF @ 120 psig",,,,99-DWG-80000005,,,T90000123,"VOC Stabilizer
 Column",,,,,
-,,,,,,,,,,,,,99-DWG-17483,,,EX2683588366,"VOC Stabilizer
+,,,,,,,,,,,,,99-DWG-80000008,,,EX90000170,"VOC Stabilizer
 Reboiler",,,,,
-,,,,,,,,,,,,,,,,EX3868888366,"Distillation Tower
+,,,,,,,,,,,,,,,,EX90001002,"Distillation Tower
 Feed Preheater",,,,,
-,,,,,,,,,,,,,99-DWG-17483Redline,,,EX2683588366,"VOC Stabilizer
+,,,,,,,,,,,,,99-DWG-80000008 Redline,,,EX90000170,"VOC Stabilizer
 Reboiler",,,,,
-,,,,,,,,,,,,,,,,EX3868888366,"Distillation Tower
+,,,,,,,,,,,,,,,,EX90001002,"Distillation Tower
 Feed Preheater",,,,,
-,,,,,,,,,,,,,99-DWG-13817,,,T8616988366,Distillation Tower,,,,,
+,,,,,,,,,,,,,99-DWG-80000012,,,T90000445,Distillation Tower,,,,,
 ,,,,,,,,,,,,,,,,,,,,,,
 ,,,,,,,,,,,,,,,,,,,Page 6,,,
 ,,,,,,,,,,,,,,,,,,,,,,
@@ -124,7 +123,7 @@ Study Date: 2024/03/25-2024/04/15",,,,,,,,
 DEMO Process Unit,,,,,,,,,,,,,,,,,,,,,,
 ,,,,,,,,,,,,,,,,,,,,,,
 Nodes,,,,,,,,,"Design Conditions/Parameters
-EX2683588366:
+EX90000170:
 - Shell MAWP = 287 psig @ 650
 degF
 - Shell MDMT = 287 psig @ 20 degF
@@ -132,7 +131,7 @@ degF
 degF
 - Tube MDMT = 276 psig @ 20 degF
 - Duty = 54.3 MMBTU/Hr
-EX3868888366:
+EX90001002:
 - Shell MAWP = 227 psig @ 650
 degF
 - Shell MDMT = 227 psig @ 20 degF
@@ -149,32 +148,32 @@ Stabilizer Column overhead
 system: VOC Stabilizer
 Condenser, Accumulator,
 Pumps; and Y-Grade to
-storage (AF9865688366, PV9865688366,
-PM9865688366A/B)",,,,,,,,,"Stabilizer overhead runs AT8714988366-120F,
+storage (AF90000123, PV90000123,
+PM90000123A/B)",,,,,,,,,"Stabilizer overhead runs AT90000020-120F,
 90 psig, accumulator vents to
 recycle compressor system
-AF9865688366:
+AF90000123:
 - Design = 120 psig MAWP @ 300
 degF
 - Design Duty = 10.7 MMBTU/Hr
-PV9865688366:
+PV90000123:
 - Design = 120 psig MAWP @ 300
 degF
 - MAWP = 708 psig @ 130 degF
 - MDMT = 10 degF @ 120 psig
-PM9865688366A/B:
+PM90000123A/B:
 - GPM = 239, HP = 15, RPM = 3550
-- Temp = 120 degF @ deltaP 56 psi",,,,99-DWG-26429,,,T2503188366,"VOC Stabilizer
+- Temp = 120 degF @ deltaP 56 psi",,,,99-DWG-80000005,,,T90000123,"VOC Stabilizer
 Column",,,,,
-,,,,,,,,,,,,,99-DWG-34222,,,AF9865688366,"VOC Stabilizer
+,,,,,,,,,,,,,99-DWG-80000006,,,AF90000123,"VOC Stabilizer
 Condenser",,,,,
-,,,,,,,,,,,,,99-DWG-10682,,,PM9865688366A/B,"VOC Stabilizer
+,,,,,,,,,,,,,99-DWG-80000007,,,PM90000123A/B,"VOC Stabilizer
 Overhead Pumps",,,,,
-,,,,,,,,,,,,,,,,PV9865688366,"VOC Stabilizer
+,,,,,,,,,,,,,,,,PV90000123,"VOC Stabilizer
 Accumulator",,,,,
-,,,,,,,,,,,,,99-DWG-10682Redline,,,PM9865688366A/B,"VOC Stabilizer
+,,,,,,,,,,,,,99-DWG-80000007 Redline,,,PM90000123A/B,"VOC Stabilizer
 Overhead Pumps",,,,,
-,,,,,,,,,,,,,,,,PV9865688366,"VOC Stabilizer
+,,,,,,,,,,,,,,,,PV90000123,"VOC Stabilizer
 Accumulator",,,,,
 "4. Node 4: Distillation Tower,
 Distillation Tower Overheads
@@ -184,56 +183,56 @@ to Desalter Wash Water
 Heater, Bottom Product
 Cooler and Distillation Tower
 Bottoms Product to Storage
-(T8616988366, PM5655988366A/B, AF2650088366,
-Heat Exchanger EX8231088366,
-Heat Exchanger EX9107688366A/B)",,,,,,,,,"Distillation Tower Bottoms - 525-560F,
+(T90000445, PM90000409A/B, AF90000275,
+Heat Exchanger EX90000232,
+Heat Exchanger EX90000200A/B)",,,,,,,,,"Distillation Tower Bottoms - 525-560F,
 9-11 psig, temperature to storage =
 140-160F, product flow rate = 250-
 450 GPM; bottoms product
 temperature controlled by turning fin
 fans on/off
-EX9865688366:
+EX90000123:
 - Shell MAWP = 305 psig @ 450
 degF
 - Tube MAWP = 305 psig @ 450
 degF
 - Duty = 1.34 MMBTU/Hr
-AF5158388366:
+AF90000445:
 - Design = 50 psig MAWP @ 300
 degF
 - Design Duty = 150.5 MMBTU/Hr
-PV5158388366:
+PV90000445:
 - Design = 50 psig MAWP @ 300
 degF
 - MDMT = 10 degF @ 50 psig
-PM2650088366A/B:
+PM90000275A/B:
 - MAWP = 533 psig @ 139 degF
 - Design = 121 degF @ 119 psi
-deltaP",,,,99-DWG-11256,,,EX5655988366,"Diesel to Feed
+deltaP",,,,99-DWG-80000004,,,EX90000409,"Diesel to Feed
 Preheater",,,,,
-,,,,,,,,,,,,,,,,EX8231088366,"Bottoms to Feed
+,,,,,,,,,,,,,,,,EX90000232,"Bottoms to Feed
 Preheater",,,,,
-,,,,,,,,,,,,,99-DWG-26429,,,T2503188366,"VOC Stabilizer
+,,,,,,,,,,,,,99-DWG-80000005,,,T90000123,"VOC Stabilizer
 Column",,,,,
-,,,,,,,,,,,,,99-DWG-13817,,,T8616988366,Distillation Tower,,,,,
-,,,,,,,,,,,,,99-DWG-86151,,,PM5655988366A/B,"Distillation Tower
+,,,,,,,,,,,,,99-DWG-80000012,,,T90000445,Distillation Tower,,,,,
+,,,,,,,,,,,,,99-DWG-80000023,,,PM90000409A/B,"Distillation Tower
 Bottoms Product
 Pumps",,,,,
-,,,,,,,,,,,,,99-DWG-41352,,,AF2650088366,"Bottoms Product
+,,,,,,,,,,,,,99-DWG-80000024,,,AF90000275,"Bottoms Product
 Cooler",,,,,
-,,,,,,,,,,,,,40-PI7168488366A,,,EX7287088366A/B,"Bottoms Product to
+,,,,,,,,,,,,,99-DWG-80000045,,,EX90000652A/B,"Bottoms Product to
 Desalter Wash
 Water Heater",,,,,
-,,,,,,,,,,,,,,,,EX9107688366A/B,"Bottoms Product to
+,,,,,,,,,,,,,,,,EX90000200A/B,"Bottoms Product to
 Desalter Wash
 Water Heater",,,,,
-,,,,,,,,,,,,,99-DWG-66841,,,EX9865688366,"Light VOC to
+,,,,,,,,,,,,,99-DWG-80000003,,,EX90000123,"Light VOC to
 Feed Preheater",,,,,
-,,,,,,,,,,,,,,,,EX5158388366,"Heavy VOC to
+,,,,,,,,,,,,,,,,EX90000445,"Heavy VOC to
 Feed Preheater",,,,,
-,,,,,,,,,,,,,,,,EX2650088366,"Kero to Feed
+,,,,,,,,,,,,,,,,EX90000275,"Kero to Feed
 Preheater",,,,,
-,,,,,,,,,,,,,99-DWG-66841Redline,,,EX9865688366,"Light VOC to
+,,,,,,,,,,,,,99-DWG-80000003 Redline,,,EX90000123,"Light VOC to
 Feed Preheater",,,,,
 ,,,,,,,,,,,,,,,,,,,,,,
 ,,,,,,,,,,,,,,,,,,,Page 7,,,
@@ -247,9 +246,9 @@ Nodes,,,,,,,,,Design Conditions/Parameters,,,,"Drawings /
 References",,,Equipment,,,,,,
 ,,,,,,,,,,,,,,,,,,,,,,
 ,,,,,,,,,,,,,,,,Tag,Description,,,,,
-,,,,,,,,,,,,,,,,EX5158388366,"Heavy VOC to
+,,,,,,,,,,,,,,,,EX90000445,"Heavy VOC to
 Feed Preheater",,,,,
-,,,,,,,,,,,,,,,,EX2650088366,"Kero to Feed
+,,,,,,,,,,,,,,,,EX90000275,"Kero to Feed
 Preheater",,,,,
 "5. Node 5: Distillation Tower
 Overhead System: Distillation
@@ -257,84 +256,82 @@ Tower Condenser,
 Accumulator, Overhead
 Pumps, Light VOC
 Product Cooler and Light
-VOC to Storage (AF5158388366,
-PV5158388366, PM2650088366A/B, Heat
-Exchanger EX9865688366) to tanks
+VOC to Storage (AF90000445,
+PV90000445, PM90000275, Heat
+Exchanger EX90000123) to tanks
 24/25",,,,,,,,,"Overhead pressure - 9-11 psig,
 overhead temperature ~188F,
 temperature to storage - 67-72F
-after CH-1/2 chillers.
+after CH90000845/90001219 chillers.
 12 fin fan banks, 24 fans. Typically
 run all fans, may be able to shut 5
 fans in winter.
-EX8231088366:
+EX90000232:
 - Shell MAWP = 305 psig @ 650
 degF
 - Tube MAWP = 305 psig @ 650
 degF
 - Duty = 29.7 MMBTU/Hr
-T8616988366:
+T90000445:
 - Design = 50 psig MAWP @ 575
 degF
 - MDMT = 50 psig @ -20 degF
-PM5655988366A/B:
+PM90000409A/B:
 - MAWP = 562 psig @ 575 degF @
 deltaP 105 psi
 - Design = 631 GPM, 75 HP, 3550
 RPM, 548 degF
-AF2650088366:
+AF90000275:
 - Design = 250 psig MAWP @ 625
 degF
-- Design Duty = 49.5 MMBTU/Hr",,,,99-DWG-66841,,,EX9865688366,"Light VOC to
+- Design Duty = 49.5 MMBTU/Hr",,,,99-DWG-80000003,,,EX90000123,"Light VOC to
 Feed Preheater",,,,,
-,,,,,,,,,,,,,,,,EX5158388366,"Heavy VOC to
+,,,,,,,,,,,,,,,,EX90000445,"Heavy VOC to
 Feed Preheater",,,,,
-,,,,,,,,,,,,,,,,EX2650088366,"Kero to Feed
+,,,,,,,,,,,,,,,,EX90000275,"Kero to Feed
 Preheater",,,,,
-,,,,,,,,,,,,,99-DWG-66841Redline,,,EX9865688366,"Light VOC to
+,,,,,,,,,,,,,99-DWG-80000003 Redline,,,EX90000123,"Light VOC to
 Feed Preheater",,,,,
-,,,,,,,,,,,,,,,,EX5158388366,"Heavy VOC to
+,,,,,,,,,,,,,,,,EX90000445,"Heavy VOC to
 Feed Preheater",,,,,
-,,,,,,,,,,,,,,,,EX2650088366,"Kero to Feed
+,,,,,,,,,,,,,,,,EX90000275,"Kero to Feed
 Preheater",,,,,
-,,,,,,,,,,,,,99-DWG-13817,,,T8616988366,Distillation Tower,,,,,
-,,,,,,,,,,,,,99-DWG-54570,,,AF5158388366,"Distillation Tower
+,,,,,,,,,,,,,99-DWG-80000012,,,T90000445,Distillation Tower,,,,,
+,,,,,,,,,,,,,99-DWG-80000013,,,AF90000445,"Distillation Tower
 Condenser",,,,,
-,,,,,,,,,,,,,99-DWG-32854,,,AF5158388366,"Distillation Tower
+,,,,,,,,,,,,,99-DWG-80000014,,,AF90000445,"Distillation Tower
 Condenser",,,,,
-,,,,,,,,,,,,,99-DWG-87711,,,AF5158388366,"Distillation Tower
+,,,,,,,,,,,,,99-DWG-80000015,,,AF90000445,"Distillation Tower
 Condenser",,,,,
-,,,,,,,,,,,,,99-DWG-37948,,,PM2650088366A/B,"Distillation Tower
+,,,,,,,,,,,,,99-DWG-80000016,,,PM90000275A/B,"Distillation Tower
 Overhead Pumps",,,,,
-,,,,,,,,,,,,,,,,PV5158388366,"Distillation Tower
+,,,,,,,,,,,,,,,,PV90000445,"Distillation Tower
 Accumulator",,,,,
-,,,,,,,,,,,,,99-DWG-25575,,,,"Light VOC
+,,,,,,,,,,,,,99-DWG-80000020,,,,"Light VOC
 Product to Storage",,,,,
-,,,,,,,,,,,,,99-DWG-25575Redline,,,,"Light VOC
+,,,,,,,,,,,,,99-DWG-80000020 Redline,,,,"Light VOC
 Product to Storage",,,,,
 "6. Node 6: Heavy VOC
-Side Draw From T8616988366 to
-Heavy VOC Stripper (T-
-103), Stripper Reboiler, and
+Side Draw From T90000445 to
+Heavy VOC Stripper (T90000275), Stripper Reboiler, and
 Heavy VOC Stripper
 Bottoms Pump to Feed
 Preheater and Product
 Cooler to Storage;
-Overhead Vapor Return to T-
-102 (T5907588366, Heat Exchanger
-EX7950288366, PM8231088366A/B, Heat
-Exchanger EX5158388366, AF8231088366)",,,,,,,,,"Normally run with no hot oil on
-reboiler (Heat Exchanger EX7950288366),
-cooled to ~90F in AF8231088366, stripper
+Overhead Vapor Return to T90000445 (T90000275, Heat Exchanger
+EX90000265, PM90000232A/B, Heat
+Exchanger EX90000445, AF90000232)",,,,,,,,,"Normally run with no hot oil on
+reboiler (Heat Exchanger EX90000265),
+cooled to ~90F in AF90000232, stripper
 pressure approximately same as
 Distillation Tower.
-EX5158388366:
+EX90000445:
 - Shell MAWP = 305 psig @ 450
 degF
 - Tube MAWP = 305 psig @ 450
 degF
 - Duty = 13.6 MMBTU/Hr
-EX7950288366:
+EX90000265:
 - Shell MAWP = 83 psig @ 650 degF
 - Shell MDMT = -20 degF @ 83 psig
 - Tube MAWP = 156 psig @ 700
@@ -342,36 +339,36 @@ degF
 - Tube MDMT = -20 degF @ 156
 psig
 - Duty = 13.4 MMBTU/Hr
-T5907588366:
+T90000275:
 - Design = 50 psig MAWP @ 400
 degF
 - MDMT = 10 degF @ 50 psig
-PM8231088366A/B:
-- MAWP = 642 psig @ 350 degF",,,,99-DWG-66841,,,EX9865688366,"Light VOC to
+PM90000232A/B:
+- MAWP = 642 psig @ 350 degF",,,,99-DWG-80000003,,,EX90000123,"Light VOC to
 Feed Preheater",,,,,
-,,,,,,,,,,,,,,,,EX5158388366,"Heavy VOC to
+,,,,,,,,,,,,,,,,EX90000445,"Heavy VOC to
 Feed Preheater",,,,,
-,,,,,,,,,,,,,,,,EX2650088366,"Kero to Feed
+,,,,,,,,,,,,,,,,EX90000275,"Kero to Feed
 Preheater",,,,,
-,,,,,,,,,,,,,99-DWG-66841Redline,,,EX9865688366,"Light VOC to
+,,,,,,,,,,,,,99-DWG-80000003 Redline,,,EX90000123,"Light VOC to
 Feed Preheater",,,,,
-,,,,,,,,,,,,,,,,EX5158388366,"Heavy VOC to
+,,,,,,,,,,,,,,,,EX90000445,"Heavy VOC to
 Feed Preheater",,,,,
-,,,,,,,,,,,,,,,,EX2650088366,"Kero to Feed
+,,,,,,,,,,,,,,,,EX90000275,"Kero to Feed
 Preheater",,,,,
-,,,,,,,,,,,,,99-DWG-13817,,,T8616988366,Distillation Tower,,,,,
-,,,,,,,,,,,,,99-DWG-36509,,,T5907588366,"Heavy VOC
+,,,,,,,,,,,,,99-DWG-80000012,,,T90000445,Distillation Tower,,,,,
+,,,,,,,,,,,,,99-DWG-80000017,,,T90000275,"Heavy VOC
 Stripper",,,,,
-,,,,,,,,,,,,,,,,EX7950288366,"Heavy VOC
+,,,,,,,,,,,,,,,,EX90000265,"Heavy VOC
 Stripper Reboiler",,,,,
-,,,,,,,,,,,,,99-DWG-43620,,,PM8231088366A/B,"Heavy VOC
+,,,,,,,,,,,,,99-DWG-80000019,,,PM90000232A/B,"Heavy VOC
 Stripper Product
 Pumps",,,,,
-,,,,,,,,,,,,,,,,PM2683588366A/B,"Keto Stripper
+,,,,,,,,,,,,,,,,PM90000170A/B,"Keto Stripper
 Product Pumps",,,,,
-,,,,,,,,,,,,,,,,PM3868888366A/B,"Diesel Stripper
+,,,,,,,,,,,,,,,,PM90001002A/B,"Diesel Stripper
 Product Pumps",,,,,
-,,,,,,,,,,,,,99-DWG-25575,,,,"Light VOC
+,,,,,,,,,,,,,99-DWG-80000020,,,,"Light VOC
 Product to Storage",,,,,
 ,,,,,,,,,,,,,,,,,,,,,,
 ,,,,,,,,,,,,,,,,,,,Page 8,,,
@@ -384,38 +381,36 @@ DEMO Process Unit,,,,,,,,,,,,,,,,,,,,,,
 Nodes,,,,,,,,,"Design Conditions/Parameters
 - Design = 493 GPM, 60 HP, 3550
 RPM, 314 degF
-AF8231088366:
+AF90000232:
 - Design = 250 psig MAWP @ 375
 degF
 - Design Duty = 15.3 MMBTU/Hr",,,,"Drawings /
 References",,,Equipment,,,,,,
 ,,,,,,,,,,,,,,,,,,,,,,
 ,,,,,,,,,,,,,,,,Tag,Description,,,,,
-,,,,,,,,,,,,,99-DWG-25575Redline,,,,"Light VOC
+,,,,,,,,,,,,,99-DWG-80000020 Redline,,,,"Light VOC
 Product to Storage",,,,,
-,,,,,,,,,,,,,99-DWG-10519,,,AF8231088366,"Heavy VOC
+,,,,,,,,,,,,,99-DWG-80000021,,,AF90000232,"Heavy VOC
 Product Cooler",,,,,
 "7. Node 7: Kero Side draw
-from T8616988366 to Kero Stripper
-(T8724388366), Stripper Reboiler,
+from T90000445 to Kero Stripper
+(T90000409), Stripper Reboiler,
 and Stripper Bottoms Pump
-to Heat Exchanger EX-59075Feed Preheater and to Kero
+to Heat Exchanger EX90000275 Feed Preheater and to Kero
 Product Cooler to Storage;
-Vapor Return to T8616988366 (T-
-104, Heat Exchanger EX-
-109, PM2683588366A/B, Heat
-Exchanger EX2650088366, AF5655988366)",,,,,,,,,"Kero stripper runs at ~360-390F,
+Vapor Return to T90000445 (T90000409, Heat Exchanger EX90000384, PM90000170A/B, Heat
+Exchanger EX90000275, AF90000409)",,,,,,,,,"Kero stripper runs at ~360-390F,
 stripper pressure approx. same as
 Distillation Tower.
 Kero Filters - moisture and
 particulate removal
-EX2650088366:
+EX90000275:
 - Shell MAWP = 305 psig @ 450
 degF
 - Tube MAWP = 305 psig @ 450
 degF
 - Duty = 33.8 MMBTU/Hr
-EX3343388366:
+EX90000384:
 - Shell MAWP = 258 psig @ 650
 degF
 - Shell MDMT = -20 degF @ 258
@@ -425,73 +420,72 @@ degF
 - Tube MDMT = -20 degF @ 298
 psig
 - Duty = 24.7 MMBTU/Hr
-T8724388366:
+T90000409:
 - Design = 50 psig MAWP @ 600
 degF
 - MDMT = 10 degF @ 50 psig
-PM2683588366A/B:
+PM90000170A/B:
 - MAWP = 535 psig @ 450 degF
 - Design = 978 GPM, 100 HP, 1775
 RPM, 412 degF
-AF5655988366:
+AF90000409:
 - Design = 250 psig MAWP @ 450
 degF
-- Design Duty = 46.4 MMBTU/Hr",,,,99-DWG-66841,,,EX9865688366,"Light VOC to
+- Design Duty = 46.4 MMBTU/Hr",,,,99-DWG-80000003,,,EX90000123,"Light VOC to
 Feed Preheater",,,,,
-,,,,,,,,,,,,,,,,EX5158388366,"Heavy VOC to
+,,,,,,,,,,,,,,,,EX90000445,"Heavy VOC to
 Feed Preheater",,,,,
-,,,,,,,,,,,,,,,,EX2650088366,"Kero to Feed
+,,,,,,,,,,,,,,,,EX90000275,"Kero to Feed
 Preheater",,,,,
-,,,,,,,,,,,,,99-DWG-66841Redline,,,EX9865688366,"Light VOC to
+,,,,,,,,,,,,,99-DWG-80000003 Redline,,,EX90000123,"Light VOC to
 Feed Preheater",,,,,
-,,,,,,,,,,,,,,,,EX5158388366,"Heavy VOC to
+,,,,,,,,,,,,,,,,EX90000445,"Heavy VOC to
 Feed Preheater",,,,,
-,,,,,,,,,,,,,,,,EX2650088366,"Kero to Feed
+,,,,,,,,,,,,,,,,EX90000275,"Kero to Feed
 Preheater",,,,,
-,,,,,,,,,,,,,99-DWG-13817,,,T8616988366,Distillation Tower,,,,,
-,,,,,,,,,,,,,99-DWG-83437,,,T8724388366,Kero Stripper,,,,,
-,,,,,,,,,,,,,,,,EX3343388366,"Kero Stripper
+,,,,,,,,,,,,,99-DWG-80000012,,,T90000445,Distillation Tower,,,,,
+,,,,,,,,,,,,,99-DWG-80000018,,,T90000409,Kero Stripper,,,,,
+,,,,,,,,,,,,,,,,EX90000384,"Kero Stripper
 Reboiler",,,,,
-,,,,,,,,,,,,,99-DWG-43620,,,PM8231088366A/B,"Heavy VOC
+,,,,,,,,,,,,,99-DWG-80000019,,,PM90000232A/B,"Heavy VOC
 Stripper Product
 Pumps",,,,,
-,,,,,,,,,,,,,,,,PM2683588366A/B,"Keto Stripper
+,,,,,,,,,,,,,,,,PM90000170A/B,"Keto Stripper
 Product Pumps",,,,,
-,,,,,,,,,,,,,,,,PM3868888366A/B,"Diesel Stripper
+,,,,,,,,,,,,,,,,PM90001002A/B,"Diesel Stripper
 Product Pumps",,,,,
-,,,,,,,,,,,,,99-DWG-25575,,,,"Light VOC
+,,,,,,,,,,,,,99-DWG-80000020,,,,"Light VOC
 Product to Storage",,,,,
-,,,,,,,,,,,,,99-DWG-25575Redline,,,,"Light VOC
+,,,,,,,,,,,,,99-DWG-80000020 Redline,,,,"Light VOC
 Product to Storage",,,,,
-,,,,,,,,,,,,,99-DWG-64319,,,AF5655988366,"Kero Product
+,,,,,,,,,,,,,99-DWG-80000022,,,AF90000409,"Kero Product
 Cooler",,,,,
 "8. Node 8: Diesel Stripper
-(T1713588366, Heat Exchanger EX-
-110, AF2683588366, PM3868888366A/B)",,,,,,,,,"Diesel stripper runs at ~525-530F,
+(T90000232, Heat Exchanger EX90000801, AF90000170, PM90001002A/B)",,,,,,,,,"Diesel stripper runs at ~525-530F,
 stripper pressure approx. same as
 Distillation Tower
-EX5655988366:
+EX90000409:
 - Shell MAWP = 311 psig @ 650
 degF
 - Tube MAWP = 311 psig @ 650
 degF
 - Duty = 18.9 MMBTU/Hr
-PM3868888366A/B:
+PM90001002A/B:
 - MAWP = 543 psig @ 650 degF
 - Design = 320 GPM, 50 HP, 3575
-RPM, 608 degF",,,,99-DWG-11256,,,EX5655988366,"Diesel to Feed
+RPM, 608 degF",,,,99-DWG-80000004,,,EX90000409,"Diesel to Feed
 Preheater",,,,,
-,,,,,,,,,,,,,,,,EX8231088366,"Bottoms to Feed
+,,,,,,,,,,,,,,,,EX90000232,"Bottoms to Feed
 Preheater",,,,,
-,,,,,,,,,,,,,99-DWG-13817,,,T8616988366,Distillation Tower,,,,,
-,,,,,,,,,,,,,99-DWG-43620,,,PM8231088366A/B,"Heavy VOC
+,,,,,,,,,,,,,99-DWG-80000012,,,T90000445,Distillation Tower,,,,,
+,,,,,,,,,,,,,99-DWG-80000019,,,PM90000232A/B,"Heavy VOC
 Stripper Product
 Pumps",,,,,
-,,,,,,,,,,,,,,,,PM2683588366A/B,"Keto Stripper
+,,,,,,,,,,,,,,,,PM90000170A/B,"Keto Stripper
 Product Pumps",,,,,
-,,,,,,,,,,,,,,,,PM3868888366A/B,"Diesel Stripper
+,,,,,,,,,,,,,,,,PM90001002A/B,"Diesel Stripper
 Product Pumps",,,,,
-,,,,,,,,,,,,,99-DWG-25575,,,,"Light VOC
+,,,,,,,,,,,,,99-DWG-80000020,,,,"Light VOC
 Product to Storage",,,,,
 ,,,,,,,,,,,,,,,,,,,,,,
 ,,,,,,,,,,,,,,,,,,,Page 9,,,
@@ -502,7 +496,7 @@ Study Date: 2024/03/25-2024/04/15",,,,,,,,
 DEMO Process Unit,,,,,,,,,,,,,,,,,,,,,,
 ,,,,,,,,,,,,,,,,,,,,,,
 Nodes,,,,,,,,,"Design Conditions/Parameters
-EX8850888366:
+EX90000801:
 - Shell MAWP = 96 psig @ 650 degF
 - Shell MDMT = -20 degF @ 96 psig
 - Tube MAWP = 186 psig @ 700
@@ -510,106 +504,104 @@ degF
 - Tube MDMT = -20 degF @ 186
 psig
 - Duty = 7.04 MMBTU/Hr
-AF2683588366:
+AF90000170:
 - MAWP = 250 psig @ 700 degF
 - Design Duty = 26.14 MMBTU/Hr",,,,"Drawings /
 References",,,Equipment,,,,,,
 ,,,,,,,,,,,,,,,,,,,,,,
 ,,,,,,,,,,,,,,,,Tag,Description,,,,,
-,,,,,,,,,,,,,99-DWG-25575Redline,,,,"Light VOC
+,,,,,,,,,,,,,99-DWG-80000020 Redline,,,,"Light VOC
 Product to Storage",,,,,
-,,,,,,,,,,,,,99-DWG-86151,,,PM5655988366A/B,"Distillation Tower
+,,,,,,,,,,,,,99-DWG-80000023,,,PM90000409A/B,"Distillation Tower
 Bottoms Product
 Pumps",,,,,
-,,,,,,,,,,,,,99-DWG-41352,,,AF2650088366,"Bottoms Product
+,,,,,,,,,,,,,99-DWG-80000024,,,AF90000275,"Bottoms Product
 Cooler",,,,,
-,,,,,,,,,,,,,99-DWG-67189,,,T1713588366,Diesel Stripper,,,,,
-,,,,,,,,,,,,,,,,EX8850888366,"Diesel Stripper
+,,,,,,,,,,,,,99-DWG-80000037,,,T90000232,Diesel Stripper,,,,,
+,,,,,,,,,,,,,,,,EX90000801,"Diesel Stripper
 Reboiler",,,,,
-,,,,,,,,,,,,,99-DWG-21163,,,AF2683588366,"Diesel Product
+,,,,,,,,,,,,,99-DWG-80000038,,,AF90000170,"Diesel Product
 Cooler",,,,,
-"9. Node 9: From PV-86169Distillation Tower Accumulator to
+"9. Node 9: From PV90000445 Distillation Tower Accumulator to
 Recycle Gas Compressor,
 Recycle Compressor Suction
 Knockout Drum, Recycle
 Cooler, Recycle Gas
 Knockout Drum, Recycle
 Gas Knockout Pump to Fuel
-Gas System, (PV3868888366, AF-
-108, PV3343388366, PM9407688366, PM-
-113)",,,,,,,,,"Inlet pressure 8-12 psig to ~70 psig
+Gas System, (PV90001002, AF90000265, PV90000384, PM90001299, PM90000571)",,,,,,,,,"Inlet pressure 8-12 psig to ~70 psig
 through compressor, liquids
 knocked out and returned to
 Stabilizer feed
-CM9865688366A/B:
+CM90000123A/B:
 - Suction P = 16 psia @ 165 degF
 - Discharge P = 80 psia @ 205 degF
-PV7950288366:
+PV90000265:
 - MAWP = 150 psig @ 300 degF
 - MDMT = 10 degF @ 150 psig
-AF7950288366:
+AF90000265:
 - MAWP = 150 psig @ 350 degF
 - MDMT = -20 degF @ 150 psig
-PV3868888366:
+PV90001002:
 - MAWP = FV/100 psig @ 250 degF
 - MDMT = 10 degF @ 100 psig
-HTR9865688366:
+HTR90000123:
 - MAWP = 100 psig @ 300 degF
 - MDMT = -20 degF @ 100 psig
-EX4218188366:
+EX90000249:
 -MAWP Shell = 150 psig @ 350
 degF
 - MDMT Shell = -20 degF @ 150
 psig
-PV3343388366:
+PV90000384:
 - MAWP = FV/125 psig @ 250 degF
-- MDMT = -10 degF @ 100 psig",,,,99-DWG-66841,,,EX9865688366,"Light VOC to
+- MDMT = -10 degF @ 100 psig",,,,99-DWG-80000003,,,EX90000123,"Light VOC to
 Feed Preheater",,,,,
-,,,,,,,,,,,,,,,,EX5158388366,"Heavy VOC to
+,,,,,,,,,,,,,,,,EX90000445,"Heavy VOC to
 Feed Preheater",,,,,
-,,,,,,,,,,,,,,,,EX2650088366,"Kero to Feed
+,,,,,,,,,,,,,,,,EX90000275,"Kero to Feed
 Preheater",,,,,
-,,,,,,,,,,,,,99-DWG-66841Redline,,,EX9865688366,"Light VOC to
+,,,,,,,,,,,,,99-DWG-80000003 Redline,,,EX90000123,"Light VOC to
 Feed Preheater",,,,,
-,,,,,,,,,,,,,,,,EX5158388366,"Heavy VOC to
+,,,,,,,,,,,,,,,,EX90000445,"Heavy VOC to
 Feed Preheater",,,,,
-,,,,,,,,,,,,,,,,EX2650088366,"Kero to Feed
+,,,,,,,,,,,,,,,,EX90000275,"Kero to Feed
 Preheater",,,,,
-,,,,,,,,,,,,,99-DWG-10682,,,PM9865688366A/B,"VOC Stabilizer
+,,,,,,,,,,,,,99-DWG-80000007,,,PM90000123A/B,"VOC Stabilizer
 Overhead Pumps",,,,,
-,,,,,,,,,,,,,,,,PV9865688366,"VOC Stabilizer
+,,,,,,,,,,,,,,,,PV90000123,"VOC Stabilizer
 Accumulator",,,,,
-,,,,,,,,,,,,,99-DWG-10682Redline,,,PM9865688366A/B,"VOC Stabilizer
+,,,,,,,,,,,,,99-DWG-80000007 Redline,,,PM90000123A/B,"VOC Stabilizer
 Overhead Pumps",,,,,
-,,,,,,,,,,,,,,,,PV9865688366,"VOC Stabilizer
+,,,,,,,,,,,,,,,,PV90000123,"VOC Stabilizer
 Accumulator",,,,,
-,,,,,,,,,,,,,99-DWG-21748,,,,"F2503188366 Burner
+,,,,,,,,,,,,,99-DWG-80000011,,,,"F90000123 Burner
 Controls",,,,,
-,,,,,,,,,,,,,99-DWG-37948,,,PM2650088366A/B,"Distillation Tower
+,,,,,,,,,,,,,99-DWG-80000016,,,PM90000275A/B,"Distillation Tower
 Overhead Pumps",,,,,
-,,,,,,,,,,,,,,,,PV5158388366,"Distillation Tower
+,,,,,,,,,,,,,,,,PV90000445,"Distillation Tower
 Accumulator",,,,,
-,,,,,,,,,,,,,99-DWG-11031Redline,,,,"Recycle Gas
+,,,,,,,,,,,,,99-DWG-80000027 Redline,,,,"Recycle Gas
 Compressor",,,,,
-,,,,,,,,,,,,,99-DWG-11031,,,,"Recycle Gas
+,,,,,,,,,,,,,99-DWG-80000027,,,,"Recycle Gas
 Compressor",,,,,
 ,,,,,,,,,,,,,"E000318-01-101
-SHT 1 of 5",,,CS9865688366A,"Compressor
+SHT 1 of 5",,,CS90000123A,"Compressor
 Containment Seal
 Pot",,,,,
-,,,,,,,,,,,,,,,,CM9865688366A-PM,"Seal System
+,,,,,,,,,,,,,,,,CM90000123A-PM,"Seal System
 Circulating Pump",,,,,
-,,,,,,,,,,,,,,,,CM9865688366A-BM,"Seal System
+,,,,,,,,,,,,,,,,CM90000123A-BM,"Seal System
 Blower",,,,,
-,,,,,,,,,,,,,,,,CM9865688366A-AF,"Seal System Heat
+,,,,,,,,,,,,,,,,CM90000123A-AF,"Seal System Heat
 Coil",,,,,
-,,,,,,,,,,,,,,,,CM9865688366A,"Recycle
+,,,,,,,,,,,,,,,,CM90000123A,"Recycle
 Compressor",,,,,
 ,,,,,,,,,,,,,"E000318-01-101
-SHT 2 of 5",,,CS9865688366B,"Compressor
+SHT 2 of 5",,,CS90000123B,"Compressor
 Containment Seal
 Pot",,,,,
-,,,,,,,,,,,,,,,,CM9865688366B-PM,"Seal System
+,,,,,,,,,,,,,,,,CM90000123B-PM,"Seal System
 Circulating Pump",,,,,
 ,,,,,,,,,,,,,,,,,,,,,,
 ,,,,,,,,,,,,,,,,,,PAGE 17153,,,,
@@ -623,50 +615,50 @@ Nodes,,,,,,,,,Design Conditions/Parameters,,,,"Drawings /
 References",,,Equipment,,,,,,
 ,,,,,,,,,,,,,,,,,,,,,,
 ,,,,,,,,,,,,,,,,Tag,Description,,,,,
-,,,,,,,,,,,,,,,,CM9865688366B-BM,"Seal System
+,,,,,,,,,,,,,,,,CM90000123B-BM,"Seal System
 Blower",,,,,
-,,,,,,,,,,,,,,,,CM9865688366B,"Recycle
+,,,,,,,,,,,,,,,,CM90000123B,"Recycle
 Compressor",,,,,
 ,,,,,,,,,,,,,"E000318-01-101
-SHT 3 of 5",,,FL8231088366A/105B,"Compressor Lube
+SHT 3 of 5",,,FL90000232A/105B,"Compressor Lube
 Oil Filter",,,,,
-,,,,,,,,,,,,,,,,HTR5158388366,"Lube Oil Separator
+,,,,,,,,,,,,,,,,HTR90000445,"Lube Oil Separator
 Heater",,,,,
-,,,,,,,,,,,,,,,,PV7950288366,"Lube Oil Separator
+,,,,,,,,,,,,,,,,PV90000265,"Lube Oil Separator
 Vessel",,,,,
 ,,,,,,,,,,,,,"E000318-01-101
-SHT 4 of 5",,,CP9865688366,Control Panel,,,,,
-,,,,,,,,,,,,,,,,CMM9865688366A/B,Compressor Motor,,,,,
-,,,,,,,,,,,,,,,,CPL9865688366A/B,Coupling,,,,,
+SHT 4 of 5",,,CP90000123,Control Panel,,,,,
+,,,,,,,,,,,,,,,,CMM90000123A/B,Compressor Motor,,,,,
+,,,,,,,,,,,,,,,,CPL90000123A/B,Coupling,,,,,
 ,,,,,,,,,,,,,"E000318-01-101
-SHT 5 of 5",,,AF7950288366,Gas Aftercooler,,,,,
-,,,,,,,,,,,,,,,,AF3868888366,"Compressor Lube
+SHT 5 of 5",,,AF90000265,Gas Aftercooler,,,,,
+,,,,,,,,,,,,,,,,AF90001002,"Compressor Lube
 Oil Cooler",,,,,
 ,,,,,,,,,,,,,"E000318-02-102
-SHT 2",,,PV3343388366,"Discharge
+SHT 2",,,PV90000384,"Discharge
 Scrubber",,,,,
-,,,,,,,,,,,,,,,,PM9407688366A/B,Discharge Pump,,,,,
-,,,,,,,,,,,,,E000318-99-DWG-63501,,,EX4218188366,"Gas to Gas Heat
+,,,,,,,,,,,,,,,,PM90001299A/B,Discharge Pump,,,,,
+,,,,,,,,,,,,,E000318-99-DWG-80000000,,,EX90000249,"Gas to Gas Heat
 Exchanger",,,,,
-,,,,,,,,,,,,,,,,HTR9865688366,"Electric Gas
+,,,,,,,,,,,,,,,,HTR90000123,"Electric Gas
 Preheater",,,,,
-,,,,,,,,,,,,,,,,PM4331688366A,Scrubber Pump,,,,,
-,,,,,,,,,,,,,,,,PV3868888366,Suction Scrubber,,,,,
-"10. NODE 17153: Hot Oil Heater,
-F2503188366; hot oil system: Hot oil
+,,,,,,,,,,,,,,,,PM90000571A,Scrubber Pump,,,,,
+,,,,,,,,,,,,,,,,PV90001002,Suction Scrubber,,,,,
+"10. Node 10: Hot Oil Heater,
+F90000123; hot oil system: Hot oil
 Surge Tank, Hot Oil
 Circulation Pumps, Hot oil
-heat exchanger (PV2650088366,
-PM5158388366), including natural
+heat exchanger (PV90000275,
+PM90000445), including natural
 gas and combustion air",,,,,,,,,"Typically run 3 out of 4 hot oil
 circulation pumps. Hot oil
 temperature - 600F when
 exchangers are clean, up TO5131188366-
 650F when exchangers are fouled
-Hot oil to Heat Exchanger EX2683588366,
-Heat Exchanger EX3868888366A/B, Heat
-Exchanger EX3343388366, Heat Exchanger
-EX-63725EX-76255:
+Hot oil to Heat Exchanger EX90001002A/B,
+Heat Exchanger EX90000384, Heat
+Exchanger EX90000801, Heat Exchanger
+EX90000170 X-76255:
 - Shell MAWP = 287 psig @ 650
 degF
 - Shell MDMT = 287 psig @ 20 degF
@@ -674,7 +666,7 @@ degF
 degF
 - Tube MDMT = 276 psig @ 20 degF
 - Duty = 54.3 MMBTU/Hr
-EX3868888366:
+EX90001002:
 - Shell MAWP = 227 psig @ 650
 degF
 - Shell MDMT = 227 psig @ 20 degF
@@ -682,41 +674,42 @@ degF
 degF
 - Tube MDMT = 218 psig @ 20 degF
 - Duty = 121.7 MMBTU/Hr
-PV2650088366:
+PV90000275:
 - Design = 50 psig MAWP @ 650
 degF
-PM5158388366A/B/C/D:
-- MAWP = 529 psig @ 625 degF",,,,99-DWG-17483,,,EX2683588366,"VOC Stabilizer
+PM90000445A/B/C/D:
+- MAWP = 529 psig @ 625 degF
+Synthetic reference IDs: EX90000170",,,,99-DWG-80000008,,,EX90000170,"VOC Stabilizer
 Reboiler",,,,,
-,,,,,,,,,,,,,,,,EX3868888366,"Distillation Tower
+,,,,,,,,,,,,,,,,EX90001002,"Distillation Tower
 Feed Preheater",,,,,
-,,,,,,,,,,,,,99-DWG-17483Redline,,,EX2683588366,"VOC Stabilizer
+,,,,,,,,,,,,,99-DWG-80000008 Redline,,,EX90000170,"VOC Stabilizer
 Reboiler",,,,,
-,,,,,,,,,,,,,,,,EX3868888366,"Distillation Tower
+,,,,,,,,,,,,,,,,EX90001002,"Distillation Tower
 Feed Preheater",,,,,
-,,,,,,,,,,,,,99-DWG-66864,,,PV2650088366,Hot Oil Surge Tank,,,,,
-,,,,,,,,,,,,,,,,PM5158388366A/B/C/D,"Hot Oil Circulation
+,,,,,,,,,,,,,99-DWG-80000009,,,PV90000275,Hot Oil Surge Tank,,,,,
+,,,,,,,,,,,,,,,,PM90000445A/B/C/D,"Hot Oil Circulation
 Pumps",,,,,
-,,,,,,,,,,,,,"99-DWG-66864Redline
-1",,,PV2650088366,Hot Oil Surge Tank,,,,,
-,,,,,,,,,,,,,,,,PM5158388366A/B/C/D,"Hot Oil Circulation
+,,,,,,,,,,,,,"99-DWG-80000009 Redline
+1",,,PV90000275,Hot Oil Surge Tank,,,,,
+,,,,,,,,,,,,,,,,PM90000445A/B/C/D,"Hot Oil Circulation
 Pumps",,,,,
-,,,,,,,,,,,,,"99-DWG-66864Redline
-2",,,PV2650088366,Hot Oil Surge Tank,,,,,
-,,,,,,,,,,,,,,,,PM5158388366A/B/C/D,"Hot Oil Circulation
+,,,,,,,,,,,,,"99-DWG-80000009 Redline
+2",,,PV90000275,Hot Oil Surge Tank,,,,,
+,,,,,,,,,,,,,,,,PM90000445A/B/C/D,"Hot Oil Circulation
 Pumps",,,,,
-,,,,,,,,,,,,,99-DWG-83610,,,F2503188366,Hot Oil Heater,,,,,
-,,,,,,,,,,,,,99-DWG-36509,,,T5907588366,"Heavy VOC
+,,,,,,,,,,,,,99-DWG-80000010,,,F90000123,Hot Oil Heater,,,,,
+,,,,,,,,,,,,,99-DWG-80000017,,,T90000275,"Heavy VOC
 Stripper",,,,,
-,,,,,,,,,,,,,,,,EX7950288366,"Heavy VOC
+,,,,,,,,,,,,,,,,EX90000265,"Heavy VOC
 Stripper Reboiler",,,,,
-,,,,,,,,,,,,,99-DWG-83437,,,T8724388366,Kero Stripper,,,,,
-,,,,,,,,,,,,,,,,EX3343388366,"Kero Stripper
+,,,,,,,,,,,,,99-DWG-80000018,,,T90000409,Kero Stripper,,,,,
+,,,,,,,,,,,,,,,,EX90000384,"Kero Stripper
 Reboiler",,,,,
-,,,,,,,,,,,,,99-DWG-67189,,,T1713588366,Diesel Stripper,,,,,
-,,,,,,,,,,,,,,,,EX8850888366,"Diesel Stripper
+,,,,,,,,,,,,,99-DWG-80000037,,,T90000232,Diesel Stripper,,,,,
+,,,,,,,,,,,,,,,,EX90000801,"Diesel Stripper
 Reboiler",,,,,
-,,,,,,,,,,,,,13040-D4586888366-1,,,F9003988366,Hot Oil Heater,,,,,
+,,,,,,,,,,,,,13040-D90000244-1,,,F90001057,Hot Oil Heater,,,,,
 ,,,,,,,,,,,,,,,,,,,,,,
 ,,,,,,,,,,,,,,,,,,PAGE 85925,,,,
 ,,,,,,,,,,,,,,,,,,,,,,
@@ -728,7 +721,7 @@ DEMO Process Unit,,,,,,,,,,,,,,,,,,,,,,
 Nodes,,,,,,,,,"Design Conditions/Parameters
 - Design = 2433 GPM, 400 HP, 1750
 RPM, 536 degF @ 160 psi deltaP
-EX7950288366:
+EX90000265:
 - Shell MAWP = 83 psig @ 650 degF
 - Shell MDMT = -20 degF @ 83 psig
 - Tube MAWP = 156 psig @ 700
@@ -736,7 +729,7 @@ degF
 - Tube MDMT = -20 degF @ 156
 psig
 - Duty = 13.4 MMBTU/Hr
-EX3343388366:
+EX90000384:
 - Shell MAWP = 258 psig @ 650
 degF
 - Shell MDMT = -20 degF @ 258
@@ -746,7 +739,7 @@ degF
 - Tube MDMT = -20 degF @ 298
 psig
 - Duty = 24.7 MMBTU/Hr
-EX8850888366:
+EX90000801:
 - Shell MAWP = 96 psig @ 650 degF
 - Shell MDMT = -20 degF @ 96 psig
 - Tube MAWP = 186 psig @ 700
@@ -758,55 +751,55 @@ References",,,Equipment,,,,,,
 ,,,,,,,,,,,,,,,,,,,,,,
 ,,,,,,,,,,,,,,,,Tag,Description,,,,,
 ,,,,,,,,,,,,,,,,,,,,,,
-"11. NODE 85925: Butane/Y
+"11. Node 11: Butane/Y
 Grade Storage Sphere,
-pumps and truck rack",,,,,,,,,"PV-60965and PV8558988366 - 20,000 bbl
-each; pump PM6156188366A/B/C - 1000
-GPM, LR9032652300 racks,
+pumps and truck rack",,,,,,,,,"PV90001218 and PV90001311 - 20,000 bbl
+each; pump PM90001269A/B/C - 1000
+GPM, LR90000015/90000598 racks,
 Water draw off - 2x/shift;
-Typically only run PM6156188366C, as this
-is the only PM-70050pump that has an
+Typically only run PM90001269C, as this
+is the only PM90001269 pump that has an
 inline strainer to prevent solids.
-PV2300788366:
+PV90001218:
 - Design = 120 psig MAWP @ 210/-
 20 degF and Full Vac @ - 20 degF
 - Capacity = 23,044 bbls
-PM6156188366A/B/C:
+PM90001269A/B/C:
 - Design = 1000 GPM, 60 HP @
 1785 RPM
 - Temp = 120 degF
-F9505424534:
+F90000015/90000598:
 - Design = 285 psig @ 150 degF
 - MDMT = -20 degF @ 285 psig
-LR9032688366:
+LR90000015:
 - Size = 6"" - 500 GPM each bay,
 1000 GPM total flow
 - Design = 285 psig @ 100 degF
-PM9032688366:
+PM90000015:
 - Capacity = 2 GPM
 - Design = 1 HP @ 1725 RPM
-LR6044288366:
+LR90000598:
 - Loading Size = 6"" - 500 GPM each
 bay, 1000 GPM total flow
-- Design = 150 psig @ 100 degF",,,,99-DWG-23704,,,PV2300788366,"Y-Grade Storage
+- Design = 150 psig @ 100 degF",,,,99-DWG-80000028,,,PV90001218,"Y-Grade Storage
 Sphere",,,,,
-,,,,,,,,,,,,,99-DWG-48291,,,PM6156188366A/B/C,"Multi-Stage
+,,,,,,,,,,,,,99-DWG-80000029,,,PM90001269A/B/C,"Multi-Stage
 Vertical Turbine
 Pump",,,,,
-,,,,,,,,,,,,,99-DWG-45195,,,F9505424534,"Truck Unloading
+,,,,,,,,,,,,,99-DWG-80000034,,,F90000015/90000598,"Truck Unloading
 Filter",,,,,
-,,,,,,,,,,,,,,,,LR9032688366,Truck Loading Skid,,,,,
-,,,,,,,,,,,,,,,,PM9032688366,Prover Drain Pump,,,,,
-,,,,,,,,,,,,,99-DWG-56846,,,LR6044288366,"Truck Loading and
+,,,,,,,,,,,,,,,,LR90000015,Truck Loading Skid,,,,,
+,,,,,,,,,,,,,,,,PM90000015,Prover Drain Pump,,,,,
+,,,,,,,,,,,,,99-DWG-80000039,,,LR90000598,"Truck Loading and
 Unloading Skid",,,,,
-,,,,,,,,,,,,,,,,F9386916166,"Truck Loading
+,,,,,,,,,,,,,,,,F90001301/90001223,"Truck Loading
 Filter",,,,,
-,,,,,,,,,,,,,,,,PM6044288366,Prover Drain PO,,,,,
-,,,,,,,,,,,,,99-DWG-49802,,,LR6044288366,"Truck Loading and
+,,,,,,,,,,,,,,,,PM90000598,Prover Drain PO,,,,,
+,,,,,,,,,,,,,99-DWG-80000040,,,LR90000598,"Truck Loading and
 Unloading Skid",,,,,
-,,,,,,,,,,,,,,,,F8723212980,"Truck Unloading
+,,,,,,,,,,,,,,,,F90000064/90000082,"Truck Unloading
 Filter",,,,,
-,,,,,,,,,,,,,99-DWG-73073,,,PV8558988366,"Butane/Y-Grade
+,,,,,,,,,,,,,99-DWG-80000041,,,PV90001311,"Butane/Y-Grade
 Storage Sphere",,,,,
 ,,,,,,,,,,,,,,,,,,,,,,
 ,,,,,,,,,,,,,,,,,,PAGE 59674,,,,
@@ -820,16 +813,16 @@ Nodes,,,,,,,,,"Design Conditions/Parameters
 - Unloading Size = 4"" - 160 GPM
 each bay, 320 GPM total flow
 - Design = 285 psig @ 100 degF
-F9386916166:
+F90001301/90001223:
 - Design = 285 psig @ 150 degF
 - MDMT = -20 degF
-PM6044288366:
+PM90000598:
 - Capacity = 2 GPM
 - Design = 1 HP @ 172 RPM
-F8723212980:
+F90000064/90000082:
 - Design = 250 psig @ 150 degF
 - MDMT = -20 degF @ 250 psig
-PV8558988366:
+PV90001311:
 - Design = 120 psig MAWP @ 210/-
 20 degF and Full Vac @ -20 degF
 - Capacity = 23,044 bbls",,,,"Drawings /
@@ -837,63 +830,61 @@ References",,,Equipment,,,,,,
 ,,,,,,,,,,,,,,,,,,,,,,
 ,,,,,,,,,,,,,,,,Tag,Description,,,,,
 ,,,,,,,,,,,,,,,,,,,,,,
-"12. NODE 59674: Flare, Flare
+"12. Node 12: Flare, Flare
 Knockout Drum, Flare
-Knockout Drum Pump (PV-
-305, PM9538388366) and Flare,
-Flow switch FL8410388366",,,,,,,,,"Knockout drum pumps in manual,
+Knockout Drum Pump (PV90000695, PM90000891) and Flare,
+Flow switch FL90000394",,,,,,,,,"Knockout drum pumps in manual,
 typically run once/week.
 Run one flare flower normally, run
 two blowers if high flow rate is
 anticipated
-PV8888988366:
+PV90000695:
 - MAWP = 50 psig @ 300 degF
 - MDMT = 10 degF
-PM9538388366A/B:
+PM90000891A/B:
 - Design = 185 GPM, 15 HP, 1750
-RPM, 31-119 degF @ deltaP 50 psi",,,,99-DWG-16535,,,PV8888988366,"Flare Knockout
+RPM, 31-119 degF @ deltaP 50 psi",,,,99-DWG-80000025,,,PV90000695,"Flare Knockout
 Drum",,,,,
-,,,,,,,,,,,,,,,,PM9538388366A/B,"Flare Knockout
+,,,,,,,,,,,,,,,,PM90000891A/B,"Flare Knockout
 Pump",,,,,
-,,,,,,,,,,,,,99-DWG-15355,,,,Flare Header,,,,,
-,,,,,,,,,,,,,99-DWG-24460,,,,Flare Header,,,,,
-,,,,,,,,,,,,,YA7707988366-S1,,,,"Flare System 3-
+,,,,,,,,,,,,,99-DWG-80000031,,,,Flare Header,,,,,
+,,,,,,,,,,,,,99-DWG-80000075,,,,Flare Header,,,,,
+,,,,,,,,,,,,,YA7707988366-S90000845,,,,"Flare System 3-
 Pilot",,,,,
-"13. NODE 35241: Aqueous
+"13. Node 13: Aqueous
 Ammonia Heater System
-(PV2683588366, PM4172988366A/B, BM-
-105A/B)",,,,,,,,,"Ammonia injection into hot oil heater
+(PV90000170, PM90000981A/B, BM90000232A/B)",,,,,,,,,"Ammonia injection into hot oil heater
 stack. NH3 vaporized with warmed
 air. 10,000 gallon storage tank of
 19% aqueous NH3, filled ~
-quarterly.",,,,99-DWG-83610,,,F2503188366,Hot Oil Heater,,,,,
-,,,,,,,,,,,,,99-DWG-21748,,,,"F2503188366 Burner
+quarterly.",,,,99-DWG-80000010,,,F90000123,Hot Oil Heater,,,,,
+,,,,,,,,,,,,,99-DWG-80000011,,,,"F90000123 Burner
 Controls",,,,,
-,,,,,,,,,,,,,13J0010_100101,,,PV2683588366,"Ammonia Storage
+,,,,,,,,,,,,,13J0010_100101,,,PV90000170,"Ammonia Storage
 Tank",,,,,
-,,,,,,,,,,,,,,,,PM4172988366A/B,"NH3 Forwarding
+,,,,,,,,,,,,,,,,PM90000981A/B,"NH3 Forwarding
 Pump",,,,,
-,,,,,,,,,,,,,,,,BM8231088366A/B,Dilution Air Blower,,,,,
-,,,,,,,,,,,,,13J0039_100101,,,PM8271788366A/B,"NH3 Forwarding
+,,,,,,,,,,,,,,,,BM90000232A/B,Dilution Air Blower,,,,,
+,,,,,,,,,,,,,13J0039_100101,,,PM90000100A/B,"NH3 Forwarding
 Pump",,,,,
-,,,,,,,,,,,,,,,,BM1387588366A/B,Dilution Air Blower,,,,,
-"14. NODE 40060: Natural
+,,,,,,,,,,,,,,,,BM90001152A/B,Dilution Air Blower,,,,,
+"14. Node 14: Natural
 Gas/Fuel Gas Header",,,,,,,,,"Natural gas received from KM
-pipeline, not odorized",,,,99-DWG-10682,,,PM9865688366A/B,"VOC Stabilizer
+pipeline, not odorized",,,,99-DWG-80000007,,,PM90000123A/B,"VOC Stabilizer
 Overhead Pumps",,,,,
-,,,,,,,,,,,,,,,,PV9865688366,"VOC Stabilizer
+,,,,,,,,,,,,,,,,PV90000123,"VOC Stabilizer
 Accumulator",,,,,
-,,,,,,,,,,,,,99-DWG-10682Redline,,,PM9865688366A/B,"VOC Stabilizer
+,,,,,,,,,,,,,99-DWG-80000007 Redline,,,PM90000123A/B,"VOC Stabilizer
 Overhead Pumps",,,,,
-,,,,,,,,,,,,,,,,PV9865688366,"VOC Stabilizer
+,,,,,,,,,,,,,,,,PV90000123,"VOC Stabilizer
 Accumulator",,,,,
-,,,,,,,,,,,,,99-DWG-13817,,,T8616988366,Distillation Tower,,,,,
-,,,,,,,,,,,,,99-DWG-11031Redline,,,,"Recycle Gas
+,,,,,,,,,,,,,99-DWG-80000012,,,T90000445,Distillation Tower,,,,,
+,,,,,,,,,,,,,99-DWG-80000027 Redline,,,,"Recycle Gas
 Compressor",,,,,
-,,,,,,,,,,,,,99-DWG-11031,,,,"Recycle Gas
+,,,,,,,,,,,,,99-DWG-80000027,,,,"Recycle Gas
 Compressor",,,,,
-,,,,,,,,,,,,,99-DWG-15355,,,,Flare Header,,,,,
-,,,,,,,,,,,,,99-DWG-23777,,,,"Natural Gas
+,,,,,,,,,,,,,99-DWG-80000031,,,,Flare Header,,,,,
+,,,,,,,,,,,,,99-DWG-80000036,,,,"Natural Gas
 Header",,,,,
 ,,,,,,,,,,,,,,,,,,,,,,
 ,,,,,,,,,,,,,,,,,,PAGE 35241,,,,
@@ -907,80 +898,80 @@ Nodes,,,,,,,,,Design Conditions/Parameters,,,,"Drawings /
 References",,,Equipment,,,,,,
 ,,,,,,,,,,,,,,,,,,,,,,
 ,,,,,,,,,,,,,,,,Tag,Description,,,,,
-,,,,,,,,,,,,,99-DWG-65659,,,FL9550888366,"Vertical Filter
+,,,,,,,,,,,,,99-DWG-80000078,,,FL90000542,"Vertical Filter
 Separator",,,,,
-,,,,,,,,,,,,,99-DWG-90204,,,,Fuel Gas,,,,,
-"15. NODE 70320: Hydrocarbon
+,,,,,,,,,,,,,99-DWG-80000121,,,,Fuel Gas,,,,,
+"15. Node 15: Hydrocarbon
 Drain",,,,,,,,,"8000 gallon hydrocarbon sump,
 pumped out to rerun line
-TK9865688366:
+TK90000123:
 - Design = 5 psig @ 400 degF
 - Nominal Capacity = 8000 gal
-PM3611488366A/B:
+PM90001276A/B:
 - Design = 250 GPM, 15 HP, 3500
 RPM
-- Temp = 75 degF @ 35 psi deltaP",,,,99-DWG-60291,,,TK9865688366,Hydrocarbon Sump,,,,,
-,,,,,,,,,,,,,,,,PM3611488366A/B,"Hydrocarbon Sump
+- Temp = 75 degF @ 35 psi deltaP",,,,99-DWG-80000032,,,TK90000123,Hydrocarbon Sump,,,,,
+,,,,,,,,,,,,,,,,PM90001276A/B,"Hydrocarbon Sump
 Pumps",,,,,
-"16. NODE 60073: Wastewater
-Drain",,,,,,,,,"8000 gallon sump, pumped to TK 5
-TK5158388366:
+"16. Node 16: Wastewater
+Drain",,,,,,,,,"8000 gallon sump, pumped to TK90000372
+TK90000445:
 - Design = 5 psig @ 400 degF
 - Nominal Capacity = 8000 gal
-PM3813588366A/B:
+PM90000779A/B:
 - Design = 100 GPM, 5 HP,
 3515/3530 RPM
-- Temp = AMB @ 26 psi deltaP",,,,99-DWG-33118Redline,,,PM4218188366A/B/C,"Condensate Feed
+- Temp = AMB @ 26 psi deltaP",,,,99-DWG-80000002 Redline,,,PM90000249A/B/C,"Condensate Feed
 Pumps",,,,,
-,,,,,,,,,,,,,,,,FL9865688366A/B,"Condensate Feed
+,,,,,,,,,,,,,,,,FL90000123A/B,"Condensate Feed
 Filter/Coalescer",,,,,
-,,,,,,,,,,,,,99-DWG-33118,,,PM4218188366A/B/C,"Condensate Feed
+,,,,,,,,,,,,,99-DWG-80000002,,,PM90000249A/B/C,"Condensate Feed
 Pumps",,,,,
-,,,,,,,,,,,,,,,,FL9865688366A/B,"Condensate Feed
+,,,,,,,,,,,,,,,,FL90000123A/B,"Condensate Feed
 Filter/Coalescer",,,,,
-,,,,,,,,,,,,,99-DWG-10682,,,PM9865688366A/B,"VOC Stabilizer
+,,,,,,,,,,,,,99-DWG-80000007,,,PM90000123A/B,"VOC Stabilizer
 Overhead Pumps",,,,,
-,,,,,,,,,,,,,,,,PV9865688366,"VOC Stabilizer
+,,,,,,,,,,,,,,,,PV90000123,"VOC Stabilizer
 Accumulator",,,,,
-,,,,,,,,,,,,,99-DWG-10682Redline,,,PM9865688366A/B,"VOC Stabilizer
+,,,,,,,,,,,,,99-DWG-80000007 Redline,,,PM90000123A/B,"VOC Stabilizer
 Overhead Pumps",,,,,
-,,,,,,,,,,,,,,,,PV9865688366,"VOC Stabilizer
+,,,,,,,,,,,,,,,,PV90000123,"VOC Stabilizer
 Accumulator",,,,,
-,,,,,,,,,,,,,99-DWG-15272,,,TK5158388366,"Contact Water
+,,,,,,,,,,,,,99-DWG-80000033,,,TK90000445,"Contact Water
 Sump",,,,,
-,,,,,,,,,,,,,,,,PM3813588366A/B,"Contact Water
+,,,,,,,,,,,,,,,,PM90000779A/B,"Contact Water
 Sump Pumps",,,,,
-"17. NODE 74816: Air Compressor
+"17. Node 17: Air Compressor
 System",,,,,,,,,"Process UNIT10188366 air system and common air
 header for both splitters; Two
 compressors for each Process UNIT10088366 train,
 tied into common header. Process UNIT10288366
 compressors are larger than Process UNIT10188366.
-CM5158388366A/B:
+CM90000445A/B:
 - Design = 192 CFM @ 174 psig, 60
 HP
-PV4107488366:
+PV90001098:
 - Design = 200 psig ASME @ 400
 degF, 1040 Gal
-DR9865688366:
+DR90000123:
 - Design = 232 psig @ 100 degF
-FL5655988366A/B:
+FL90000409A/B:
 - Design = 102 psig @ 68 degF; 254
 CFM @ 102 psi
-FL2683588366:
+FL90000170:
 - Design = 102 psig @ 68 degF; 254
-CFM @ 102 psi",,,,99-DWG-18658,,,,"Air
+CFM @ 102 psi",,,,99-DWG-80000030,,,,"Air
 Compressor/Dryer",,,,,
-,,,,,,,,,,,,,99-DWG-43473,,,,"Plant
+,,,,,,,,,,,,,99-DWG-80000035,,,,"Plant
 Air/Instrument Air
 Diagram",,,,,
-,,,,,,,,,,,,,1318317118 SHT 1,,,CM5158388366A/B,"Air Compressors A,
+,,,,,,,,,,,,,1318317118 SHT 1,,,CM90000445A/B,"Air Compressors A,
 B",,,,,
-,,,,,,,,,,,,,1318317118 SHT 2,,,PV4218188366,Air Receiver (Wet),,,,,
-,,,,,,,,,,,,,1318317118 SHT 3,,,DR9865688366,Air Dryer Desiccant,,,,,
-,,,,,,,,,,,,,,,,FL5655988366A/B,Service Air Filter,,,,,
-,,,,,,,,,,,,,,,,FL2683588366,Service Air Filter,,,,,
-,,,,,,,,,,,,,1318317118 SHT 4,,,FL3868888366,Service Air Filter,,,,,
+,,,,,,,,,,,,,1318317118 SHT 2,,,PV90000249,Air Receiver (Wet),,,,,
+,,,,,,,,,,,,,1318317118 SHT 3,,,DR90000123,Air Dryer Desiccant,,,,,
+,,,,,,,,,,,,,,,,FL90000409,Service Air Filter,,,,,
+,,,,,,,,,,,,,,,,FL90000170,Service Air Filter,,,,,
+,,,,,,,,,,,,,1318317118 SHT 4,,,FL90001002,Service Air Filter,,,,,
 ,,,,,,,,,,,,,,,,,,,,,,
 ,,,,,,,,,,,,,,,,,,PAGE 40060,,,,
 ,,,,,,,,,,,,,,,,,,,,,,
@@ -990,7 +981,7 @@ Study Date: 2024/03/25-2024/04/15",,,,,,,,
 DEMO Process Unit,,,,,,,,,,,,,,,,,,,,,,
 ,,,,,,,,,,,,,,,,,,,,,,
 Nodes,,,,,,,,,"Design Conditions/Parameters
-FL3868888366:
+FL90001002:
 - Design = 232 psig @ 68 degF; 254
 CFM @ 102 psi
 - MDMT = -20 degF",,,,"Drawings /
@@ -998,103 +989,102 @@ References",,,Equipment,,,,,,
 ,,,,,,,,,,,,,,,,,,,,,,
 ,,,,,,,,,,,,,,,,Tag,Description,,,,,
 ,,,,,,,,,,,,,,,,,,,,,,
-"18. NODE 95513: Rerun Manifold
+"18. Node 18: Rerun Manifold
 Header",,,,,,,,,"Rerun line runs to feed tanks or
 TANK6977888366-14. Normally rerun to
 100-14 and then move rerun from
-100-14 back to feed tanks.",,,,99-DWG-25575,,,,"Light VOC
+100-14 back to feed tanks.",,,,99-DWG-80000020,,,,"Light VOC
 Product to Storage",,,,,
-"19. NODE 73298: Condensate
+"19. Node 19: Condensate
 feed from Condensate feed
 pumps to Condensate Feed
 Filter/Coalescer through
 preheaters to VOC
 Stabilizer Column (Pumps
-PM4218188366A/B/C, filter FL4883888366A/B, Heat Exchanger EX-
-201,202,203, 204, 205)",,,,,,,,,"Feed FROM9566788366-1/2/3 at ambient
+PM90000249, filter FL90001057, Heat Exchanger EX90001057,202,203, 204, 205)",,,,,,,,,"Feed FROM9566788366-1/2/3 at ambient
 temperature, desalter runs ~200F,
 desalter pressure ~140 psi, 1475
 GPM maximum rate (to be
 confirmed). Tie in to desalter
 between downstream of Heat
-Exchanger EX-74916and upstream of
-Heat Exchanger EX1387588366.
+Exchanger EX90001339 and upstream of
+Heat Exchanger EX90001152.
 Coalescers are currently bypassed
-FL4883888366A/B:
+FL90001057A/B:
 - MAWP = 325 psig @ 120 degF
 - Capacity = 1460 GPM
-EX4883888366:
+EX90001057:
 - Shell/Tube MAWP = 305 psig @
 450 degF
 - Duty = 1.34 MMBTU/Hr
-EX9139588366:
+EX90001054:
 - Shell/Tube MAWP = 305 psig @
 450 degF
 - Duty = 13.6 MMBTU/Hr
-EX2265888366:
+EX90001297:
 - Shell MAWP = 305 psig @ 460
 degF
 - Tube MAWP = 305 psig @ 450
 degF
 - Duty = 33.8 MMBTU/Hr
-EX7952388366:
+EX90001339:
 - Shell/Tube MAWP = 305 psig @
 650 degF
 - Duty = 18.9 MMBTU/Hr
-EX1387588366:
+EX90001152:
 - Shell MAWP = 305 psig @ 650
 degF
 - Tube MAWP = 305 psig @ 450
 degF
-- Duty = 29.7 MMBTU/Hr",,,,99-DWG-28216Redline,,,FL4883888366A/B,"Condensate Feed
+- Duty = 29.7 MMBTU/Hr",,,,99-DWG-80000051 Redline,,,FL90001057A/B,"Condensate Feed
 Filter/Coalescer",,,,,
-,,,,,,,,,,,,,99-DWG-28216,,,FL4883888366A/B,"Condensate Feed
+,,,,,,,,,,,,,99-DWG-80000051,,,FL90001057A/B,"Condensate Feed
 Filter/Coalescer",,,,,
-,,,,,,,,,,,,,99-DWG-92474,,,EX4883888366,"Light VOC to
+,,,,,,,,,,,,,99-DWG-80000052,,,EX90001057,"Light VOC to
 Feed Preheater",,,,,
-,,,,,,,,,,,,,,,,EX9139588366,"Heavy VOC to
+,,,,,,,,,,,,,,,,EX90001054,"Heavy VOC to
 Feed Preheater",,,,,
-,,,,,,,,,,,,,,,,EX2265888366,"Kero to Feed
+,,,,,,,,,,,,,,,,EX90001297,"Kero to Feed
 Preheater",,,,,
-,,,,,,,,,,,,,99-DWG-92474Redline,,,EX4883888366,"Light VOC to
+,,,,,,,,,,,,,99-DWG-80000052 Redline,,,EX90001057,"Light VOC to
 Feed Preheater",,,,,
-,,,,,,,,,,,,,,,,EX9139588366,"Heavy VOC to
+,,,,,,,,,,,,,,,,EX90001054,"Heavy VOC to
 Feed Preheater",,,,,
-,,,,,,,,,,,,,,,,EX2265888366,"Kero to Feed
+,,,,,,,,,,,,,,,,EX90001297,"Kero to Feed
 Preheater",,,,,
-,,,,,,,,,,,,,99-DWG-81694,,,EX7952388366,"Diesel to Feed
+,,,,,,,,,,,,,99-DWG-80000053,,,EX90001339,"Diesel to Feed
 Preheater",,,,,
-,,,,,,,,,,,,,,,,EX1387588366,"Bottoms to Feed
+,,,,,,,,,,,,,,,,EX90001152,"Bottoms to Feed
 Preheater",,,,,
-,,,,,,,,,,,,,99-DWG-74056,,,T9003988366,"VOC Stabilizer
+,,,,,,,,,,,,,99-DWG-80000054,,,T90001057,"VOC Stabilizer
 Column",,,,,
-"20. NODE 21204: VOC
+"20. Node 20: VOC
 Stabilizer Column, VOC
 Stabilizer Reboiler, Distillation
 Tower Feed Preheater to
-Distillation Tower (T9003988366, Heat
-Exchanger EX2423888366, 207A/B)",,,,,,,,,"Bottoms through reboiler, heated
+Distillation Tower (T90001057, Heat
+Exchanger EX90001188, 207A/B)",,,,,,,,,"Bottoms through reboiler, heated
 with Therminol, Therminol flow
 controlled by column temperature.
 Bottoms feed to Distillation Tower
 heated by Therminol (Heat
-Exchanger EX5834588366A/B), Therminol
+Exchanger EX90000077A/B), Therminol
 flow controlled by Distillation Tower feed
 temperature.
-T9003988366:
+T90001057:
 - Design = 120 psig MAWP @ 375
 degF
-- MDMT = 10 degF @ 120 psig",,,,99-DWG-74056,,,T9003988366,"VOC Stabilizer
+- MDMT = 10 degF @ 120 psig",,,,99-DWG-80000054,,,T90001057,"VOC Stabilizer
 Column",,,,,
-,,,,,,,,,,,,,99-DWG-59534,,,EX2423888366,"VOC Stabilizer
+,,,,,,,,,,,,,99-DWG-80000057,,,EX90001188,"VOC Stabilizer
 Reboiler",,,,,
-,,,,,,,,,,,,,,,,EX5834588366,"Distillation Tower
+,,,,,,,,,,,,,,,,EX90000077,"Distillation Tower
 Feed Preheater",,,,,
-,,,,,,,,,,,,,99-DWG-59534Redline,,,EX2423888366,"VOC Stabilizer
+,,,,,,,,,,,,,99-DWG-80000057 Redline,,,EX90001188,"VOC Stabilizer
 Reboiler",,,,,
-,,,,,,,,,,,,,,,,EX5834588366,"Distillation Tower
+,,,,,,,,,,,,,,,,EX90000077,"Distillation Tower
 Feed Preheater",,,,,
-,,,,,,,,,,,,,99-DWG-52894,,,T1715688366,Distillation Tower,,,,,
+,,,,,,,,,,,,,99-DWG-80000061,,,T90001054,Distillation Tower,,,,,
 ,,,,,,,,,,,,,,,,,,,,,,
 ,,,,,,,,,,,,,,,,,,PAGE 70320,,,,
 ,,,,,,,,,,,,,,,,,,,,,,
@@ -1104,13 +1094,13 @@ Study Date: 2024/03/25-2024/04/15",,,,,,,,
 DEMO Process Unit,,,,,,,,,,,,,,,,,,,,,,
 ,,,,,,,,,,,,,,,,,,,,,,
 Nodes,,,,,,,,,"Design Conditions/Parameters
-EX2423888366:
+EX90001188:
 - Shell MAWP = 287 psig @ 650
 degF
 - Tube MAWP = 276 psig @ 700
 degF
 - Duty = 54.3 MMBTU/Hr
-EX5834588366:
+EX90000077:
 - Shell MAWP = 227 psig @ 650
 degF
 - Tube MAWP = 218 psig @ 700
@@ -1119,45 +1109,45 @@ References",,,Equipment,,,,,,
 ,,,,,,,,,,,,,,,,,,,,,,
 ,,,,,,,,,,,,,,,,Tag,Description,,,,,
 ,,,,,,,,,,,,,,,,,,,,,,
-"21. NODE 44082: VOC
+"21. Node 21: VOC
 Stabilizer Column overhead
 system: VOC Stabilizer
 Condenser, Accumulator,
 Pumps; and Y-Grade to
-storage (AF4883888366, PV4883888366,
-PM4883888366A/B)",,,,,,,,,"Stabilizer overhead runs AT8714988366-120F,
+storage (AF90001057, PV90001057,
+PM90001057A/B)",,,,,,,,,"Stabilizer overhead runs AT90000020-120F,
 90 psig, accumulator vents to
 recycle compressor system
-AF4883888366:
+AF90001057:
 - Design = 120 psig MAWP @ 300
 degF
 - Design Duty = 10.7 MMBTU/Hr
-PV4883888366:
+PV90001057:
 - Design = 120 psig MAWP @ 300
 degF
 - MDMT = 10 degF @ 120 psig
-PM4883888366A/B:
+PM90001057A/B:
 - Design = 239 GPM, 15 HP, 3550
 RPM
-- Temp = 120 degF @ 56 psi deltaP",,,,99-DWG-74056,,,T9003988366,"VOC Stabilizer
+- Temp = 120 degF @ 56 psi deltaP",,,,99-DWG-80000054,,,T90001057,"VOC Stabilizer
 Column",,,,,
-,,,,,,,,,,,,,99-DWG-96329,,,AF4883888366,"VOC Stabilizer
+,,,,,,,,,,,,,99-DWG-80000055,,,AF90001057,"VOC Stabilizer
 Condenser",,,,,
-,,,,,,,,,,,,,99-DWG-29262Redline,,,PM4883888366A/B,"VOC Stabilizer
+,,,,,,,,,,,,,99-DWG-80000056 Redline,,,PM90001057A/B,"VOC Stabilizer
 Overhead Pumps",,,,,
-,,,,,,,,,,,,,,,,PV4883888366,"VOC Stabilizer
+,,,,,,,,,,,,,,,,PV90001057,"VOC Stabilizer
 Accumulator",,,,,
-,,,,,,,,,,,,,99-DWG-29262,,,PM4883888366A/B,"VOC Stabilizer
+,,,,,,,,,,,,,99-DWG-80000056,,,PM90001057A/B,"VOC Stabilizer
 Overhead Pumps",,,,,
-,,,,,,,,,,,,,,,,PV4883888366,"VOC Stabilizer
+,,,,,,,,,,,,,,,,PV90001057,"VOC Stabilizer
 Accumulator",,,,,
-,,,,,,,,,,,,,99-DWG-78640,,,,"Light VOC
+,,,,,,,,,,,,,99-DWG-80000069,,,,"Light VOC
 Product to Storage",,,,,
-,,,,,,,,,,,,,99-DWG-78640Redline,,,,"Light VOC
+,,,,,,,,,,,,,99-DWG-80000069 Redline,,,,"Light VOC
 Product to Storage",,,,,
-,,,,,,,,,,,,,99-DWG-23704,,,PV2300788366,"Y-Grade Storage
+,,,,,,,,,,,,,99-DWG-80000028,,,PV90001218,"Y-Grade Storage
 Sphere",,,,,
-"22. NODE 48477: Distillation Tower,
+"22. Node 22: Distillation Tower,
 Distillation Tower Bottoms
 Pump, Bottoms to Feed
 Preheater, Bottoms Product
@@ -1165,55 +1155,55 @@ to Desalter Was Water
 Heater, Bottom Product
 Cooler and Distillation Tower
 Bottoms Product to Storage
-(T1715688366, PM7952388366A/B, AF2265888366,
-Heat Exchanger EX1387588366,
-Heat Exchanger EX7287088366A/B)",,,,,,,,,"Distillation Tower Bottoms - 525-560F,
+(T90001054, PM90001339A/B, AF90001297,
+Heat Exchanger EX90001152,
+Heat Exchanger EX90000652A/B)",,,,,,,,,"Distillation Tower Bottoms - 525-560F,
 9-11 psig, temperature to storage =
 140-160F, product flow rate = 250-
 450 GPM; bottoms product
 temperature controlled by turning fin
 fans on/off
-EX1387588366:
+EX90001152:
 - Shell MAWP = 305 psig @ 650
 degF
 - Tube MAWP = 305 psig @ 450
 degF
 - Duty = 29.7 MMBTU/Hr
-T1715688366:
+T90001054:
 - Design = 50 psig MAWP @ 575
 degF
 - MDMT = -20 degF @ 50 psig
-PM7952388366A/B:
+PM90001339A/B:
 - Design = 631 GPM, 75 HP, 3550
 RPM
 - Temp = 548 degF @ 105 psi deltaP
-AF2265888366:
+AF90001297:
 - Design = 250 psig MAWP @ 625
 degF
 - Design Duty = 49.5 MMBTU/Hr
-EX7287088366A/B:
+EX90000652A/B:
 - Shell MAWP = 305 psig @ 650
-degF",,,,40-PI7168488366A,,,EX7287088366A/B,"Bottoms Product to
+degF",,,,99-DWG-80000045,,,EX90000652A/B,"Bottoms Product to
 Desalter Wash
 Water Heater",,,,,
-,,,,,,,,,,,,,,,,EX9107688366A/B,"Bottoms Product to
+,,,,,,,,,,,,,,,,EX90000200A/B,"Bottoms Product to
 Desalter Wash
 Water Heater",,,,,
-,,,,,,,,,,,,,99-DWG-81694,,,EX7952388366,"Diesel to Feed
+,,,,,,,,,,,,,99-DWG-80000053,,,EX90001339,"Diesel to Feed
 Preheater",,,,,
-,,,,,,,,,,,,,,,,EX1387588366,"Bottoms to Feed
+,,,,,,,,,,,,,,,,EX90001152,"Bottoms to Feed
 Preheater",,,,,
-,,,,,,,,,,,,,99-DWG-74056,,,T9003988366,"VOC Stabilizer
+,,,,,,,,,,,,,99-DWG-80000054,,,T90001057,"VOC Stabilizer
 Column",,,,,
-,,,,,,,,,,,,,99-DWG-52894,,,T1715688366,Distillation Tower,,,,,
-,,,,,,,,,,,,,99-DWG-78640,,,,"Light VOC
+,,,,,,,,,,,,,99-DWG-80000061,,,T90001054,Distillation Tower,,,,,
+,,,,,,,,,,,,,99-DWG-80000069,,,,"Light VOC
 Product to Storage",,,,,
-,,,,,,,,,,,,,99-DWG-78640Redline,,,,"Light VOC
+,,,,,,,,,,,,,99-DWG-80000069 Redline,,,,"Light VOC
 Product to Storage",,,,,
-,,,,,,,,,,,,,99-DWG-89837,,,PM7952388366A/B,"Distillation Tower
+,,,,,,,,,,,,,99-DWG-80000072,,,PM90001339A/B,"Distillation Tower
 Bottoms Product
 Pumps",,,,,
-,,,,,,,,,,,,,99-DWG-91536,,,AF2265888366,"Bottoms Product
+,,,,,,,,,,,,,99-DWG-80000073,,,AF90001297,"Bottoms Product
 Cooler",,,,,
 ,,,,,,,,,,,,,,,,,,,,,,
 ,,,,,,,,,,,,,,,,,,PAGE 60073,,,,
@@ -1231,15 +1221,15 @@ References",,,Equipment,,,,,,
 ,,,,,,,,,,,,,,,,,,,,,,
 ,,,,,,,,,,,,,,,,Tag,Description,,,,,
 ,,,,,,,,,,,,,,,,,,,,,,
-"23. NODE 28031: Distillation Tower
+"23. Node 23: Distillation Tower
 Overhead System: Distillation
 Tower Condenser,
 Accumulator, Overhead
 Pumps, Light VOC
 Product Cooler and Light
-VOC to Storage (AF9139588366-
-1/12, PV9139588366, PM2265888366A/B,
-Heat Exchanger EX4883888366) to
+VOC to Storage (AF90001054-
+1/12, PV90001054, PM90001297,
+Heat Exchanger EX90001057) to
 Tanks 24/25",,,,,,,,,"Overhead pressure - 9-11 psi,
 overhead temperature ~188F,
 temperature to storage - 67-72F
@@ -1247,76 +1237,73 @@ after Aggreko chillers.
 12 fin fan banks, 24 fans. Typically
 run all fans, may be able to shut 5
 fans in winter.
-EX4883888366:
+EX90001057:
 - Shell/Tube MAWP = 305 psig @
 450 degF
 - Duty = 1.34 MMBTU/Hr
-AF9139588366:
+AF90001054:
 - Design = 50 psig MAWP @ 300
 degF
 - Design Duty = 150.5 MMBTU/Hr
-PV9139588366:
+PV90001054:
 - Design = 50 psig MAWP @ 300
 degF
-PM2265888366A/B:
+PM90001297A/B:
 - Design = 2528 GPM, 300 HP, 1760
 RPM
 - MAWP = 533 psig @ 139 degF @
-119 psi deltaP",,,,99-DWG-92474,,,EX4883888366,"Light VOC to
+119 psi deltaP",,,,99-DWG-80000052,,,EX90001057,"Light VOC to
 Feed Preheater",,,,,
-,,,,,,,,,,,,,,,,EX9139588366,"Heavy VOC to
+,,,,,,,,,,,,,,,,EX90001054,"Heavy VOC to
 Feed Preheater",,,,,
-,,,,,,,,,,,,,,,,EX2265888366,"Kero to Feed
+,,,,,,,,,,,,,,,,EX90001297,"Kero to Feed
 Preheater",,,,,
-,,,,,,,,,,,,,99-DWG-92474Redline,,,EX4883888366,"Light VOC to
+,,,,,,,,,,,,,99-DWG-80000052 Redline,,,EX90001057,"Light VOC to
 Feed Preheater",,,,,
-,,,,,,,,,,,,,,,,EX9139588366,"Heavy VOC to
+,,,,,,,,,,,,,,,,EX90001054,"Heavy VOC to
 Feed Preheater",,,,,
-,,,,,,,,,,,,,,,,EX2265888366,"Kero to Feed
+,,,,,,,,,,,,,,,,EX90001297,"Kero to Feed
 Preheater",,,,,
-,,,,,,,,,,,,,99-DWG-52894,,,T1715688366,Distillation Tower,,,,,
-,,,,,,,,,,,,,99-DWG-65799,,,AF9139588366,"Distillation Tower
+,,,,,,,,,,,,,99-DWG-80000061,,,T90001054,Distillation Tower,,,,,
+,,,,,,,,,,,,,99-DWG-80000062,,,AF90001054,"Distillation Tower
 Condenser",,,,,
-,,,,,,,,,,,,,99-DWG-81358,,,AF9139588366,"Distillation Tower
+,,,,,,,,,,,,,99-DWG-80000063,,,AF90001054,"Distillation Tower
 Condenser",,,,,
-,,,,,,,,,,,,,99-DWG-59825,,,AF9139588366,"Distillation Tower
+,,,,,,,,,,,,,99-DWG-80000064,,,AF90001054,"Distillation Tower
 Condenser",,,,,
-,,,,,,,,,,,,,99-DWG-93948Redline,,,PM2265888366A/B,"Distillation Tower
+,,,,,,,,,,,,,99-DWG-80000065 Redline,,,PM90001297A/B,"Distillation Tower
 Overhead Pumps",,,,,
-,,,,,,,,,,,,,,,,PV9139588366,"Distillation Tower
+,,,,,,,,,,,,,,,,PV90001054,"Distillation Tower
 Accumulator",,,,,
-,,,,,,,,,,,,,99-DWG-93948,,,PM2265888366A/B,"Distillation Tower
+,,,,,,,,,,,,,99-DWG-80000065,,,PM90001297A/B,"Distillation Tower
 Overhead Pumps",,,,,
-,,,,,,,,,,,,,,,,PV9139588366,"Distillation Tower
+,,,,,,,,,,,,,,,,PV90001054,"Distillation Tower
 Accumulator",,,,,
-,,,,,,,,,,,,,99-DWG-78640,,,,"Light VOC
+,,,,,,,,,,,,,99-DWG-80000069,,,,"Light VOC
 Product to Storage",,,,,
-,,,,,,,,,,,,,99-DWG-78640Redline,,,,"Light VOC
+,,,,,,,,,,,,,99-DWG-80000069 Redline,,,,"Light VOC
 Product to Storage",,,,,
-"24. NODE 70677: Heavy VOC
-Side Draw From T1715688366 to
-Heavy VOC Stripper (T-
-203), Stripper Reboiler, and
+"24. Node 24: Heavy VOC
+Side Draw From T90001054 to
+Heavy VOC Stripper (T90001297), Stripper Reboiler, and
 Heavy VOC Stripper
 Bottoms Pump to Feed
 Preheater and Product
 Cooler to Storage;
-Overhead Vapor Return to T-
-202 (T9806888366, Heat Exchanger
-EX9550888366, PM1387588366A/B, AF-
-205)",,,,,,,,,"Normally run with no hot oil on
-reboiler (Heat Exchanger EX9550888366),
-cooled to ~90F in AF1387588366, stripper
+Overhead Vapor Return to T90001054 (T90001297, Heat Exchanger
+EX90000542, PM90001152A/B, AF90001152)",,,,,,,,,"Normally run with no hot oil on
+reboiler (Heat Exchanger EX90000542),
+cooled to ~90F in AF90001152, stripper
 pressure approximately same as
 Distillation Tower
-EX9139588366:
+EX90001054:
 - Shell/Tube MAWP = 305 psig @
 450 degF
 - Duty = 13.6 MMBTU/Hr
-T9806888366:
+T90001297:
 - Design 50 psig MAWP @ 400 degF
 - MAWP = 50 psig @ 10 degF
-EX9550888366:
+EX90000542:
 - Shell MAWP = 83 psig @ 650 degF
 - Shell MDMT = -20 degF @ 83 psig
 - Tube MAWP = 156 psig @ 700
@@ -1324,27 +1311,27 @@ degF
 - Tube MDMT = -20 degF @ 156
 psig
 - Duty = 13.4 MMBTU/Hr
-PM1387588366A/B:",,,,99-DWG-92474,,,EX4883888366,"Light VOC to
+PM90001152A/B:",,,,99-DWG-80000052,,,EX90001057,"Light VOC to
 Feed Preheater",,,,,
-,,,,,,,,,,,,,,,,EX9139588366,"Heavy VOC to
+,,,,,,,,,,,,,,,,EX90001054,"Heavy VOC to
 Feed Preheater",,,,,
-,,,,,,,,,,,,,,,,EX2265888366,"Kero to Feed
+,,,,,,,,,,,,,,,,EX90001297,"Kero to Feed
 Preheater",,,,,
-,,,,,,,,,,,,,99-DWG-92474Redline,,,EX4883888366,"Light VOC to
+,,,,,,,,,,,,,99-DWG-80000052 Redline,,,EX90001057,"Light VOC to
 Feed Preheater",,,,,
-,,,,,,,,,,,,,,,,EX9139588366,"Heavy VOC to
+,,,,,,,,,,,,,,,,EX90001054,"Heavy VOC to
 Feed Preheater",,,,,
-,,,,,,,,,,,,,,,,EX2265888366,"Kero to Feed
+,,,,,,,,,,,,,,,,EX90001297,"Kero to Feed
 Preheater",,,,,
-,,,,,,,,,,,,,99-DWG-52894,,,T1715688366,Distillation Tower,,,,,
-,,,,,,,,,,,,,99-DWG-95470,,,T9806888366,"Heavy VOC
+,,,,,,,,,,,,,99-DWG-80000061,,,T90001054,Distillation Tower,,,,,
+,,,,,,,,,,,,,99-DWG-80000066,,,T90001297,"Heavy VOC
 Stripper",,,,,
-,,,,,,,,,,,,,,,,EX9550888366,"Heavy VOC
+,,,,,,,,,,,,,,,,EX90000542,"Heavy VOC
 Stripper Reboiler",,,,,
-,,,,,,,,,,,,,99-DWG-21062Redline,,,PM1387588366A/B,"Heavy VOC
+,,,,,,,,,,,,,99-DWG-80000068 Redline,,,PM90001152A/B,"Heavy VOC
 Stripper Product
 Pumps",,,,,
-,,,,,,,,,,,,,,,,PM2423888366A/B,"Keto Stripper
+,,,,,,,,,,,,,,,,PM90001188A/B,"Keto Stripper
 Product Pumps",,,,,
 ,,,,,,,,,,,,,,,,,,,,,,
 ,,,,,,,,,,,,,,,,,,PAGE 74816,,,,
@@ -1359,50 +1346,48 @@ Nodes,,,,,,,,,"Design Conditions/Parameters
 RPM
 - MAWP = 642 psig @ 350 degF @
 92 psi deltaP
-AF1387588366:
+AF90001152:
 - Design = 250 psig MAWP @ 375
 degF
 - Design Duty = 15.3 MMBTU/Hr",,,,"Drawings /
 References",,,Equipment,,,,,,
 ,,,,,,,,,,,,,,,,,,,,,,
 ,,,,,,,,,,,,,,,,Tag,Description,,,,,
-,,,,,,,,,,,,,,,,PM5834588366A/B,"Diesel Stripper
+,,,,,,,,,,,,,,,,PM90000077A/B,"Diesel Stripper
 Product Pumps",,,,,
-,,,,,,,,,,,,,99-DWG-21062,,,PM1387588366A/B,"Heavy VOC
+,,,,,,,,,,,,,99-DWG-80000068,,,PM90001152A/B,"Heavy VOC
 Stripper Product
 Pumps",,,,,
-,,,,,,,,,,,,,,,,PM2423888366A/B,"Keto Stripper
+,,,,,,,,,,,,,,,,PM90001188A/B,"Keto Stripper
 Product Pumps",,,,,
-,,,,,,,,,,,,,,,,PM5834588366A/B,"Diesel Stripper
+,,,,,,,,,,,,,,,,PM90000077A/B,"Diesel Stripper
 Product Pumps",,,,,
-,,,,,,,,,,,,,99-DWG-78640,,,,"Light VOC
+,,,,,,,,,,,,,99-DWG-80000069,,,,"Light VOC
 Product to Storage",,,,,
-,,,,,,,,,,,,,99-DWG-78640Redline,,,,"Light VOC
+,,,,,,,,,,,,,99-DWG-80000069 Redline,,,,"Light VOC
 Product to Storage",,,,,
-,,,,,,,,,,,,,99-DWG-25781,,,AF1387588366,"Heavy VOC
+,,,,,,,,,,,,,99-DWG-80000070,,,AF90001152,"Heavy VOC
 Product Cooler",,,,,
-"25. NODE 83808: Kero Side draw
-from T1715688366 to Kero Stripper
-(T7491688366), Stripper Reboiler,
+"25. Node 25: Kero Side draw
+from T90001054 to Kero Stripper
+(T90001339), Stripper Reboiler,
 and Stripper Bottoms Pump
-to Heat Exchanger EX-98068Feed Preheater and to Kero
+to Heat Exchanger EX90001297 Feed Preheater and to Kero
 Product Cooler to Storage;
-Vapor Return to T1715688366 (T-
-204, Heat Exchanger EX-
-209, PM2423888366A/B, AF7952388366)",,,,,,,,,"Kero stripper runs at ~360-390F,
+Vapor Return to T90001054 (T90001339, Heat Exchanger EX90001133, PM90001188A/B, AF90001339)",,,,,,,,,"Kero stripper runs at ~360-390F,
 stripper pressure approx. same as
 Distillation Tower
-EX2265888366:
+EX90001297:
 - Shell MAWP = 305 psig @ 460
 degF
 - Tube MAWP = 305 psig @ 450
 degF
 - Duty = 33.8 MMBTU/Hr
-T7491688366:
+T90001339:
 - Design = 50 psig MAWP @ 600
 degF
 - MDMT = 10 degF @ 50 psig
-EX3303188366:
+EX90001133:
 - Shell MAWP = 258 psig @ 650
 degF
 - Shell MDMT = -20 degF @ 258
@@ -1412,59 +1397,58 @@ degF
 - Tube MDMT = -20 degF @ 298
 psig
 - Duty = 24.7 MMBTU/Hr
-PM2423888366A/B:
+PM90001188A/B:
 - Design = 978 GPM, 100 HP, 1750
 RPM
 - Temp = 412 degF @ 85 psi deltaP
-AF7952388366:
+AF90001339:
 - Design = 250 psig MAWP @ 450
 degF
-- Design Duty = 46.4 MMBTU/Hr",,,,99-DWG-92474,,,EX4883888366,"Light VOC to
+- Design Duty = 46.4 MMBTU/Hr",,,,99-DWG-80000052,,,EX90001057,"Light VOC to
 Feed Preheater",,,,,
-,,,,,,,,,,,,,,,,EX9139588366,"Heavy VOC to
+,,,,,,,,,,,,,,,,EX90001054,"Heavy VOC to
 Feed Preheater",,,,,
-,,,,,,,,,,,,,,,,EX2265888366,"Kero to Feed
+,,,,,,,,,,,,,,,,EX90001297,"Kero to Feed
 Preheater",,,,,
-,,,,,,,,,,,,,99-DWG-92474Redline,,,EX4883888366,"Light VOC to
+,,,,,,,,,,,,,99-DWG-80000052 Redline,,,EX90001057,"Light VOC to
 Feed Preheater",,,,,
-,,,,,,,,,,,,,,,,EX9139588366,"Heavy VOC to
+,,,,,,,,,,,,,,,,EX90001054,"Heavy VOC to
 Feed Preheater",,,,,
-,,,,,,,,,,,,,,,,EX2265888366,"Kero to Feed
+,,,,,,,,,,,,,,,,EX90001297,"Kero to Feed
 Preheater",,,,,
-,,,,,,,,,,,,,99-DWG-52894,,,T1715688366,Distillation Tower,,,,,
-,,,,,,,,,,,,,99-DWG-27418,,,T7491688366,Kero Stripper,,,,,
-,,,,,,,,,,,,,,,,EX3303188366,"Kero Stripper
+,,,,,,,,,,,,,99-DWG-80000061,,,T90001054,Distillation Tower,,,,,
+,,,,,,,,,,,,,99-DWG-80000067,,,T90001339,Kero Stripper,,,,,
+,,,,,,,,,,,,,,,,EX90001133,"Kero Stripper
 Reboiler",,,,,
-,,,,,,,,,,,,,99-DWG-21062,,,PM1387588366A/B,"Heavy VOC
+,,,,,,,,,,,,,99-DWG-80000068,,,PM90001152A/B,"Heavy VOC
 Stripper Product
 Pumps",,,,,
-,,,,,,,,,,,,,,,,PM2423888366A/B,"Keto Stripper
+,,,,,,,,,,,,,,,,PM90001188A/B,"Keto Stripper
 Product Pumps",,,,,
-,,,,,,,,,,,,,,,,PM5834588366A/B,"Diesel Stripper
+,,,,,,,,,,,,,,,,PM90000077A/B,"Diesel Stripper
 Product Pumps",,,,,
-,,,,,,,,,,,,,99-DWG-21062Redline,,,PM1387588366A/B,"Heavy VOC
+,,,,,,,,,,,,,99-DWG-80000068 Redline,,,PM90001152A/B,"Heavy VOC
 Stripper Product
 Pumps",,,,,
-,,,,,,,,,,,,,,,,PM2423888366A/B,"Keto Stripper
+,,,,,,,,,,,,,,,,PM90001188A/B,"Keto Stripper
 Product Pumps",,,,,
-,,,,,,,,,,,,,,,,PM5834588366A/B,"Diesel Stripper
+,,,,,,,,,,,,,,,,PM90000077A/B,"Diesel Stripper
 Product Pumps",,,,,
-,,,,,,,,,,,,,99-DWG-78640,,,,"Light VOC
+,,,,,,,,,,,,,99-DWG-80000069,,,,"Light VOC
 Product to Storage",,,,,
-,,,,,,,,,,,,,99-DWG-78640Redline,,,,"Light VOC
+,,,,,,,,,,,,,99-DWG-80000069 Redline,,,,"Light VOC
 Product to Storage",,,,,
-,,,,,,,,,,,,,99-DWG-74687,,,AF7952388366,"Kero Product
+,,,,,,,,,,,,,99-DWG-80000071,,,AF90001339,"Kero Product
 Cooler",,,,,
-"26. NODE 88683: Diesel Stripper
-(T1979788366, Heat Exchanger EX-
-210, AF2423888366, PM5834588366A/B)",,,,,,,,,"Diesel stripper runs at ~525-530F,
+"26. Node 26: Diesel Stripper
+(T90001152, Heat Exchanger EX90000600, AF90001188, PM90000077A/B)",,,,,,,,,"Diesel stripper runs at ~525-530F,
 stripper pressure approx. same as
 Distillation Tower
-EX7952388366:",,,,99-DWG-81694,,,EX7952388366,"Diesel to Feed
+EX90001339:",,,,99-DWG-80000053,,,EX90001339,"Diesel to Feed
 Preheater",,,,,
-,,,,,,,,,,,,,,,,EX1387588366,"Bottoms to Feed
+,,,,,,,,,,,,,,,,EX90001152,"Bottoms to Feed
 Preheater",,,,,
-,,,,,,,,,,,,,99-DWG-52894,,,T1715688366,Distillation Tower,,,,,
+,,,,,,,,,,,,,99-DWG-80000061,,,T90001054,Distillation Tower,,,,,
 ,,,,,,,,,,,,,,,,,,,,,,
 ,,,,,,,,,,,,,,,,,,PAGE 95513,,,,
 ,,,,,,,,,,,,,,,,,,,,,,
@@ -1477,81 +1461,79 @@ Nodes,,,,,,,,,"Design Conditions/Parameters
 - Shell/Tube MAWP = 305 psig @
 650 degF
 - Duty = 18.9 MMBTU/Hr
-PM5834588366A/B:
+PM90000077A/B:
 - Design = 320 GPM, 50 HP, 3575
 RPM
 - MAWP = 543 psig @ 650 degF @
 106 psi deltaP
-T1979788366:
+T90001152:
 - Design = 57 psig MAWP @ 650
 degF
 - MDMT = 10 degF @ 57 psig
-EX4844288366:
+EX90000600:
 - Shell MAWP/MDMT = 96 psig @
 650 degF/ -20 degF
 - Tube MAWP/MDMT = 186 psig @
 700 degF/ -20 degF
 - Duty = 7.04 MMBTU/Hr
-AF2423888366:
+AF90001188:
 - MAWP = 250 psig @ 700 degF
 - Design Duty = 26.14 MMBTU/Hr",,,,"Drawings /
 References",,,Equipment,,,,,,
 ,,,,,,,,,,,,,,,,,,,,,,
 ,,,,,,,,,,,,,,,,Tag,Description,,,,,
-,,,,,,,,,,,,,99-DWG-21062Redline,,,PM1387588366A/B,"Heavy VOC
+,,,,,,,,,,,,,99-DWG-80000068 Redline,,,PM90001152A/B,"Heavy VOC
 Stripper Product
 Pumps",,,,,
-,,,,,,,,,,,,,,,,PM2423888366A/B,"Keto Stripper
+,,,,,,,,,,,,,,,,PM90001188A/B,"Keto Stripper
 Product Pumps",,,,,
-,,,,,,,,,,,,,,,,PM5834588366A/B,"Diesel Stripper
+,,,,,,,,,,,,,,,,PM90000077A/B,"Diesel Stripper
 Product Pumps",,,,,
-,,,,,,,,,,,,,99-DWG-21062,,,PM1387588366A/B,"Heavy VOC
+,,,,,,,,,,,,,99-DWG-80000068,,,PM90001152A/B,"Heavy VOC
 Stripper Product
 Pumps",,,,,
-,,,,,,,,,,,,,,,,PM2423888366A/B,"Keto Stripper
+,,,,,,,,,,,,,,,,PM90001188A/B,"Keto Stripper
 Product Pumps",,,,,
-,,,,,,,,,,,,,,,,PM5834588366A/B,"Diesel Stripper
+,,,,,,,,,,,,,,,,PM90000077A/B,"Diesel Stripper
 Product Pumps",,,,,
-,,,,,,,,,,,,,99-DWG-78640,,,,"Light VOC
+,,,,,,,,,,,,,99-DWG-80000069,,,,"Light VOC
 Product to Storage",,,,,
-,,,,,,,,,,,,,99-DWG-78640Redline,,,,"Light VOC
+,,,,,,,,,,,,,99-DWG-80000069 Redline,,,,"Light VOC
 Product to Storage",,,,,
-,,,,,,,,,,,,,99-DWG-57844,,,T1979788366,Diesel Stripper,,,,,
-,,,,,,,,,,,,,,,,EX4844288366,"Diesel Stripper
+,,,,,,,,,,,,,99-DWG-80000079,,,T90001152,Diesel Stripper,,,,,
+,,,,,,,,,,,,,,,,EX90000600,"Diesel Stripper
 Reboiler",,,,,
-,,,,,,,,,,,,,99-DWG-23521,,,AF2423888366,"Diesel Product
+,,,,,,,,,,,,,99-DWG-80000080,,,AF90001188,"Diesel Product
 Cooler",,,,,
-"27. NODE 46561: From PV-17156Distillation Tower Accumulator to
+"27. Node 27: From PV90001054 Distillation Tower Accumulator to
 Recycle Gas Compressor,
 Recycle Compressor Suction
 Knockout Drum, Recycle
 Cooler, Recycle Gas
 Knockout Drum, Recycle
 Gas Knockout Pump to Fuel
-Gas System, (PV5834588366, AF-
-208, PV3303188366, PM5042588366, PM-
-213) (Recycle Compressor
+Gas System, (PV90000077, AF90000542, PV90001133, PM90001175, PM90000442) (Recycle Compressor
 Vendor Package evaluated
 in NODE 85925)",,,,,,,,,"Inlet pressure 8-12 psig to ~70 psig
 through compressor, liquids
 knocked out and returned to
 Stabilizer feed
-CM4883888366A/B:
+CM90001057A/B:
 - Suction P = 16 psia @ 165 degF
 - Discharge P = 80 psia @ 265 degF
-PV9550888366:
+PV90000542:
 - MAWP = 150 psig @ 300 degF
 - MDMT = 10 degF @ 150 psig
-AF9550888366:
+AF90000542:
 - MAWP = 150 psig @ 350 degF
 - MDMT = -20 degF @ 150 psig
-PV5834588366:
+PV90000077:
 - MAWP = FV/100 psig @ 250 degF
 - MDMT = 10 degF @ 100 psig
-HTR4883888366:
+HTR90001057:
 - MAWP = 100 psig @ 300 degF
 - MDMT = -20 degF @ 100 psig
-EX4107488366:
+EX90001098:
 - MAWP Shell = 150 psig @ 250
 degF
 - MDMT Shell = -20 degF @ 150
@@ -1560,41 +1542,41 @@ psig
 degF
 - MDMT Tube = -20 degF @ 150
 psig
-PV3303188366:
+PV90001133:
 - MAWP = FV/125 psig @ 250 degF
-- MDMT = -10 degF @ 100 psig",,,,99-DWG-92474,,,EX4883888366,"Light VOC to
+- MDMT = -10 degF @ 100 psig",,,,99-DWG-80000052,,,EX90001057,"Light VOC to
 Feed Preheater",,,,,
-,,,,,,,,,,,,,,,,EX9139588366,"Heavy VOC to
+,,,,,,,,,,,,,,,,EX90001054,"Heavy VOC to
 Feed Preheater",,,,,
-,,,,,,,,,,,,,,,,EX2265888366,"Kero to Feed
+,,,,,,,,,,,,,,,,EX90001297,"Kero to Feed
 Preheater",,,,,
-,,,,,,,,,,,,,99-DWG-92474Redline,,,EX4883888366,"Light VOC to
+,,,,,,,,,,,,,99-DWG-80000052 Redline,,,EX90001057,"Light VOC to
 Feed Preheater",,,,,
-,,,,,,,,,,,,,,,,EX9139588366,"Heavy VOC to
+,,,,,,,,,,,,,,,,EX90001054,"Heavy VOC to
 Feed Preheater",,,,,
-,,,,,,,,,,,,,,,,EX2265888366,"Kero to Feed
+,,,,,,,,,,,,,,,,EX90001297,"Kero to Feed
 Preheater",,,,,
-,,,,,,,,,,,,,99-DWG-29262Redline,,,PM4883888366A/B,"VOC Stabilizer
+,,,,,,,,,,,,,99-DWG-80000056 Redline,,,PM90001057A/B,"VOC Stabilizer
 Overhead Pumps",,,,,
-,,,,,,,,,,,,,,,,PV4883888366,"VOC Stabilizer
+,,,,,,,,,,,,,,,,PV90001057,"VOC Stabilizer
 Accumulator",,,,,
-,,,,,,,,,,,,,99-DWG-29262,,,PM4883888366A/B,"VOC Stabilizer
+,,,,,,,,,,,,,99-DWG-80000056,,,PM90001057A/B,"VOC Stabilizer
 Overhead Pumps",,,,,
-,,,,,,,,,,,,,,,,PV4883888366,"VOC Stabilizer
+,,,,,,,,,,,,,,,,PV90001057,"VOC Stabilizer
 Accumulator",,,,,
-,,,,,,,,,,,,,99-DWG-40373,,,,"F9003988366 Burner
+,,,,,,,,,,,,,99-DWG-80000060,,,,"F90001057 Burner
 Controls",,,,,
-,,,,,,,,,,,,,99-DWG-93948Redline,,,PM2265888366A/B,"Distillation Tower
+,,,,,,,,,,,,,99-DWG-80000065 Redline,,,PM90001297A/B,"Distillation Tower
 Overhead Pumps",,,,,
-,,,,,,,,,,,,,,,,PV9139588366,"Distillation Tower
+,,,,,,,,,,,,,,,,PV90001054,"Distillation Tower
 Accumulator",,,,,
-,,,,,,,,,,,,,99-DWG-93948,,,PM2265888366A/B,"Distillation Tower
+,,,,,,,,,,,,,99-DWG-80000065,,,PM90001297A/B,"Distillation Tower
 Overhead Pumps",,,,,
-,,,,,,,,,,,,,,,,PV9139588366,"Distillation Tower
+,,,,,,,,,,,,,,,,PV90001054,"Distillation Tower
 Accumulator",,,,,
-,,,,,,,,,,,,,99-DWG-70760Redline,,,,"Recycle Gas
+,,,,,,,,,,,,,99-DWG-80000074 Redline,,,,"Recycle Gas
 Compressor",,,,,
-,,,,,,,,,,,,,99-DWG-70760,,,,"Recycle Gas
+,,,,,,,,,,,,,99-DWG-80000074,,,,"Recycle Gas
 Compressor",,,,,
 ,,,,,,,,,,,,,,,,,,,,,,
 ,,,,,,,,,,,,,,,,,,PAGE 73298,,,,
@@ -1609,92 +1591,92 @@ References",,,Equipment,,,,,,
 ,,,,,,,,,,,,,,,,,,,,,,
 ,,,,,,,,,,,,,,,,Tag,Description,,,,,
 ,,,,,,,,,,,,,"E000353-01-101
-SHT 1",,,CS4883888366A,"Compressor
+SHT 1",,,CS90001057A,"Compressor
 Containment Seal
 Pot",,,,,
-,,,,,,,,,,,,,,,,CM4883888366A-PM,"Seal System
+,,,,,,,,,,,,,,,,CM90001057A-PM,"Seal System
 Circulating Pump",,,,,
-,,,,,,,,,,,,,,,,CM4883888366A,"Recycle
+,,,,,,,,,,,,,,,,CM90001057A,"Recycle
 Compressor",,,,,
-,,,,,,,,,,,,,,,,CM4883888366A-BM,"Seal System
+,,,,,,,,,,,,,,,,CM90001057A-BM,"Seal System
 Blower",,,,,
-,,,,,,,,,,,,,,,,CM4883888366A-AF,"Seal System Heat
+,,,,,,,,,,,,,,,,CM90001057A-AF,"Seal System Heat
 Coil",,,,,
 ,,,,,,,,,,,,,"E000353-01-101
-SHT 2",,,CM4883888366B-AF,"Seal System Heat
+SHT 2",,,CM90001057B-AF,"Seal System Heat
 Coil",,,,,
-,,,,,,,,,,,,,,,,CS4883888366B,"Compressor
+,,,,,,,,,,,,,,,,CS90001057B,"Compressor
 Containment Seal
 Pot",,,,,
-,,,,,,,,,,,,,,,,CM4883888366B-PM,"Seal System
+,,,,,,,,,,,,,,,,CM90001057B-PM,"Seal System
 Circulating Pump",,,,,
-,,,,,,,,,,,,,,,,CM4883888366B-BM,"Seal System
+,,,,,,,,,,,,,,,,CM90001057B-BM,"Seal System
 Blower",,,,,
-,,,,,,,,,,,,,,,,CM4883888366B,"Recycle
+,,,,,,,,,,,,,,,,CM90001057B,"Recycle
 Compressor",,,,,
 ,,,,,,,,,,,,,"E000353-01-101
-SHT 3",,,FL1387588366A/B,"Compressor Lube
+SHT 3",,,FL90001152A/B,"Compressor Lube
 Oil Filter",,,,,
-,,,,,,,,,,,,,,,,HTR9139588366,"Lube Oil Separator
+,,,,,,,,,,,,,,,,HTR90001054,"Lube Oil Separator
 Heater",,,,,
-,,,,,,,,,,,,,,,,PV9550888366,"Lube Oil Separator
+,,,,,,,,,,,,,,,,PV90000542,"Lube Oil Separator
 Vessel",,,,,
 ,,,,,,,,,,,,,"E000353-01-101
-SHT 4",,,CMM4883888366A/B,Compressor Motor,,,,,
+SHT 4",,,CMM90001057A/B,Compressor Motor,,,,,
 ,,,,,,,,,,,,,"E000353-01-101
-SHT 5",,,AF9550888366,Gas Aftercooler,,,,,
-,,,,,,,,,,,,,,,,AF5834588366,"Compressor Lube
+SHT 5",,,AF90000542,Gas Aftercooler,,,,,
+,,,,,,,,,,,,,,,,AF90000077,"Compressor Lube
 Oil Cooler",,,,,
 ,,,,,,,,,,,,,"E000353-02-102
-SHT 1",,,PV5834588366,"Recycle
+SHT 1",,,PV90000077,"Recycle
 Compressor Inlet
 Scrubber",,,,,
 ,,,,,,,,,,,,,"E000353-02-102
-SHT 2",,,PV3303188366,"Discharge
+SHT 2",,,PV90001133,"Discharge
 Scrubber",,,,,
-,,,,,,,,,,,,,,,,PM5042588366A/B,Discharge Pump,,,,,
-"28. NODE 83363: Hot Oil Heater,
-F9003988366; hot oil system: Hot oil
+,,,,,,,,,,,,,,,,PM90001175A/B,Discharge Pump,,,,,
+"28. Node 28: Hot Oil Heater,
+F90001057; hot oil system: Hot oil
 Surge Tank, Hot Oil
 Circulation Pumps, Hot oil
-heat exchanger (PV2265888366,
-PM9139588366), including natural
+heat exchanger (PV90001297,
+PM90001054), including natural
 gas and combustion air",,,,,,,,,"Typically run 3 out of 4 hot oil
 circulation pumps. Hot oil
 temperature - 600F when
 exchangers are clean, up TO5131188366-
 645F when exchangers are fouled
-Hot oil to Heat Exchanger EX2423888366,
-Heat Exchanger EX5834588366A/B, Heat
-Exchanger EX3303188366, Heat Exchanger
-EX-43853Nitrogen blanket on surge tank
-from N2 bottles, pressure
-maintained AT 83808psig
-EX2423888366:
+Hot oil to Heat Exchanger EX90001188,
+Heat Exchanger EX90000077A/B, Heat
+Exchanger EX90001133, Heat Exchanger
+EX90000600 Nitrogen blanket on surge tank
+from N90001219 bottles, pressure
+maintained AT90001047 psig
+EX90001188:
 - Shell MAWP = 287 psig @ 650
 degF
 - Tube MAWP = 276 psig @ 700
 degF
 - Duty = 54.3 MMBTU/Hr
-EX5834588366:",,,,99-DWG-59534,,,EX2423888366,"VOC Stabilizer
+EX90000077:",,,,99-DWG-80000057,,,EX90001188,"VOC Stabilizer
 Reboiler",,,,,
-,,,,,,,,,,,,,,,,EX5834588366,"Distillation Tower
+,,,,,,,,,,,,,,,,EX90000077,"Distillation Tower
 Feed Preheater",,,,,
-,,,,,,,,,,,,,99-DWG-59534Redline,,,EX2423888366,"VOC Stabilizer
+,,,,,,,,,,,,,99-DWG-80000057 Redline,,,EX90001188,"VOC Stabilizer
 Reboiler",,,,,
-,,,,,,,,,,,,,,,,EX5834588366,"Distillation Tower
+,,,,,,,,,,,,,,,,EX90000077,"Distillation Tower
 Feed Preheater",,,,,
-,,,,,,,,,,,,,"99-DWG-34170Redline
-2",,,PV2265888366,Hot Oil Surge Tank,,,,,
-,,,,,,,,,,,,,,,,PM9139588366A/B/C/D,"Hot Oil Circulation
+,,,,,,,,,,,,,"99-DWG-80000058 Redline
+2",,,PV90001297,Hot Oil Surge Tank,,,,,
+,,,,,,,,,,,,,,,,PM90001054A/B/C/D,"Hot Oil Circulation
 Pumps",,,,,
-,,,,,,,,,,,,,99-DWG-34170Redline,,,PV2265888366,Hot Oil Surge Tank,,,,,
-,,,,,,,,,,,,,,,,PM9139588366A/B/C/D,"Hot Oil Circulation
+,,,,,,,,,,,,,99-DWG-80000058 Redline,,,PV90001297,Hot Oil Surge Tank,,,,,
+,,,,,,,,,,,,,,,,PM90001054A/B/C/D,"Hot Oil Circulation
 Pumps",,,,,
-,,,,,,,,,,,,,99-DWG-34170,,,PV2265888366,Hot Oil Surge Tank,,,,,
-,,,,,,,,,,,,,,,,PM9139588366A/B/C/D,"Hot Oil Circulation
+,,,,,,,,,,,,,99-DWG-80000058,,,PV90001297,Hot Oil Surge Tank,,,,,
+,,,,,,,,,,,,,,,,PM90001054A/B/C/D,"Hot Oil Circulation
 Pumps",,,,,
-,,,,,,,,,,,,,99-DWG-23245,,,F9003988366,Hot Oil Heater,,,,,
+,,,,,,,,,,,,,99-DWG-80000059,,,F90001057,Hot Oil Heater,,,,,
 ,,,,,,,,,,,,,,,,,,,,,,
 ,,,,,,,,,,,,,,,,,,PAGE 21204,,,,
 ,,,,,,,,,,,,,,,,,,,,,,
@@ -1708,14 +1690,14 @@ Nodes,,,,,,,,,"Design Conditions/Parameters
 degF
 - Tube MAWP = 218 psig @ 700
 degF
-PV2265888366:
+PV90001297:
 - Design = 50 psig MAWP @ 650
 degF
-PM9139588366A/B/C:
+PM90001054A/B/C:
 - Design = 2433 GPM, 400 HP, 1750
 RPM
 - Temp = 536 degF @ 160 psi deltaP
-EX9550888366:
+EX90000542:
 - Shell MAWP = 83 psig @ 650 degF
 - Shell MDMT = -20 degF @ 83 psig
 - Tube MAWP = 156 psig @ 700
@@ -1723,7 +1705,7 @@ degF
 - Tube MDMT = -20 degF @ 156
 psig
 - Duty = 13.4 MMBTU/Hr
-EX3303188366:
+EX90001133:
 - Shell MAWP = 258 psig @ 650
 degF
 - Shell MDMT = -20 degF @ 258
@@ -1733,7 +1715,7 @@ degF
 - Tube MDMT = -20 degF @ 298
 psig
 - Duty = 24.7 MMBTU/Hr
-EX4844288366:
+EX90000600:
 - Shell MAWP/MDMT = 96 psig @
 650 degF/ -20 degF
 - Tube MAWP/MDMT = 186 psig @
@@ -1742,50 +1724,50 @@ EX4844288366:
 References",,,Equipment,,,,,,
 ,,,,,,,,,,,,,,,,,,,,,,
 ,,,,,,,,,,,,,,,,Tag,Description,,,,,
-,,,,,,,,,,,,,99-DWG-95470,,,T9806888366,"Heavy VOC
+,,,,,,,,,,,,,99-DWG-80000066,,,T90001297,"Heavy VOC
 Stripper",,,,,
-,,,,,,,,,,,,,,,,EX9550888366,"Heavy VOC
+,,,,,,,,,,,,,,,,EX90000542,"Heavy VOC
 Stripper Reboiler",,,,,
-,,,,,,,,,,,,,99-DWG-27418,,,T7491688366,Kero Stripper,,,,,
-,,,,,,,,,,,,,,,,EX3303188366,"Kero Stripper
+,,,,,,,,,,,,,99-DWG-80000067,,,T90001339,Kero Stripper,,,,,
+,,,,,,,,,,,,,,,,EX90001133,"Kero Stripper
 Reboiler",,,,,
-,,,,,,,,,,,,,99-DWG-57844,,,T1979788366,Diesel Stripper,,,,,
-,,,,,,,,,,,,,,,,EX4844288366,"Diesel Stripper
+,,,,,,,,,,,,,99-DWG-80000079,,,T90001152,Diesel Stripper,,,,,
+,,,,,,,,,,,,,,,,EX90000600,"Diesel Stripper
 Reboiler",,,,,
-"29. NODE 94678: Aqueous
+"29. Node 29: Aqueous
 Ammonia Heater System",,,,,,,,,"Ammonia injection into hot oil heater
 stack. NH3 vaporized with warmed
 air. 10,000 gallon storage tank of
 19% aqueous NH3, filled ~ quarterly
-PV2683588366:
+PV90000170:
 - Capacity = 10,000 gal
-PM4172988366A/B:
+PM90000981A/B:
 - Design = 0.5 HP @ 1750 RPM
 - Max Capacity = 3 GPM
 - Max discharge P = 100 psig
-BM8231088366A/B:
+BM90000232A/B:
 - Design = 5 HP @ 3510 RPM
 - Capacity = 192 CFM @ 42"" W.C.
-PM8271788366A/B:
+PM90000100A/B:
 - Design = 0.5 HP @ 1750 RPM
 - Max Capacity = 3 GPM
 - Max Discharge P = 100 psig
-BM1387588366A/B:
+BM90001152A/B:
 - Design = 5 HP @ 3510 RPM
-- Capacity = 192 CFM @ 42"" W.C.",,,,99-DWG-23245,,,F9003988366,Hot Oil Heater,,,,,
-,,,,,,,,,,,,,99-DWG-40373,,,,"F9003988366 Burner
+- Capacity = 192 CFM @ 42"" W.C.",,,,99-DWG-80000059,,,F90001057,Hot Oil Heater,,,,,
+,,,,,,,,,,,,,99-DWG-80000060,,,,"F90001057 Burner
 Controls",,,,,
-,,,,,,,,,,,,,13J0010_100101,,,PV2683588366,"Ammonia Storage
+,,,,,,,,,,,,,13J0010_100101,,,PV90000170,"Ammonia Storage
 Tank",,,,,
-,,,,,,,,,,,,,,,,PM4172988366A/B,"NH3 Forwarding
+,,,,,,,,,,,,,,,,PM90000981A/B,"NH3 Forwarding
 Pump",,,,,
-,,,,,,,,,,,,,,,,BM8231088366A/B,Dilution Air Blower,,,,,
-,,,,,,,,,,,,,13J0039_100101,,,PM8271788366A/B,"NH3 Forwarding
+,,,,,,,,,,,,,,,,BM90000232A/B,Dilution Air Blower,,,,,
+,,,,,,,,,,,,,13J0039_100101,,,PM90000100A/B,"NH3 Forwarding
 Pump",,,,,
-,,,,,,,,,,,,,,,,BM1387588366A/B,Dilution Air Blower,,,,,
-"30. NODE 85026: Natural
+,,,,,,,,,,,,,,,,BM90001152A/B,Dilution Air Blower,,,,,
+"30. Node 30: Natural
 Gas/Fuel Gas Header",,,,,,,,,"Natural gas received from KM
-pipeline, not odorized",,,,99-DWG-70760,,,,"Recycle Gas
+pipeline, not odorized",,,,99-DWG-80000074,,,,"Recycle Gas
 Compressor",,,,,
 ,,,,,,,,,,,,,,,,,,,,,,
 ,,,,,,,,,,,,,,,,,,PAGE 44082,,,,
@@ -1796,86 +1778,86 @@ Study Date: 2024/03/25-2024/04/15",,,,,,,,
 DEMO Process Unit,,,,,,,,,,,,,,,,,,,,,,
 ,,,,,,,,,,,,,,,,,,,,,,
 Nodes,,,,,,,,,"Design Conditions/Parameters
-FL9550888366:
+FL90000542:
 - MAWP = 285 psig @ 100 degF",,,,"Drawings /
 References",,,Equipment,,,,,,
 ,,,,,,,,,,,,,,,,,,,,,,
 ,,,,,,,,,,,,,,,,Tag,Description,,,,,
-,,,,,,,,,,,,,99-DWG-70760Redline,,,,"Recycle Gas
+,,,,,,,,,,,,,99-DWG-80000074 Redline,,,,"Recycle Gas
 Compressor",,,,,
-,,,,,,,,,,,,,99-DWG-24460,,,,Flare Header,,,,,
-,,,,,,,,,,,,,99-DWG-65659,,,FL9550888366,"Vertical Filter
+,,,,,,,,,,,,,99-DWG-80000075,,,,Flare Header,,,,,
+,,,,,,,,,,,,,99-DWG-80000078,,,FL90000542,"Vertical Filter
 Separator",,,,,
-,,,,,,,,,,,,,99-DWG-90204,,,,Fuel Gas,,,,,
-"31. NODE 99551: Hydrocarbon
+,,,,,,,,,,,,,99-DWG-80000121,,,,Fuel Gas,,,,,
+"31. Node 31: Hydrocarbon
 Drain",,,,,,,,,"8000 gallon hydrocarbon sump,
 pumped out to rerun line
-TK4883888366:
+TK90001057:
 - Design = 5 psig @ 400 degF
 - Nominal Capacity = 8000 gal
-PM1793788366A/B:
+PM90000471A/B:
 - Design = 250 GPM, 15 HP,
 3530/3550 RPM
-- Temp = 75 degF @ 35 psi deltaP",,,,99-DWG-27769,,,TK4883888366,Hydrocarbon Sump,,,,,
-,,,,,,,,,,,,,,,,PM1793788366A/B,"Hydrocarbon Sump
+- Temp = 75 degF @ 35 psi deltaP",,,,99-DWG-80000076,,,TK90001057,Hydrocarbon Sump,,,,,
+,,,,,,,,,,,,,,,,PM90000471A/B,"Hydrocarbon Sump
 Pumps",,,,,
-"32. NODE 93262: Wastewater
-Drain",,,,,,,,,"8000 gallon sump, pumped to TK 5,
+"32. Node 32: Wastewater
+Drain",,,,,,,,,"8000 gallon sump, pumped to TK90000372,
 option to bypass sump directly to
 storm water pond (first inch goes to
-TK 5)
-TK9139588366:
+TK90000372)
+TK90001054:
 - Design = 5 psig @ 400 degF
 - Nominal Capacity = 8000 gal
-PM2750688366A/B:
+PM90000699A/B:
 - Design = 100 GPM, 5 HP,
 3500/3530 RPM
-- Temp = Ambient @ 26 psi deltaP",,,,99-DWG-29262Redline,,,PM4883888366A/B,"VOC Stabilizer
+- Temp = Ambient @ 26 psi deltaP",,,,99-DWG-80000056 Redline,,,PM90001057A/B,"VOC Stabilizer
 Overhead Pumps",,,,,
-,,,,,,,,,,,,,,,,PV4883888366,"VOC Stabilizer
+,,,,,,,,,,,,,,,,PV90001057,"VOC Stabilizer
 Accumulator",,,,,
-,,,,,,,,,,,,,99-DWG-29262,,,PM4883888366A/B,"VOC Stabilizer
+,,,,,,,,,,,,,99-DWG-80000056,,,PM90001057A/B,"VOC Stabilizer
 Overhead Pumps",,,,,
-,,,,,,,,,,,,,,,,PV4883888366,"VOC Stabilizer
+,,,,,,,,,,,,,,,,PV90001057,"VOC Stabilizer
 Accumulator",,,,,
-,,,,,,,,,,,,,99-DWG-27769,,,TK4883888366,Hydrocarbon Sump,,,,,
-,,,,,,,,,,,,,,,,PM1793788366A/B,"Hydrocarbon Sump
+,,,,,,,,,,,,,99-DWG-80000076,,,TK90001057,Hydrocarbon Sump,,,,,
+,,,,,,,,,,,,,,,,PM90000471A/B,"Hydrocarbon Sump
 Pumps",,,,,
-,,,,,,,,,,,,,99-DWG-29669,,,TK9139588366,"Contact Water
+,,,,,,,,,,,,,99-DWG-80000077,,,TK90001054,"Contact Water
 Sump",,,,,
-,,,,,,,,,,,,,,,,PM2750688366A/B,"Contact Water
+,,,,,,,,,,,,,,,,PM90000699A/B,"Contact Water
 Sump Pumps",,,,,
-"33. NODE 22933: Air Compressor
+"33. Node 33: Air Compressor
 System",,,,,,,,,"Two compressors for each Process UNIT10088366
 train, tied into common header.
 Process UNIT10288366 compressors are larger
 than Process UNIT10188366 (375 CFM vs. 192
 CFM)
-CM9139588366A/B:
+CM90001054A/B:
 - Design = 375 CFM @ 174 psig;
 125 HP
-PV4107488366:
+PV90001098:
 - Design 200 psig ASME @ 400
 degF; 2200 gal
-DR4883888366:
+DR90001057:
 - Design = 181 psig @ 100 degF
-FL7952388366A/B:
+FL90001339A/B:
 - Design = 102 psig @ 68 degF, 360
 CFM @ 102 psi
-FL2423888366:
+FL90001188:
 - Design = 102 psig @ 68 degF, 360
 CFM @ 102 psi
-FL5834588366:
+FL90000077:
 - Design = 102 psig @ 68 degF,
-1165 CFM @ 102 psi",,,,1318317146 SHT 1,,,CM9139588366A/B,"Air Compressors A,
+1165 CFM @ 102 psi",,,,1318317146 SHT 1,,,CM90001054A/B,"Air Compressors A,
 B",,,,,
-,,,,,,,,,,,,,1318317146 SHT 2,,,PV4107488366,Air Receiver (Wet),,,,,
-,,,,,,,,,,,,,1318317146 SHT 3,,,DR4883888366,Air Dryer Desiccant,,,,,
-,,,,,,,,,,,,,,,,FL7952388366A/B,Service Air Filter,,,,,
-,,,,,,,,,,,,,,,,FL2423888366,Service Air Filter,,,,,
-,,,,,,,,,,,,,1318317146 SHT 4,,,FL5834588366,Service Air Filter,,,,,
-"34. NODE 77118: Condensate
-Feed through Desalter",,,,,,,,,FROM 79218Desalter Project PHA.,,,,99-DWG-11256,,,EX5655988366,"Diesel to Feed
+,,,,,,,,,,,,,1318317146 SHT 2,,,PV90001098,Air Receiver (Wet),,,,,
+,,,,,,,,,,,,,1318317146 SHT 3,,,DR90001057,Air Dryer Desiccant,,,,,
+,,,,,,,,,,,,,,,,FL90001339A/B,Service Air Filter,,,,,
+,,,,,,,,,,,,,,,,FL90001188,Service Air Filter,,,,,
+,,,,,,,,,,,,,1318317146 SHT 4,,,FL90000077,Service Air Filter,,,,,
+"34. Node 34: Condensate
+Feed through Desalter",,,,,,,,,FROM 79218Desalter Project PHA.,,,,99-DWG-80000004,,,EX90000409,"Diesel to Feed
 Preheater",,,,,
 ,,,,,,,,,,,,,,,,,,,,,,
 ,,,,,,,,,,,,,,,,,,PAGE 48477,,,,
@@ -1892,9 +1874,8 @@ Process UNIT10288366). Flow: Designed for
 expected to vary between 33,000 to
 54,000 bpd. Three Booster Pumps
 in parallel (shared between the two
-systems). Normal operation: PM-
-121A feeds Desalter 1, PM1776088366B
-feeds Desalter 2, and PM1776088366C is
+systems). Normal operation: PM90001346A feeds Desalter 1, PM90001346B
+feeds Desalter 2, and PM90001346C is
 spare. Booster pump suction =
 83.5psig @ 190 - 210F (210F
 maximum), discharge = 164psig @
@@ -1912,89 +1893,88 @@ manned 24/7. Desalter vessel has 4
 level transmitters (condensate and
 water level). Residence time in
 vessel is approximately 40 min.
-PM1776088366A/B:
+PM90001346A/B:
 - Design = 1600 GPM, 60 HP, 1800
 RPM
 - Temp = 210 degF @ 40 psi deltaP
-D2503182562:
+D90000123/90001057:
 - Design = 305 psi @ 650 degF
-TK7950288366:
+TK90000265:
 - Capacity = 3000 gal
 - Design = 100 degF; Atm
-PM9139688366A/B:
+PM90000747A/B:
 - Capacity = 1.8 GPH
 - Design T = 100 degF",,,,"Drawings /
 References",,,Equipment,,,,,,
 ,,,,,,,,,,,,,,,,,,,,,,
 ,,,,,,,,,,,,,,,,Tag,Description,,,,,
-,,,,,,,,,,,,,,,,EX8231088366,"Bottoms to Feed
+,,,,,,,,,,,,,,,,EX90000232,"Bottoms to Feed
 Preheater",,,,,
-,,,,,,,,,,,,,99-DWG-50349,,,PM1776088366A/B/C,"Condensate
+,,,,,,,,,,,,,99-DWG-80000043,,,PM90001346A/B/C,"Condensate
 Booster Pumps",,,,,
-,,,,,,,,,,,,,99-DWG-79630,,,DT9865688366A/B/C,"Desalter
+,,,,,,,,,,,,,99-DWG-80000044,,,DT90000123A/B/C,"Desalter
 Transformer",,,,,
-,,,,,,,,,,,,,,,,D2503188366,"Condensate
+,,,,,,,,,,,,,,,,D90000123,"Condensate
 Desalter",,,,,
-,,,,,,,,,,,,,40-PI7168488366A,,,EX7287088366A/B,"Bottoms Product to
+,,,,,,,,,,,,,99-DWG-80000045,,,EX90000652A/B,"Bottoms Product to
 Desalter Wash
 Water Heater",,,,,
-,,,,,,,,,,,,,,,,EX9107688366A/B,"Bottoms Product to
+,,,,,,,,,,,,,,,,EX90000200A/B,"Bottoms Product to
 Desalter Wash
 Water Heater",,,,,
-,,,,,,,,,,,,,99-DWG-10489,,,,"Desalter Sample
+,,,,,,,,,,,,,99-DWG-80000049,,,,"Desalter Sample
 System",,,,,
-,,,,,,,,,,,,,99-DWG-30279,,,TK7950288366,"Demulsifier
+,,,,,,,,,,,,,99-DWG-80000050,,,TK90000265,"Demulsifier
 Chemical Storage
 Tank",,,,,
-,,,,,,,,,,,,,,,,PM9139688366A/B,"Demulsifier
+,,,,,,,,,,,,,,,,PM90000747A/B,"Demulsifier
 Metering Pump",,,,,
-,,,,,,,,,,,,,99-DWG-81694,,,EX7952388366,"Diesel to Feed
+,,,,,,,,,,,,,99-DWG-80000053,,,EX90001339,"Diesel to Feed
 Preheater",,,,,
-,,,,,,,,,,,,,,,,EX1387588366,"Bottoms to Feed
+,,,,,,,,,,,,,,,,EX90001152,"Bottoms to Feed
 Preheater",,,,,
-,,,,,,,,,,,,,99-DWG-25781,,,D9003988366A/B/C,"Desalter
+,,,,,,,,,,,,,99-DWG-80000081,,,D90001057A/B/C,"Desalter
 Transformer",,,,,
-,,,,,,,,,,,,,,,,D9003988366,"Condensate
+,,,,,,,,,,,,,,,,D90001057,"Condensate
 Desalter",,,,,
-"35. NODE 94005: Wash Water
+"35. Node 35: Wash Water
 System",,,,,,,,,"FROM 79218Desalter Project PHA.
-TK-59075Treated Wash Water
+TK90000275 Treated Wash Water
 Storage Tank is currently bypassed.
 Minimum wash water flow =
 1500bpd (3% of condensate feed
 rate). Maximum flow: 2500bpd (5%).
-Supplied by the city AT5875188366-80psig.
+Supplied by the city AT90001049-80psig.
 Two wash water pumps
-(operationally set such that PM-
-122A feeds Process UNIT10188366 and PM5045488366B
+(operationally set such that PM90000977A feeds Process UNIT10188366 and PM90000977B
 feeds Process UNIT10288366). Wash water pumps
-discharge at 184psig. 144psig upon
+discharge AT90000972 psig. 144psig upon
 entering desalter. Water is at
 ambient temperature (estimated
 high = 85F). 1hr residence time in
 storage tank.
-EX4331688366A/B/C:
+EX90000571A/B/C:
 - Shell MAWP = 305 psig @ 290
-degF",,,,99-DWG-79630,,,DT9865688366A/B/C,"Desalter
+degF",,,,99-DWG-80000044,,,DT90000123A/B/C,"Desalter
 Transformer",,,,,
-,,,,,,,,,,,,,,,,D2503188366,"Condensate
+,,,,,,,,,,,,,,,,D90000123,"Condensate
 Desalter",,,,,
-,,,,,,,,,,,,,99-DWG-12202,,,EX4331688366A/B/C,"Wash Water to
+,,,,,,,,,,,,,99-DWG-80000045,,,EX90000571A/B/C,"Wash Water to
 Desalter Waste
 Water Preheater",,,,,
-,,,,,,,,,,,,,40-PI7168488366A,,,EX7287088366A/B,"Bottoms Product to
+,,,,,,,,,,,,,99-DWG-80000045,,,EX90000652A/B,"Bottoms Product to
 Desalter Wash
 Water Heater",,,,,
-,,,,,,,,,,,,,,,,EX9107688366A/B,"Bottoms Product to
+,,,,,,,,,,,,,,,,EX90000200A/B,"Bottoms Product to
 Desalter Wash
 Water Heater",,,,,
-,,,,,,,,,,,,,99-DWG-79016,,,PK4959888366,"Water Softening
+,,,,,,,,,,,,,99-DWG-80000046,,,PK90000845,"Water Softening
 System",,,,,
-,,,,,,,,,,,,,,,,TK2683588366,Brine Day Tank,,,,,
-,,,,,,,,,,,,,,,,TK2650088366,"Treated Wash
+,,,,,,,,,,,,,,,,TK90000170,Brine Day Tank,,,,,
+,,,,,,,,,,,,,,,,TK90000275,"Treated Wash
 Water Storage
 Tank",,,,,
-,,,,,,,,,,,,,,,,PM5045488366A/B,"Desalter Wash
+,,,,,,,,,,,,,,,,PM90000977A/B,"Desalter Wash
 Water Pump",,,,,
 ,,,,,,,,,,,,,,,,,,,,,,
 ,,,,,,,,,,,,,,,,,,PAGE 28031,,,,
@@ -2008,96 +1988,95 @@ Nodes,,,,,,,,,"Design Conditions/Parameters
 - Tube MAWP = 305 psig @ 290
 degF
 - Duty = 2.5 MMBTU/Hr
-EX7287088366A/B:
+EX90000652A/B:
 - Shell MAWP = 305 psig @ 650
 degF
 - Tube MAWP = 305 psig @ 290
 degF
 - Duty = 2.3 MMBTU/Hr
-EX9107688366A/B:
+EX90000200A/B:
 - Shell MAWP = 305 psig @ 650
 degF
 - Tube MAWP = 305 psig @ 290
 degF
 - Duty = 2.3 MMBTU/Hr
-PK4959888366:
+PK90000845:
 - GPM = 150
-TK2650088366:
+TK90000275:
 - Capacity = 5250 gal
-PM5045488366A/B:
+PM90000977A/B:
 - Design = 170 GPM, 50 HP, 3600
 RPM
 - Temp = 85 degF @ 187 psi deltaP
-TK3868888366:
+TK90001002:
 - Capacity = 4500 gal
 - Design T = 100 degF
 - Design P = Atm
-PM3178788366A/B:
+PM90001318A/B:
 - Design = 15 GPM, 1/3 HP, 3450
 RPM
-PM5284588366:
+PM90001191:
 - Capacity = 0.9 GPH
 - Discharge P = 126 psig
 - Design T = 100 degF
-TK8231088366:
+TK90000232:
 - Design T = 100 degF
 - Design P = Atm",,,,"Drawings /
 References",,,Equipment,,,,,,
 ,,,,,,,,,,,,,,,,,,,,,,
 ,,,,,,,,,,,,,,,,Tag,Description,,,,,
-,,,,,,,,,,,,,99-DWG-77122,,,AF3343388366,"Desalter Waste
+,,,,,,,,,,,,,99-DWG-80000047,,,AF90000384,"Desalter Waste
 Water Cooler",,,,,
-,,,,,,,,,,,,,,,,AF3303188366,"Desalter Waste
+,,,,,,,,,,,,,,,,AF90001133,"Desalter Waste
 Water Cooler",,,,,
-,,,,,,,,,,,,,99-DWG-33682,,,TK3868888366,"Sodium Bi-Sulfite
+,,,,,,,,,,,,,99-DWG-80000048,,,TK90001002,"Sodium Bi-Sulfite
 Storage Tank",,,,,
-,,,,,,,,,,,,,,,,PM3178788366A/B,"Brine Transfer
+,,,,,,,,,,,,,,,,PM90001318A/B,"Brine Transfer
 Pumps",,,,,
-,,,,,,,,,,,,,,,,PM5284588366,"Sodium Bi-Sulfite
+,,,,,,,,,,,,,,,,PM90001191,"Sodium Bi-Sulfite
 Metering Pump",,,,,
-,,,,,,,,,,,,,,,,TK8231088366,"Salt/Brine Storage
+,,,,,,,,,,,,,,,,TK90000232,"Salt/Brine Storage
 Tank",,,,,
-,,,,,,,,,,,,,99-DWG-10489,,,,"Desalter Sample
+,,,,,,,,,,,,,99-DWG-80000049,,,,"Desalter Sample
 System",,,,,
-,,,,,,,,,,,,,99-DWG-25781,,,D9003988366A/B/C,"Desalter
+,,,,,,,,,,,,,99-DWG-80000081,,,D90001057A/B/C,"Desalter
 Transformer",,,,,
-,,,,,,,,,,,,,,,,D9003988366,"Condensate
+,,,,,,,,,,,,,,,,D90001057,"Condensate
 Desalter",,,,,
-36. NODE 61271: Waste Water,,,,,,,,,"FROM 79218Desalter Project PHA.
+36. Node 36: Waste Water,,,,,,,,,"FROM 79218Desalter Project PHA.
 Minimum water flow = 1500bpd (3%
 of condensate feed rate). Maximum
 flow: 2500bpd (5%). Steady state.
 Exits desalter at approximately
-144psig. Water exits desalter at
-210F (234F max). Water removal
+144psig. Water exits desalter AT90000600F (234F max). Water removal
 controlled by level of desalter.
-EX4331688366A/B/C:
+EX90000571A/B/C:
 - Shell MAWP = 305 psig @ 290
 degF
 - Tube MAWP = 305 psig @ 290
 degF
 - Duty = 2.5 MMBTU/Hr
-AF3343354066:
+AF90000384/90001133:
 - Design = 305 psig MAWP @ 290
 degF
-- Design Duty = 4 MMBTU/Hr",,,,99-DWG-15272,,,TK5158388366,"Contact Water
+- Design Duty = 4 MMBTU/Hr",,,,99-DWG-80000033,,,TK90000445,"Contact Water
 Sump",,,,,
-,,,,,,,,,,,,,,,,PM3813588366A/B,"Contact Water
+,,,,,,,,,,,,,,,,PM90000779A/B,"Contact Water
 Sump Pumps",,,,,
-,,,,,,,,,,,,,99-DWG-79630,,,DT9865688366A/B/C,"Desalter
+,,,,,,,,,,,,,99-DWG-80000044,,,DT90000123A/B/C,"Desalter
 Transformer",,,,,
-,,,,,,,,,,,,,,,,D2503188366,"Condensate
+,,,,,,,,,,,,,,,,D90000123,"Condensate
 Desalter",,,,,
-,,,,,,,,,,,,,99-DWG-12202,,,EX4331688366A/B/C,"Wash Water to
+,,,,,,,,,,,,,99-DWG-80000045,,,EX90000571A/B/C,"Wash Water to
 Desalter Waste
 Water Preheater",,,,,
-,,,,,,,,,,,,,99-DWG-77122,,,AF3343388366,"Desalter Waste
+,,,,,,,,,,,,,99-DWG-80000047,,,AF90000384,"Desalter Waste
 Water Cooler",,,,,
-,,,,,,,,,,,,,,,,AF3303188366,"Desalter Waste
+,,,,,,,,,,,,,,,,AF90001133,"Desalter Waste
 Water Cooler",,,,,
-,,,,,,,,,,,,,99-DWG-25781,,,D9003988366A/B/C,"Desalter
+,,,,,,,,,,,,,99-DWG-80000081,,,D90001057A/B/C,"Desalter
 Transformer",,,,,
-,,,,,,,,,,,,,,,,D9003988366,"Condensate
+,,,,,,,,,,,,,,,,D90001057,"Condensate
 Desalter",,,,,
 ,,,,,,,,,,,,,,,,,,,,,,
 ,,,,,,,,,,,,,,,,,,PAGE 70677,,,,
@@ -2111,10 +2090,10 @@ Nodes,,,,,,,,,Design Conditions/Parameters,,,,"Drawings /
 References",,,Equipment,,,,,,
 ,,,,,,,,,,,,,,,,,,,,,,
 ,,,,,,,,,,,,,,,,Tag,Description,,,,,
-37. NODE 32407: Mud Wash,,,,,,,,,"FROM 79218Desalter Project PHA.
-Currently PM1383588366A is not running
+37. Node 37: Mud Wash,,,,,,,,,"FROM 79218Desalter Project PHA.
+Currently PM90000784A is not running
 due to misalignment issues. Only
-PM1383588366B/C running.
+PM90000784B/C running.
 Occasionally operated to disturb the
 waste water in the desalters to
 suspend sediment. 2 pumps in
@@ -2125,40 +2104,39 @@ desalter). Flow: maximum =
 125gpm. Normal operation is FOR5875188366-
 100gpm. Feed to pumps is 144psig.
 All valves in line are normally open
-except the desalter 1 and 2 isolation
+except the desalter 1 AND90001219 isolation
 valves. 30 minutes per wash. Does
 not interrupt normal operations. Mud
 wash header in bottom of desalter.
 Approximate dP = 25psi (169psig
 total). Planned operation is daily.
-PM1383588366A/B/C:
+PM90000784A/B/C:
 - Design = 50 GPM, 10 HP, 3500
 RPM
-- Temp = 210 degF @ 84 psi deltaP",,,,99-DWG-79630,,,DT9865688366A/B/C,"Desalter
+- Temp = 210 degF @ 84 psi deltaP",,,,99-DWG-80000044,,,DT90000123A/B/C,"Desalter
 Transformer",,,,,
-,,,,,,,,,,,,,,,,D2503188366,"Condensate
+,,,,,,,,,,,,,,,,D90000123,"Condensate
 Desalter",,,,,
-,,,,,,,,,,,,,40-PI9492288366A,,,PM1383588366A/B/C,"Desalter Mud
+,,,,,,,,,,,,,99-DWG-80000044,,,PM90000784A/B/C,"Desalter Mud
 Wash Pumps",,,,,
-,,,,,,,,,,,,,99-DWG-25781,,,D9003988366A/B/C,"Desalter
+,,,,,,,,,,,,,99-DWG-80000081,,,D90001057A/B/C,"Desalter
 Transformer",,,,,
-,,,,,,,,,,,,,,,,D9003988366,"Condensate
+,,,,,,,,,,,,,,,,D90001057,"Condensate
 Desalter",,,,,
-"38. NODE 55028: VOC
+"38. Node 38: VOC
 Rundown/ Recirculation
 Chiller and Light Virgin
-VOC Tanks TK8271788366-
+VOC Tanks TK90000100-
 24/25",,,,,,,,,"From Tank Storage System PRJ-01 PHA
 This node includes the VOC
 rundown chiller from Process UNIT10188366
 and/or 2 to Light Virgin VOC
-(LVN) Tanks TK8271788366-24 or TK8271788366-
+(LVN) Tanks TK90000100-24 or TK90000100-
 25. Also includes recirculation chiller
 which will cool the VOC contents
-of Light VOC Tank TK8271788366-24 or
-TK8271788366-25 by recirculation through
-the chiller by Recirculation Pump P-
-6. Normal operation may include
+of Light VOC Tank TK90000100-24 or
+TK90000100-25 by recirculation through
+the chiller by Recirculation Pump P90000976. Normal operation may include
 one or two LVN tanks. Under one
 LVN tank operation the rundown
 and recirculation cooler operate on
@@ -2176,34 +2154,34 @@ tank. Current operation is to
 rundown into one of two tanks and
 recirculate/ discharge from the other
 tank.
-VOC is transferred from TK8271788366-
-24/25 and TK6977888366-15 via VOC
-Cargo Pumps P-2A/B AND6007388366""
+VOC is transferred from TK90000100-
+24/25 and TK90000244-15 via VOC
+Cargo Pumps P90001219A/B AND90001180""
 pipeline to Facility Alpha Terminal
-ground or water shipping area.",,,,99-DWG-42066,,,TK9566788366-3,"Tank - 9000 Area
+ground or water shipping area.",,,,99-DWG-80000098,,,TK90000875-3,"Tank - 9000 Area
 Feedstock",,,,,
-,,,,,,,,,,,,,,,,MIX4780988366,"Mixer - 9000 Area
+,,,,,,,,,,,,,,,,MIX90000313,"Mixer - 9000 Area
 Feedstock Tank",,,,,
-,,,,,,,,,,,,,99-DWG-50435,,,P-6,"Pump - 9000 Area
+,,,,,,,,,,,,,99-DWG-80000107,,,P90000976,"Pump - 9000 Area
 VOC",,,,,
-,,,,,,,,,,,,,99-DWG-11793,,,P-2A/B,"Pumps - 9000 Area
+,,,,,,,,,,,,,99-DWG-80000109,,,P90001219A/B,"Pumps - 9000 Area
 VOC",,,,,
-,,,,,,,,,,,,,99-DWG-52144,,,TK6977888366-15,"Tank - 9000 Area
+,,,,,,,,,,,,,99-DWG-80000112,,,TK90000244-15,"Tank - 9000 Area
 VOC Heavy",,,,,
-,,,,,,,,,,,,,,,,MIX5292888366,"Mixer - 9000 Area
+,,,,,,,,,,,,,,,,MIX90000623,"Mixer - 9000 Area
 VOC Heavy
 Tank",,,,,
-,,,,,,,,,,,,,99-DWG-52607,,,MIX9930988366,"Mixer - 9000
+,,,,,,,,,,,,,99-DWG-80000117,,,MIX90000853,"Mixer - 9000
 VOC Light Tank",,,,,
-,,,,,,,,,,,,,,,,TK8271788366-24,"9000 VOC Light
+,,,,,,,,,,,,,,,,TK90000100-24,"9000 VOC Light
 Tank",,,,,
-,,,,,,,,,,,,,99-DWG-72250,,,MIX7394388366,"Mixer - VOC
+,,,,,,,,,,,,,99-DWG-80000118,,,MIX90001143,"Mixer - VOC
 Heavy/Light Tank",,,,,
-,,,,,,,,,,,,,,,,TK8271788366-25,"VOC
+,,,,,,,,,,,,,,,,TK90000100-25,"VOC
 Heavy/Light Tank",,,,,
-,,,,,,,,,,,,,99-DWG-47818,,,,"Clinton Drive Pipe
+,,,,,,,,,,,,,99-DWG-80000120,,,,"Clinton Drive Pipe
 Interfaces",,,,,
-,,,,,,,,,From Tank Storage System PRJ-01 PHA,,,,99-DWG-50435,,,P-6,"Pump - 9000 Area
+,,,,,,,,,From Tank Storage System PRJ-01 PHA,,,,99-DWG-80000107,,,P90000976,"Pump - 9000 Area
 VOC",,,,,
 ,,,,,,,,,,,,,,,,,,,,,,
 ,,,,,,,,,,,,,,,,,,PAGE 83808,,,,
@@ -2217,100 +2195,95 @@ Nodes,,,,,,,,,"Design Conditions/Parameters
 This node includes the heavy
 VOC rundown from Process UNIT10188366
 and/or 2 to Heavy Virgin VOC
-(HVN) Tanks TK6977888366-15 and TK-
-120-25 can be used as swing tank.
+(HVN) Tanks TK90000244-15 and TK90000100-25 can be used as swing tank.
 Normal operation may include one
 or two HVN tanks.
-VOC is transferred from TK8271788366-
-25 and TK6977888366-15 via VOC
-Cargo Pumps P-2A/B AND6007388366""
+VOC is transferred from TK90000100-
+25 and TK90000244-15 via VOC
+Cargo Pumps P90001219A/B AND90001180""
 pipeline to Facility Alpha Terminal
 ground or water shipping area.",,,,"Drawings /
 References",,,Equipment,,,,,,
 ,,,,,,,,,,,,,,,,,,,,,,
 ,,,,,,,,,,,,,,,,Tag,Description,,,,,
-"39. NODE 68307: Heavy Virgin
-VOC Tanks TK6977888366-15
-and TK8271788366-25",,,,,,,,,,,,,99-DWG-11793,,,P-2A/B,"Pumps - 9000 Area
+"39. Node 39: Heavy Virgin
+VOC Tanks TK90000244-15
+and TK90000100-25",,,,,,,,,,,,,99-DWG-80000109,,,P90001219A/B,"Pumps - 9000 Area
 VOC",,,,,
-,,,,,,,,,,,,,99-DWG-52144,,,TK6977888366-15,"Tank - 9000 Area
+,,,,,,,,,,,,,99-DWG-80000112,,,TK90000244-15,"Tank - 9000 Area
 VOC Heavy",,,,,
-,,,,,,,,,,,,,,,,MIX5292888366,"Mixer - 9000 Area
+,,,,,,,,,,,,,,,,MIX90000623,"Mixer - 9000 Area
 VOC Heavy
 Tank",,,,,
-,,,,,,,,,,,,,99-DWG-72250,,,MIX7394388366,"Mixer - VOC
+,,,,,,,,,,,,,99-DWG-80000118,,,MIX90001143,"Mixer - VOC
 Heavy/Light Tank",,,,,
-,,,,,,,,,,,,,,,,TK8271788366-25,"VOC
+,,,,,,,,,,,,,,,,TK90000100-25,"VOC
 Heavy/Light Tank",,,,,
-,,,,,,,,,,,,,99-DWG-47818,,,,"Clinton Drive Pipe
+,,,,,,,,,,,,,99-DWG-80000120,,,,"Clinton Drive Pipe
 Interfaces",,,,,
-"40. NODE 21364: Kero Tanks
+"40. Node 40: Kero Tanks
 100-20/ 100-11/ 150-10 and
 Recirc Filters/ Pumps",,,,,,,,,"From Tank Storage System PRJ-01 PHA
 This node includes the kero
 rundown from Process UNIT10188366 and/or 2
-through the Kero Filters FLT8592588366/
-12A/B/C/ 13A/B or FLT4408288366/
-22A/B/C/ 23A/B to Kero Tanks TK-
-100-20/100-11 and TK3651788366-10.
+through the Kero Filters FLT90001116/90000913A/B/C/ 13A/B or FLT90001172/90000755A/B/C/ 23A/B to Kero Tanks TK90000244-20/100-11 and TK90000728-10.
 Normal operation is three kero tanks
 and rundown through the filters.
 Kero can be transferred between
 Kero Tanks or through Kero Filters
-via Recirculation Pump P-4 or
-through Kero Transfer Pumps P-
-1A/B TO6007388366"" pipeline to Facility Alpha
+via Recirculation Pump P90001115 or
+through Kero Transfer Pumps P90000845A/B TO6007388366"" pipeline to Facility Alpha
 Terminal ground or water shipping
 area.
-TK3651788366-10:
+TK90000728-10:
 - Capacity = 150,165 BBl
 - Design = Atm @ 200 degF
 - MDMT = 30 degF
-TK6977888366-11:
+TK90000244-11:
 - Capacity = 100,000 BBl
 - Design = Atm @ 200 degF
-- MDMT = 30 degF",,,,99-DWG-62694,,,TK3651788366-10,"Tank - 9000 Area
+- MDMT = 30 degF",,,,99-DWG-80000101,,,TK90000728-10,"Tank - 9000 Area
 Kerosene",,,,,
-,,,,,,,,,,,,,,,,MIX9262788366,"Mixer - 9000 Area
+,,,,,,,,,,,,,,,,MIX90001052,"Mixer - 9000 Area
 Kerosene Tank",,,,,
-,,,,,,,,,,,,,99-DWG-49972,,,TK6977888366-11,"Tank - 9000 Area
+,,,,,,,,,,,,,99-DWG-80000102,,,TK90000244-11,"Tank - 9000 Area
 Kerosene",,,,,
-,,,,,,,,,,,,,,,,MIX2325088366,"Mixer - 9000 Area
+,,,,,,,,,,,,,,,,MIX90000957,"Mixer - 9000 Area
 Kerosene Tank",,,,,
-,,,,,,,,,,,,,99-DWG-19159,,,TK6977888366-12,"Tank - 9000 Area
+,,,,,,,,,,,,,99-DWG-80000103,,,TK90000244-12,"Tank - 9000 Area
 Kerosene",,,,,
-,,,,,,,,,,,,,,,,MIX6338188366,"Mixer - 9000 Area
+,,,,,,,,,,,,,,,,MIX90000033,"Mixer - 9000 Area
 Kerosene Tank",,,,,
-,,,,,,,,,,,,,99-DWG-73876,,,P-1A/B,"Pumps - 9000 Area
+,,,,,,,,,,,,,99-DWG-80000110,,,P90000845A/B,"Pumps - 9000 Area
 Kerosene / Diesel",,,,,
-,,,,,,,,,,,,,99-DWG-34865,,,MIX3265588366,"Mixer - 9000 Area
+,,,,,,,,,,,,,99-DWG-80000113,,,MIX90000911,"Mixer - 9000 Area
 Diesel Tank",,,,,
-,,,,,,,,,,,,,,,,TK6977888366-20,"Tank - 9000 Area
+,,,,,,,,,,,,,,,,TK90000244-20,"Tank - 9000 Area
 Diesel",,,,,
-,,,,,,,,,,,,,99-DWG-95637,,,P-4,"Kerosene/Diesel
+,,,,,,,,,,,,,99-DWG-80000115,,,P90001115,"Kerosene/Diesel
 Cargo Pump",,,,,
-,,,,,,,,,,,,,99-DWG-47818,,,,"Clinton Drive Pipe
+,,,,,,,,,,,,,99-DWG-80000120,,,,"Clinton Drive Pipe
 Interfaces",,,,,
-,,,,,,,,,,,,,99-DWG-36509,,,P-KF,Filter Drain Pump,,,,,
-,,,,,,,,,,,,,,,,FLT-44009AND -21,Particulate Filters,,,,,
-,,,,,,,,,,,,,,,,"FLT5967488366A/B/C AND -
-22A/B/C","""Clay"" Filters",,,,,
-,,,,,,,,,,,,,,,,FLT3524188366A/B AND -23A/B,Coalescing Filters,,,,,
-,,,,,,,,,,,,,99-DWG-42066,,,TK9566788366-3,"Tank - 9000 Area
+,,,,,,,,,,,,,99-DWG-80000116,,,P-KF,Filter Drain Pump,,,,,
+,,,,,,,,,,,,,,,,"FLT90001116 ND -21
+Synthetic reference IDs: AND90001172",Particulate Filters,,,,,
+,,,,,,,,,,,,,,,,FLT90000913A/B/C AND90000755A/B/C,"""Clay"" Filters",,,,,
+,,,,,,,,,,,,,,,,FLT90000533A/B AND90000320A/B,Coalescing Filters,,,,,
+,,,,,,,,,,,,,99-DWG-80000098,,,TK90000875-3,"Tank - 9000 Area
 Feedstock",,,,,
-,,,,,,,,,,,,,,,,MIX4780988366,"Mixer - 9000 Area
+,,,,,,,,,,,,,,,,MIX90000313,"Mixer - 9000 Area
 Feedstock Tank",,,,,
-,,,,,,,,,,,,,99-DWG-67709,,,HTR3227588366A/B/C/D,"Heaters - 9000
+,,,,,,,,,,,,,99-DWG-80000105,,,HTR90000035A/B/C/D,"Heaters - 9000
 Area
 AGO/Feedstock",,,,,
-,,,,,,,,,,,,,,,,TK6977888366-13,"Tank - 9000 Area
+,,,,,,,,,,,,,,,,TK90000244-13,"Tank - 9000 Area
 AGO/Feedstock",,,,,
-,,,,,,,,,,,,,,,,MIX3227588366,"Mixer - 9000 Area
+,,,,,,,,,,,,,,,,MIX90000035,"Mixer - 9000 Area
 AGO/Feedstock
 Tank",,,,,
-,,,,,,,,,,,,,99-DWG-34708Redline,,,P-7,"Pump - 9000 Area
+,,,,,,,,,,,,,99-DWG-80000108 Redline,,,P90001306,"Pump - 9000 Area
 Feedstock",,,,,
-,,,,,,,,,,,,,,,,TK6977888366-14,"Tank - 9000 Area
+,,,,,,,,,,,,,,,,TK90000244-14,"Tank - 9000 Area
 Feedstock",,,,,
 ,,,,,,,,,,,,,,,,,,,,,,
 ,,,,,,,,,,,,,,,,,,PAGE 88683,,,,
@@ -2324,80 +2297,80 @@ Nodes,,,,,,,,,Design Conditions/Parameters,,,,"Drawings /
 References",,,Equipment,,,,,,
 ,,,,,,,,,,,,,,,,,,,,,,
 ,,,,,,,,,,,,,,,,Tag,Description,,,,,
-,,,,,,,,,,,,,,,,MIX7986388366,"Mixer - 9000 Area
+,,,,,,,,,,,,,,,,MIX90001129,"Mixer - 9000 Area
 Feedstock Tank",,,,,
-,,,,,,,,,,,,,99-DWG-34708,,,P-7,"Pump - 9000 Area
+,,,,,,,,,,,,,99-DWG-80000108,,,P90001306,"Pump - 9000 Area
 Feedstock",,,,,
-,,,,,,,,,,,,,,,,TK6977888366-14,"Tank - 9000 Area
+,,,,,,,,,,,,,,,,TK90000244-14,"Tank - 9000 Area
 Feedstock",,,,,
-,,,,,,,,,,,,,,,,MIX7986388366,"Mixer - 9000 Area
+,,,,,,,,,,,,,,,,MIX90001129,"Mixer - 9000 Area
 Feedstock Tank",,,,,
-,,,,,,,,,,,,,99-DWG-21761,,,P-5,"Pump - 9000 Area
+,,,,,,,,,,,,,99-DWG-80000111,,,P90000372,"Pump - 9000 Area
 AGO",,,,,
-,,,,,,,,,,,,,99-DWG-52144,,,TK6977888366-15,"Tank - 9000 Area
+,,,,,,,,,,,,,99-DWG-80000112,,,TK90000244-15,"Tank - 9000 Area
 VOC Heavy",,,,,
-,,,,,,,,,,,,,,,,MIX5292888366,"Mixer - 9000 Area
+,,,,,,,,,,,,,,,,MIX90000623,"Mixer - 9000 Area
 VOC Heavy
 Tank",,,,,
-"41. NODE 97084: Diesel Tanks
+"41. Node 41: Diesel Tanks
 100-12/ 100-21 and Pumps",,,,,,,,,"From Tank Storage System PRJ-01 PHA
 This node includes the diesel
 rundown from Process UNIT10188366 and/or 2 to
-Diesel Tanks TK6977888366-12/ 21.
+Diesel Tanks TK90000244-12/ 21.
 Normal operation is two diesel
 tanks.
 Diesel can be transferred between
 Diesel Tanks via Recirculation
-Pump P-4. Diesel Transfer Pumps
-P-1A/B send diesel TO6007388366"" pipeline to
+Pump P90001115. Diesel Transfer Pumps
+P90000845A/B send diesel TO6007388366"" pipeline to
 Facility Alpha Terminal ground or
 water shipping area.
 Diesel can be used to flush AGO
 lines and sent to feed pumps. Diesel
 flush can be returned to diesel tanks.
-TK6977888366-12:
+TK90000244-12:
 - Capacity = 100,000 BBl
 - Design = Atm @ 200 degF
-- MDMT = 30 degF",,,,99-DWG-29256,,,TK9566788366-2,"Tank - 9000 Area
+- MDMT = 30 degF",,,,99-DWG-80000097,,,TK90000875-2,"Tank - 9000 Area
 Feedstock",,,,,
-,,,,,,,,,,,,,,,,MIX7260088366,"Mixer - 9000 Area
+,,,,,,,,,,,,,,,,MIX90000193,"Mixer - 9000 Area
 Feedstock Tank",,,,,
-,,,,,,,,,,,,,99-DWG-42066,,,TK9566788366-3,"Tank - 9000 Area
+,,,,,,,,,,,,,99-DWG-80000098,,,TK90000875-3,"Tank - 9000 Area
 Feedstock",,,,,
-,,,,,,,,,,,,,,,,MIX4780988366,"Mixer - 9000 Area
+,,,,,,,,,,,,,,,,MIX90000313,"Mixer - 9000 Area
 Feedstock Tank",,,,,
-,,,,,,,,,,,,,99-DWG-42349,,,HX1 & 2,"9000 Area Heat
+,,,,,,,,,,,,,99-DWG-80000099,,,HX90000845 & 2,"9000 Area Heat
 Exchangers",,,,,
-,,,,,,,,,,,,,99-DWG-96972,,,MIX4548188366,Mixer - AGO,,,,,
-,,,,,,,,,,,,,,,,TK8271788366-22,Tank - AGO,,,,,
-,,,,,,,,,,,,,,,,HTR4548188366A/B/C/D,Heaters - AGO,,,,,
-,,,,,,,,,,,,,99-DWG-49972,,,TK6977888366-11,"Tank - 9000 Area
+,,,,,,,,,,,,,99-DWG-80000100,,,MIX90000763,Mixer - AGO,,,,,
+,,,,,,,,,,,,,,,,TK90000100-22,Tank - AGO,,,,,
+,,,,,,,,,,,,,,,,HTR90000763A/B/C/D,Heaters - AGO,,,,,
+,,,,,,,,,,,,,99-DWG-80000102,,,TK90000244-11,"Tank - 9000 Area
 Kerosene",,,,,
-,,,,,,,,,,,,,,,,MIX2325088366,"Mixer - 9000 Area
+,,,,,,,,,,,,,,,,MIX90000957,"Mixer - 9000 Area
 Kerosene Tank",,,,,
-,,,,,,,,,,,,,99-DWG-19159,,,TK6977888366-12,"Tank - 9000 Area
+,,,,,,,,,,,,,99-DWG-80000103,,,TK90000244-12,"Tank - 9000 Area
 Kerosene",,,,,
-,,,,,,,,,,,,,,,,MIX6338188366,"Mixer - 9000 Area
+,,,,,,,,,,,,,,,,MIX90000033,"Mixer - 9000 Area
 Kerosene Tank",,,,,
-,,,,,,,,,,,,,99-DWG-47333,,,MIX5658388366,"Mixer - 9000 Area
+,,,,,,,,,,,,,99-DWG-80000104,,,MIX90000366,"Mixer - 9000 Area
 AGO Tank",,,,,
-,,,,,,,,,,,,,,,,TK8271788366-23,"Tank - 9000 Area
+,,,,,,,,,,,,,,,,TK90000100-23,"Tank - 9000 Area
 AGO",,,,,
-,,,,,,,,,,,,,,,,HTR5658388366A/B/C/D,"Heaters - 9000
+,,,,,,,,,,,,,,,,HTR90000366A/B/C/D,"Heaters - 9000
 Area AGO",,,,,
-,,,,,,,,,,,,,99-DWG-67709,,,HTR3227588366A/B/C/D,"Heaters - 9000
+,,,,,,,,,,,,,99-DWG-80000105,,,HTR90000035A/B/C/D,"Heaters - 9000
 Area
 AGO/Feedstock",,,,,
-,,,,,,,,,,,,,,,,TK6977888366-13,"Tank - 9000 Area
+,,,,,,,,,,,,,,,,TK90000244-13,"Tank - 9000 Area
 AGO/Feedstock",,,,,
-,,,,,,,,,,,,,,,,MIX3227588366,"Mixer - 9000 Area
+,,,,,,,,,,,,,,,,MIX90000035,"Mixer - 9000 Area
 AGO/Feedstock
 Tank",,,,,
-,,,,,,,,,,,,,99-DWG-38063,,,P-3A/B,"Pumps - 9000 Area
+,,,,,,,,,,,,,99-DWG-80000106,,,P90000369A/B,"Pumps - 9000 Area
 AGO",,,,,
-,,,,,,,,,,,,,99-DWG-50435,,,P-6,"Pump - 9000 Area
+,,,,,,,,,,,,,99-DWG-80000107,,,P90000976,"Pump - 9000 Area
 VOC",,,,,
-,,,,,,,,,,,,,99-DWG-34708,,,P-7,"Pump - 9000 Area
+,,,,,,,,,,,,,99-DWG-80000108,,,P90001306,"Pump - 9000 Area
 Feedstock",,,,,
 ,,,,,,,,,,,,,,,,,,,,,,
 ,,,,,,,,,,,,,,,,,,PAGE 46561,,,,
@@ -2411,50 +2384,50 @@ Nodes,,,,,,,,,Design Conditions/Parameters,,,,"Drawings /
 References",,,Equipment,,,,,,
 ,,,,,,,,,,,,,,,,,,,,,,
 ,,,,,,,,,,,,,,,,Tag,Description,,,,,
-,,,,,,,,,,,,,,,,TK6977888366-14,"Tank - 9000 Area
+,,,,,,,,,,,,,,,,TK90000244-14,"Tank - 9000 Area
 Feedstock",,,,,
-,,,,,,,,,,,,,,,,MIX7986388366,"Mixer - 9000 Area
+,,,,,,,,,,,,,,,,MIX90001129,"Mixer - 9000 Area
 Feedstock Tank",,,,,
-,,,,,,,,,,,,,99-DWG-34708Redline,,,P-7,"Pump - 9000 Area
+,,,,,,,,,,,,,99-DWG-80000108 Redline,,,P90001306,"Pump - 9000 Area
 Feedstock",,,,,
-,,,,,,,,,,,,,,,,TK6977888366-14,"Tank - 9000 Area
+,,,,,,,,,,,,,,,,TK90000244-14,"Tank - 9000 Area
 Feedstock",,,,,
-,,,,,,,,,,,,,,,,MIX7986388366,"Mixer - 9000 Area
+,,,,,,,,,,,,,,,,MIX90001129,"Mixer - 9000 Area
 Feedstock Tank",,,,,
-,,,,,,,,,,,,,99-DWG-73876,,,P-1A/B,"Pumps - 9000 Area
+,,,,,,,,,,,,,99-DWG-80000110,,,P90000845A/B,"Pumps - 9000 Area
 Kerosene / Diesel",,,,,
-,,,,,,,,,,,,,99-DWG-21761,,,P-5,"Pump - 9000 Area
+,,,,,,,,,,,,,99-DWG-80000111,,,P90000372,"Pump - 9000 Area
 AGO",,,,,
-,,,,,,,,,,,,,99-DWG-52144,,,TK6977888366-15,"Tank - 9000 Area
+,,,,,,,,,,,,,99-DWG-80000112,,,TK90000244-15,"Tank - 9000 Area
 VOC Heavy",,,,,
-,,,,,,,,,,,,,,,,MIX5292888366,"Mixer - 9000 Area
+,,,,,,,,,,,,,,,,MIX90000623,"Mixer - 9000 Area
 VOC Heavy
 Tank",,,,,
-,,,,,,,,,,,,,99-DWG-31275,,,MIX8716288366,"Mixer - 9000 Area
+,,,,,,,,,,,,,99-DWG-80000114,,,MIX90001240,"Mixer - 9000 Area
 Diesel Tank",,,,,
-,,,,,,,,,,,,,,,,TK6977888366-21,"Tank - 9000 Area
+,,,,,,,,,,,,,,,,TK90000244-21,"Tank - 9000 Area
 Diesel",,,,,
-,,,,,,,,,,,,,99-DWG-95637,,,P-4,"Kerosene/Diesel
+,,,,,,,,,,,,,99-DWG-80000115,,,P90001115,"Kerosene/Diesel
 Cargo Pump",,,,,
-,,,,,,,,,,,,,99-DWG-47818,,,,"Clinton Drive Pipe
+,,,,,,,,,,,,,99-DWG-80000120,,,,"Clinton Drive Pipe
 Interfaces",,,,,
-,,,,,,,,,,,,,99-DWG-66157,,,PM4218188366A/B/C,"Condensate Feed
+,,,,,,,,,,,,,99-DWG-80000122,,,PM90000249A/B/C,"Condensate Feed
 Pumps",,,,,
 ,,,,,,,,,,,,,,,,P-HX,"Condensate Feed
 Pump",,,,,
-"42. NODE 59632: AGO Tanks
+"42. Node 42: AGO Tanks
 100-13/ 120-22/ 120-23 and
 Pumps",,,,,,,,,"From Tank Storage System PRJ-01 PHA
 This node includes the AGO
 rundown from Process UNIT10188366 and/or 2 to
-AGO Tanks TK6977888366-13/ 120-22/23.
+AGO Tanks TK90000244-13/ 120-22/23.
 Normal operation is three AGO
 tanks. One tank of the three tanks
 will be set as low, medium and high
 quality.
 AGO can be transferred between
 AGO Tanks via Recirculation Pump
-P-5. AGO Transfer Pumps P-3A/B
+P90000372. AGO Transfer Pumps P90000369A/B
 send AGO TO6007388366"" pipeline to Facility Alpha Terminal ground or water
 shipping area, or return to a feed
 tank.
@@ -2463,34 +2436,34 @@ to pig the AGO transfer lines to the
 terminal. It has never been used in
 favor of diesel flushing the AGO
 lines.
-Heat Exchangers HX1/2
+Heat Exchangers HX90000845/90001219
 Exchangers can be used to circulate
-the feed tanks through HX1/2 and
+the feed tanks through HX90000845/90001219 and
 pre-heat the feed to the splitters as
-an energy efficiency. This is not",,,,99-DWG-42066,,,TK9566788366-3,"Tank - 9000 Area
+an energy efficiency. This is not",,,,99-DWG-80000098,,,TK90000875-3,"Tank - 9000 Area
 Feedstock",,,,,
-,,,,,,,,,,,,,,,,MIX4780988366,"Mixer - 9000 Area
+,,,,,,,,,,,,,,,,MIX90000313,"Mixer - 9000 Area
 Feedstock Tank",,,,,
-,,,,,,,,,,,,,99-DWG-42349,,,HX1 & 2,"9000 Area Heat
+,,,,,,,,,,,,,99-DWG-80000099,,,HX90000845 & 2,"9000 Area Heat
 Exchangers",,,,,
-,,,,,,,,,,,,,99-DWG-96972,,,MIX4548188366,Mixer - AGO,,,,,
-,,,,,,,,,,,,,,,,TK8271788366-22,Tank - AGO,,,,,
-,,,,,,,,,,,,,,,,HTR4548188366A/B/C/D,Heaters - AGO,,,,,
-,,,,,,,,,,,,,99-DWG-47333,,,MIX5658388366,"Mixer - 9000 Area
+,,,,,,,,,,,,,99-DWG-80000100,,,MIX90000763,Mixer - AGO,,,,,
+,,,,,,,,,,,,,,,,TK90000100-22,Tank - AGO,,,,,
+,,,,,,,,,,,,,,,,HTR90000763A/B/C/D,Heaters - AGO,,,,,
+,,,,,,,,,,,,,99-DWG-80000104,,,MIX90000366,"Mixer - 9000 Area
 AGO Tank",,,,,
-,,,,,,,,,,,,,,,,TK8271788366-23,"Tank - 9000 Area
+,,,,,,,,,,,,,,,,TK90000100-23,"Tank - 9000 Area
 AGO",,,,,
-,,,,,,,,,,,,,,,,HTR5658388366A/B/C/D,"Heaters - 9000
+,,,,,,,,,,,,,,,,HTR90000366A/B/C/D,"Heaters - 9000
 Area AGO",,,,,
-,,,,,,,,,,,,,99-DWG-67709,,,HTR3227588366A/B/C/D,"Heaters - 9000
+,,,,,,,,,,,,,99-DWG-80000105,,,HTR90000035A/B/C/D,"Heaters - 9000
 Area
 AGO/Feedstock",,,,,
-,,,,,,,,,,,,,,,,TK6977888366-13,"Tank - 9000 Area
+,,,,,,,,,,,,,,,,TK90000244-13,"Tank - 9000 Area
 AGO/Feedstock",,,,,
-,,,,,,,,,,,,,,,,MIX3227588366,"Mixer - 9000 Area
+,,,,,,,,,,,,,,,,MIX90000035,"Mixer - 9000 Area
 AGO/Feedstock
 Tank",,,,,
-,,,,,,,,,,,,,99-DWG-38063,,,P-3A/B,"Pumps - 9000 Area
+,,,,,,,,,,,,,99-DWG-80000106,,,P90000369A/B,"Pumps - 9000 Area
 AGO",,,,,
 ,,,,,,,,,,,,,,,,,,,,,,
 ,,,,,,,,,,,,,,,,,,PAGE 83363,,,,
@@ -2505,56 +2478,55 @@ used in practice due to high solids
 and pump plugging as well as
 potential environmental concern
 with heating the feed tanks.
-HX-1/2:
+HX90000845/90001219:
 - Shell MAWP = 150 psig @ 650
 degF
 - Tube MAWP = 150 psig @ 650
 degF
 - MDMT = - 20 degF
-TK8271788366-22:
+TK90000100-22:
 - Design = Atm @ 200 degF
 - MDMT = 30 degF
-TK8271788366-23:
+TK90000100-23:
 - Capacity = 120,000 BBl
 - Design = Atm @ 200 degF
 - MDMT = 30 degF
-TK6977888366-13:
+TK90000244-13:
 - Capacity = 100,000 BBL",,,,"Drawings /
 References",,,Equipment,,,,,,
 ,,,,,,,,,,,,,,,,,,,,,,
 ,,,,,,,,,,,,,,,,Tag,Description,,,,,
-,,,,,,,,,,,,,99-DWG-50435,,,P-6,"Pump - 9000 Area
+,,,,,,,,,,,,,99-DWG-80000107,,,P90000976,"Pump - 9000 Area
 VOC",,,,,
-,,,,,,,,,,,,,99-DWG-34708,,,P-7,"Pump - 9000 Area
+,,,,,,,,,,,,,99-DWG-80000108,,,P90001306,"Pump - 9000 Area
 Feedstock",,,,,
-,,,,,,,,,,,,,,,,TK6977888366-14,"Tank - 9000 Area
+,,,,,,,,,,,,,,,,TK90000244-14,"Tank - 9000 Area
 Feedstock",,,,,
-,,,,,,,,,,,,,,,,MIX7986388366,"Mixer - 9000 Area
+,,,,,,,,,,,,,,,,MIX90001129,"Mixer - 9000 Area
 Feedstock Tank",,,,,
-,,,,,,,,,,,,,99-DWG-34708Redline,,,P-7,"Pump - 9000 Area
+,,,,,,,,,,,,,99-DWG-80000108 Redline,,,P90001306,"Pump - 9000 Area
 Feedstock",,,,,
-,,,,,,,,,,,,,,,,TK6977888366-14,"Tank - 9000 Area
+,,,,,,,,,,,,,,,,TK90000244-14,"Tank - 9000 Area
 Feedstock",,,,,
-,,,,,,,,,,,,,,,,MIX7986388366,"Mixer - 9000 Area
+,,,,,,,,,,,,,,,,MIX90001129,"Mixer - 9000 Area
 Feedstock Tank",,,,,
-,,,,,,,,,,,,,99-DWG-21761,,,P-5,"Pump - 9000 Area
+,,,,,,,,,,,,,99-DWG-80000111,,,P90000372,"Pump - 9000 Area
 AGO",,,,,
-,,,,,,,,,,,,,99-DWG-52144,,,TK6977888366-15,"Tank - 9000 Area
+,,,,,,,,,,,,,99-DWG-80000112,,,TK90000244-15,"Tank - 9000 Area
 VOC Heavy",,,,,
-,,,,,,,,,,,,,,,,MIX5292888366,"Mixer - 9000 Area
+,,,,,,,,,,,,,,,,MIX90000623,"Mixer - 9000 Area
 VOC Heavy
 Tank",,,,,
-,,,,,,,,,,,,,99-DWG-47818,,,,"Clinton Drive Pipe
+,,,,,,,,,,,,,99-DWG-80000120,,,,"Clinton Drive Pipe
 Interfaces",,,,,
-"43. NODE 61810: Feed Tank and
-Feed Pumps PM4218188366A/B/C",,,,,,,,,"From Tank Storage System PRJ-01 PHA
-This node includes Feed Tanks TK-
-200-1/2/3. Normal operation is
+"43. Node 43: Feed Tank and
+Feed Pumps PM90000249A/B/C",,,,,,,,,"From Tank Storage System PRJ-01 PHA
+This node includes Feed Tanks TK90000875-1/2/3. Normal operation is
 three Feed tanks with no quality
 difference. The plant can be fed from
 12"" Magellan line to all three tanks
-and TK6977888366-14 and A9997788366"" PSM Operator Condensate Crude KMCC
-line to all three tanks and TK6977888366-
+and TK90000244-14 and A90000176"" PSM Operator Condensate Crude KMCC
+line to all three tanks and TK90000244-
 14. The Magellan line also includes
 a pig launcher that is operated by
 Facility Alpha. The pig launcher on
@@ -2563,56 +2535,53 @@ Facility Alpha.
 Feed can be transferred between
 Feed Tanks via Pump P-HX which
 send feed through the AGO
-Exchanger HX1/2. Feed Pumps PM-
-111A/B/C send Feed to Process UNIT10128919
-from TK9566788366-1/2/3. Feed can be
-transferred from TK6977888366-14 to TK-
-200-1/2/3 via P-7 and then through
+Exchanger HX90000845/90001219. Feed Pumps PM90000249A/B/C send Feed to Process UNIT10128919
+from TK90000875-1/2/3. Feed can be
+transferred from TK90000244-14 to TK90000875-1/2/3 via P90001306 and then through
 P-HX also through the AGO
-Exchanger HX1/2 which will be
+Exchanger HX90000845/90001219 which will be
 review in node 7. This node also
 includes the hydrocarbon header
 which is a maintenance drain from
 the Process UNIT10088366, removes liquid from flare
 knockout drum and is the relief
-header for the Feed Pumps PM-
-111A/B/C thermal safeties.
-TK9566788366-1/200-3:
+header for the Feed Pumps PM90000249A/B/C thermal safeties.
+TK90000875-1/200-3:
 - Capacity = 200,130 Atm BBl
 - MDMT = 30 degF
-- Max Temp = 200 degF",,,,99-DWG-43877,,,TK9566788366-1,"Tank - 9000 Area
+- Max Temp = 200 degF",,,,99-DWG-80000096,,,TK90000875-1,"Tank - 9000 Area
 Feedstock",,,,,
-,,,,,,,,,,,,,,,,MIX6054688366,"Mixer - 9000 Area
+,,,,,,,,,,,,,,,,MIX90000068,"Mixer - 9000 Area
 Feedstock Tank",,,,,
-,,,,,,,,,,,,,99-DWG-29256,,,TK9566788366-2,"Tank - 9000 Area
+,,,,,,,,,,,,,99-DWG-80000097,,,TK90000875-2,"Tank - 9000 Area
 Feedstock",,,,,
-,,,,,,,,,,,,,,,,MIX7260088366,"Mixer - 9000 Area
+,,,,,,,,,,,,,,,,MIX90000193,"Mixer - 9000 Area
 Feedstock Tank",,,,,
-,,,,,,,,,,,,,99-DWG-42066,,,TK9566788366-3,"Tank - 9000 Area
+,,,,,,,,,,,,,99-DWG-80000098,,,TK90000875-3,"Tank - 9000 Area
 Feedstock",,,,,
-,,,,,,,,,,,,,,,,MIX4780988366,"Mixer - 9000 Area
+,,,,,,,,,,,,,,,,MIX90000313,"Mixer - 9000 Area
 Feedstock Tank",,,,,
-,,,,,,,,,,,,,99-DWG-42349,,,HX1 & 2,"9000 Area Heat
+,,,,,,,,,,,,,99-DWG-80000099,,,HX90000845 & 2,"9000 Area Heat
 Exchangers",,,,,
-,,,,,,,,,,,,,99-DWG-67709,,,HTR3227588366A/B/C/D,"Heaters - 9000
+,,,,,,,,,,,,,99-DWG-80000105,,,HTR90000035A/B/C/D,"Heaters - 9000
 Area
 AGO/Feedstock",,,,,
-,,,,,,,,,,,,,,,,TK6977888366-13,"Tank - 9000 Area
+,,,,,,,,,,,,,,,,TK90000244-13,"Tank - 9000 Area
 AGO/Feedstock",,,,,
-,,,,,,,,,,,,,,,,MIX3227588366,"Mixer - 9000 Area
+,,,,,,,,,,,,,,,,MIX90000035,"Mixer - 9000 Area
 AGO/Feedstock
 Tank",,,,,
-,,,,,,,,,,,,,99-DWG-34708Redline,,,P-7,"Pump - 9000 Area
+,,,,,,,,,,,,,99-DWG-80000108 Redline,,,P90001306,"Pump - 9000 Area
 Feedstock",,,,,
-,,,,,,,,,,,,,,,,TK6977888366-14,"Tank - 9000 Area
+,,,,,,,,,,,,,,,,TK90000244-14,"Tank - 9000 Area
 Feedstock",,,,,
-,,,,,,,,,,,,,,,,MIX7986388366,"Mixer - 9000 Area
+,,,,,,,,,,,,,,,,MIX90001129,"Mixer - 9000 Area
 Feedstock Tank",,,,,
-,,,,,,,,,,,,,99-DWG-34708,,,P-7,"Pump - 9000 Area
+,,,,,,,,,,,,,99-DWG-80000108,,,P90001306,"Pump - 9000 Area
 Feedstock",,,,,
-,,,,,,,,,,,,,,,,TK6977888366-14,"Tank - 9000 Area
+,,,,,,,,,,,,,,,,TK90000244-14,"Tank - 9000 Area
 Feedstock",,,,,
-,,,,,,,,,,,,,,,,MIX7986388366,"Mixer - 9000 Area
+,,,,,,,,,,,,,,,,MIX90001129,"Mixer - 9000 Area
 Feedstock Tank",,,,,
 ,,,,,,,,,,,,,,,,,,,,,,
 ,,,,,,,,,,,,,,,,,,PAGE 94678,,,,
@@ -2623,100 +2592,96 @@ Study Date: 2024/03/25-2024/04/15",,,,,,,,
 DEMO Process Unit,,,,,,,,,,,,,,,,,,,,,,
 ,,,,,,,,,,,,,,,,,,,,,,
 Nodes,,,,,,,,,"Design Conditions/Parameters
-TK9566788366-2:
+TK90000875-2:
 - Capacity = 200,130 BBl
 - MAWP = Atm",,,,"Drawings /
 References",,,Equipment,,,,,,
 ,,,,,,,,,,,,,,,,,,,,,,
 ,,,,,,,,,,,,,,,,Tag,Description,,,,,
-,,,,,,,,,,,,,99-DWG-47818,,,,"Clinton Drive Pipe
+,,,,,,,,,,,,,99-DWG-80000120,,,,"Clinton Drive Pipe
 Interfaces",,,,,
-,,,,,,,,,,,,,99-DWG-66157,,,PM4218188366A/B/C,"Condensate Feed
+,,,,,,,,,,,,,99-DWG-80000122,,,PM90000249A/B/C,"Condensate Feed
 Pumps",,,,,
 ,,,,,,,,,,,,,,,,P-HX,"Condensate Feed
 Pump",,,,,
-,,,,,,,,,,,,,99-DWG-10446,,,,"W. Columbia P/L
+,,,,,,,,,,,,,99-DWG-80000124,,,,"W. Columbia P/L
 Connection to
 Process UNIT10088366",,,,,
-"44. NODE 88887: Rerun Tank
+"44. Node 44: Rerun Tank
 100-14 and Rerun Pump P-
 HX",,,,,,,,,"From Tank Storage System PRJ-01 PHA
-This node includes Rerun Tank TK-
-100-14. TK6977888366-14 can be used as
+This node includes Rerun Tank TK90000244-14. TK90000244-14 can be used as
 a feed surge tank but is normally
 used in Rerun service which takes
-finished products after coolers. TK-
-100-14 can also be fed by the
+finished products after coolers. TK90000244-14 can also be fed by the
 Magellan and KMCC pipelines
 which was covered in Node 6.
 Feed or Rerun can be transferred
-from TK6977888366-14 to Feed Tanks TK-
-200-1/2/3 via Pump P-7 and then
+from TK90000244-14 to Feed Tanks TK90000875-1/2/3 via Pump P90001306 and then
 through P-HX also through the AGO
-Exchanger HX1/2 to each tank.
-HX-1/2:
+Exchanger HX90000845/90001219 to each tank.
+HX90000845/90001219:
 - Shell MAWP = 150 psig @ 650
 degF
 - Tube MAWP = 150 psig @ 650
 degF
-- MDMT = - 20 degF",,,,99-DWG-43877,,,TK9566788366-1,"Tank - 9000 Area
+- MDMT = - 20 degF",,,,99-DWG-80000096,,,TK90000875-1,"Tank - 9000 Area
 Feedstock",,,,,
-,,,,,,,,,,,,,,,,MIX6054688366,"Mixer - 9000 Area
+,,,,,,,,,,,,,,,,MIX90000068,"Mixer - 9000 Area
 Feedstock Tank",,,,,
-,,,,,,,,,,,,,99-DWG-29256,,,TK9566788366-2,"Tank - 9000 Area
+,,,,,,,,,,,,,99-DWG-80000097,,,TK90000875-2,"Tank - 9000 Area
 Feedstock",,,,,
-,,,,,,,,,,,,,,,,MIX7260088366,"Mixer - 9000 Area
+,,,,,,,,,,,,,,,,MIX90000193,"Mixer - 9000 Area
 Feedstock Tank",,,,,
-,,,,,,,,,,,,,99-DWG-42066,,,TK9566788366-3,"Tank - 9000 Area
+,,,,,,,,,,,,,99-DWG-80000098,,,TK90000875-3,"Tank - 9000 Area
 Feedstock",,,,,
-,,,,,,,,,,,,,,,,MIX4780988366,"Mixer - 9000 Area
+,,,,,,,,,,,,,,,,MIX90000313,"Mixer - 9000 Area
 Feedstock Tank",,,,,
-,,,,,,,,,,,,,99-DWG-42349,,,HX1 & 2,"9000 Area Heat
+,,,,,,,,,,,,,99-DWG-80000099,,,HX90000845 & 2,"9000 Area Heat
 Exchangers",,,,,
-,,,,,,,,,,,,,99-DWG-67709,,,HTR3227588366A/B/C/D,"Heaters - 9000
+,,,,,,,,,,,,,99-DWG-80000105,,,HTR90000035A/B/C/D,"Heaters - 9000
 Area
 AGO/Feedstock",,,,,
-,,,,,,,,,,,,,,,,TK6977888366-13,"Tank - 9000 Area
+,,,,,,,,,,,,,,,,TK90000244-13,"Tank - 9000 Area
 AGO/Feedstock",,,,,
-,,,,,,,,,,,,,,,,MIX3227588366,"Mixer - 9000 Area
+,,,,,,,,,,,,,,,,MIX90000035,"Mixer - 9000 Area
 AGO/Feedstock
 Tank",,,,,
-,,,,,,,,,,,,,99-DWG-34708Redline,,,P-7,"Pump - 9000 Area
+,,,,,,,,,,,,,99-DWG-80000108 Redline,,,P90001306,"Pump - 9000 Area
 Feedstock",,,,,
-,,,,,,,,,,,,,,,,TK6977888366-14,"Tank - 9000 Area
+,,,,,,,,,,,,,,,,TK90000244-14,"Tank - 9000 Area
 Feedstock",,,,,
-,,,,,,,,,,,,,,,,MIX7986388366,"Mixer - 9000 Area
+,,,,,,,,,,,,,,,,MIX90001129,"Mixer - 9000 Area
 Feedstock Tank",,,,,
-,,,,,,,,,,,,,99-DWG-34708,,,P-7,"Pump - 9000 Area
+,,,,,,,,,,,,,99-DWG-80000108,,,P90001306,"Pump - 9000 Area
 Feedstock",,,,,
-,,,,,,,,,,,,,,,,TK6977888366-14,"Tank - 9000 Area
+,,,,,,,,,,,,,,,,TK90000244-14,"Tank - 9000 Area
 Feedstock",,,,,
-,,,,,,,,,,,,,,,,MIX7986388366,"Mixer - 9000 Area
+,,,,,,,,,,,,,,,,MIX90001129,"Mixer - 9000 Area
 Feedstock Tank",,,,,
-,,,,,,,,,,,,,99-DWG-66157,,,PM4218188366A/B/C,"Condensate Feed
+,,,,,,,,,,,,,99-DWG-80000122,,,PM90000249A/B/C,"Condensate Feed
 Pumps",,,,,
 ,,,,,,,,,,,,,,,,P-HX,"Condensate Feed
 Pump",,,,,
-"45. NODE 93721: Waste Water
-TK-5 and Pumps P4499288366A/B P-
-17 and P7748488366",,,,,,,,,"From Tank Storage System PRJ-01 PHA
+"45. Node 45: Waste Water
+TK90000372 and Pumps P90000230A/B P90001292 and P90000175",,,,,,,,,"From Tank Storage System PRJ-01 PHA
 This node includes Waste Water
-Tank TK-5. TK-5 receives process
+Tank TK90000372. TK90000372 receives process
 water from Process UNIT10128919 Overhead
-Accumulator PV5158331814 well as
-the curbed containment areas. TK-5
+Accumulator PV90000445/90001054 well as
+the curbed containment areas. TK90000372
 also receives water from the two lift
 stations in the tank farm area which
 receive water draw from each of the
-product tanks and the curbed",,,,99-DWG-43877,,,TK9566788366-1,"Tank - 9000 Area
+product tanks and the curbed",,,,99-DWG-80000096,,,TK90000875-1,"Tank - 9000 Area
 Feedstock",,,,,
-,,,,,,,,,,,,,,,,MIX6054688366,"Mixer - 9000 Area
+,,,,,,,,,,,,,,,,MIX90000068,"Mixer - 9000 Area
 Feedstock Tank",,,,,
-,,,,,,,,,,,,,99-DWG-41071,,,P4224788366 thru P7246688366,"Pumps - Process
+,,,,,,,,,,,,,99-DWG-80000119,,,P90000533 thru P90001180,"Pumps - Process
 Waste Water Tank",,,,,
-,,,,,,,,,,,,,,,,TK 5-0,"Process Waste
+,,,,,,,,,,,,,,,,TK90000372-0,"Process Waste
 Water Tank",,,,,
-,,,,,,,,,,,,,99-DWG-41071Redline,,,P4224788366 thru P7246688366,"Pumps - Process
+,,,,,,,,,,,,,99-DWG-80000119 Redline,,,P90000533 thru P90001180,"Pumps - Process
 Waste Water Tank",,,,,
 ,,,,,,,,,,,,,,,,,,,,,,
 ,,,,,,,,,,,,,,,,,,PAGE 85026,,,,
@@ -2729,23 +2694,23 @@ DEMO Process Unit,,,,,,,,,,,,,,,,,,,,,,
 Nodes,,,,,,,,,"Design Conditions/Parameters
 containment areas. The water draw
 from the spheres is isolated. The lift
-stations send water to TK-5 using
-Pumps P4224763841. Pump P8699688366
-and PM9551388366A/B send water to gulf
-coast water authority. P7748488366 is used
-for oil skimming TK-5 and the oil is
+stations send water to TK90000372 using
+Pumps P90000533/90001157/90000225/90001180. Pump P90001292
+and PM90000230A/B send water to gulf
+coast water authority. P90000175 is used
+for oil skimming TK90000372 and the oil is
 sent through the Rerun line to Rerun
-Tank TK6977888366-14.",,,,"Drawings /
+Tank TK90000244-14.",,,,"Drawings /
 References",,,Equipment,,,,,,
 ,,,,,,,,,,,,,,,,,,,,,,
 ,,,,,,,,,,,,,,,,Tag,Description,,,,,
-,,,,,,,,,,,,,,,,TK 5-0,"Process Waste
+,,,,,,,,,,,,,,,,TK90000372-0,"Process Waste
 Water Tank",,,,,
-,,,,,,,,,,,,,99-DWG-47818,,,,"Clinton Drive Pipe
+,,,,,,,,,,,,,99-DWG-80000120,,,,"Clinton Drive Pipe
 Interfaces",,,,,
-,,,,,,,,,,,,,99-DWG-38054,,,P8699688366,Pump,,,,,
-,,,,,,,,,,,,,,,,P7748488366,Pump,,,,,
-,,,,,,,,,,,,,,,,PM9551388366A/B,"TK-5 Transfer
+,,,,,,,,,,,,,99-DWG-80000123,,,P90001292,Pump,,,,,
+,,,,,,,,,,,,,,,,P90000175,Pump,,,,,
+,,,,,,,,,,,,,,,,PM90000230A/B,"TK90000372 Transfer
 Pumps",,,,,
 46. Global,,,,,,,,,"A review of global scenarios that
 applies to all nodes in Facility Alpha",,,,,,,,,,,,,
